@@ -1589,9 +1589,8 @@
       const btn = e.target.closest("[data-tab]");
       if (!btn) return;
       const next = btn.dataset.tab;
-      if (next !== "songs") stopQueue();
       state.tab = next;
-      if (next !== "songs") state.playingKey = null;
+      if (next !== "songs" && !state.queue) state.playingKey = null;
       history.replaceState(null, "", `#${state.tab}`);
       renderList();
     });
