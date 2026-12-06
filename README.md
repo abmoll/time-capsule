@@ -1,2 +1,2 @@
 # time-capsule
-Nostalgia and Time Capsule
+Nostalgia, music, news, movies, shows and Time Capsule
