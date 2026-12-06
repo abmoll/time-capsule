@@ -514,6 +514,26 @@
       text-overflow: ellipsis;
     }
     .now-playing-controls { display: flex; gap: 8px; flex-shrink: 0; }
+    .now-playing-video:fullscreen { width: 100vw; height: 100vh; border-radius: 0; aspect-ratio: auto; }
+    .now-playing-video:-webkit-full-screen { width: 100vw; height: 100vh; border-radius: 0; aspect-ratio: auto; }
+    /* backdrop-filter on the bar creates a containing block, so drop it
+       while expanded so the video and Exit button can fix to the viewport. */
+    .now-playing.expanded {
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      filter: none;
+      transform: none;
+    }
+    .now-playing.expanded .now-playing-video {
+      position: fixed; inset: 0; z-index: 40; width: 100vw; height: 100vh;
+      flex: none; border-radius: 0; aspect-ratio: auto;
+    }
+    .np-close {
+      display: none; position: fixed; top: calc(12px + env(safe-area-inset-top)); right: 12px; z-index: 41;
+      appearance: none; border: 1px solid rgba(255,255,255,0.3); background: rgba(0,0,0,0.7); color: #fff;
+      border-radius: 999px; padding: 8px 14px; font: inherit; font-size: 14px; cursor: pointer;
+    }
+    .now-playing.expanded .np-close { display: block; }
     .now-ctl {
       appearance: none;
       border: 1px solid var(--line);
@@ -919,8 +939,10 @@
     <div class="now-playing-controls">
       <button type="button" class="now-ctl" data-queue="prev">Previous</button>
       <button type="button" class="now-ctl" data-queue="next">Next</button>
+      <button type="button" class="now-ctl" data-queue="full" aria-label="Watch full screen">Full screen</button>
       <button type="button" class="now-ctl stop" data-queue="stop">Stop</button>
     </div>
+    <button type="button" class="np-close" data-queue="exitfull">Exit full screen</button>
   </div>
 
   <script>
@@ -1371,6 +1393,7 @@
         rel: 0,
         modestbranding: 1,
         playsinline: 1,
+        fs: 1,
         enablejsapi: 1,
         origin: location.origin
       };
@@ -1471,7 +1494,27 @@
       createOrLoadPlayer(row.item);
     }
 
+    function enterFullScreen() {
+      const wrap = document.querySelector(".now-playing-video");
+      const req = wrap.requestFullscreen || wrap.webkitRequestFullscreen;
+      if (req) {
+        try {
+          const r = req.call(wrap);
+          if (r && r.catch) r.catch(() => $("nowPlaying").classList.add("expanded"));
+          return;
+        } catch (err) {}
+      }
+      $("nowPlaying").classList.add("expanded");
+    }
+
+    function exitFullScreen() {
+      $("nowPlaying").classList.remove("expanded");
+      const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+      if (fsEl) { try { (document.exitFullscreen || document.webkitExitFullscreen).call(document); } catch (err) {} }
+    }
+
     function stopQueue() {
+      exitFullScreen();
       destroyQueuePlayer();
       ensurePlayerMount();
       state.queue = null;
@@ -1562,9 +1605,12 @@
       if (btn.dataset.queue === "prev") advanceQueue(-1);
       if (btn.dataset.queue === "next") advanceQueue(1);
       if (btn.dataset.queue === "stop") stopQueue();
+      if (btn.dataset.queue === "full") enterFullScreen();
+      if (btn.dataset.queue === "exitfull") exitFullScreen();
     });
 
     document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && $("nowPlaying").classList.contains("expanded")) { exitFullScreen(); return; }
       if (e.target.matches("input, select, textarea")) return;
       if (e.key === "ArrowLeft") stepYear(-1);
       if (e.key === "ArrowRight") stepYear(1);
