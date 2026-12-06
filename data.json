@@ -1,6 +1,6 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Year-end top 5 taken from Wikipedia's Billboard Year-End Hot 100 singles of YYYY pages. YouTube IDs are official artist, VEVO, or 'Provided to YouTube' topic uploads, verified with YouTube oEmbed.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages. News: UPI editors' poll. Movies: Wikipedia '1969 in film' (domestic rentals). TV: Nielsen season ratings via Wikipedia. Fashion & fads: notable picks, not ranked. Every YouTube ID verified with YouTube oEmbed and playableInEmbed.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
@@ -52,7 +52,218 @@
           "channel": "SlyATFamilyStoneVEVO",
           "embeddable": true
         }
-      ]
+      ],
+      "news": {
+        "ranked": true,
+        "heading": "Top 5 News Stories",
+        "note": "Ranked by the UPI editors' poll of North American newspaper editors, published on Dec 31, 1969 (top ten; this is the top five). Each clip is a short excerpt of archival newsreel footage.",
+        "sources": [
+          {
+            "label": "UPI top-ten news stories of 1969, as printed in the Radford News Journal, Dec 31, 1969, p. 1",
+            "url": "https://newspaperarchive.com/radford-news-journal-dec-31-1969-p-1/"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Apollo 11 lands on the Moon",
+            "date": "July 20, 1969",
+            "caption": "Neil Armstrong takes the first steps on the Moon, as CBS News covered it live with Walter Cronkite.",
+            "youtubeId": "gg5Ncc9GODY",
+            "videoTitle": "Watch Neil Armstrong's first steps on the moon",
+            "channel": "CBS News",
+            "embeddable": true,
+            "start": 100,
+            "end": 190
+          },
+          {
+            "rank": 2,
+            "title": "Vietnam War: first US troop withdrawals announced",
+            "date": "June 8, 1969",
+            "caption": "President Nixon and South Vietnam's President Thieu meet at Midway Island and announce the withdrawal of 25,000 US troops.",
+            "youtubeId": "S9eBUHcm9f8",
+            "videoTitle": "SYND 10-6-69 PRESIDENT NIXON AND PRESIDENT TIEU DISCUSS TROOP WITHDRAWAL",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "start": 20,
+            "end": 110
+          },
+          {
+            "rank": 3,
+            "title": "Chappaquiddick",
+            "date": "July 18 and July 25, 1969",
+            "caption": "Senator Edward Kennedy addresses the nation a week after the fatal car accident on Chappaquiddick Island.",
+            "youtubeId": "pwvVxmzeOz8",
+            "videoTitle": "Chappaquiddick Incident - 1969 | Today In History | 18 July 18",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "start": 55,
+            "end": 145
+          },
+          {
+            "rank": 4,
+            "title": "Youth culture and protest: Woodstock opens",
+            "date": "August 15, 1969",
+            "caption": "Newsreel footage of the crowds, helicopters and food lines as the Woodstock festival begins. Stands in for the poll's youth-unrest story.",
+            "youtubeId": "Mns_S54Pqkk",
+            "videoTitle": "Woodstock - 1969 | Today in History | 15 Aug 16",
+            "channel": "British Movietone",
+            "embeddable": true,
+            "start": 0,
+            "end": 75
+          },
+          {
+            "rank": 5,
+            "title": "My Lai massacre comes to light",
+            "date": "November 21, 1969",
+            "caption": "A Pentagon press conference with Gen. Robert Jordan on the Army's investigation. Report only, no graphic footage.",
+            "youtubeId": "96ceRfVoPYY",
+            "videoTitle": "SYND 22 11 69 PRESS CONFERENCE WITH GENERAL ROBERT JORDAN ON MY LAI MASSACRE",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "start": 0,
+            "end": 90
+          }
+        ]
+      },
+      "movies": {
+        "ranked": true,
+        "heading": "Top 3 Movies",
+        "note": "Ranked by domestic (US and Canada) theatrical rentals for films released in 1969, per Wikipedia's '1969 in film' table. Rentals are the studios' share of box office, so they run lower than gross.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1969 in film",
+            "url": "https://en.wikipedia.org/wiki/1969_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Butch Cassidy and the Sundance Kid",
+            "date": "$29.2M in rentals",
+            "caption": "Paul Newman and Robert Redford in the Old West buddy classic. 20th Century Studios' #TBT trailer.",
+            "youtubeId": "YdJW2UxvSFQ",
+            "videoTitle": "Butch Cassidy And The Sundance Kid | #TBT Trailer | 20th Century FOX",
+            "channel": "20th Century Studios",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "The Love Bug",
+            "date": "$21.0M in rentals",
+            "caption": "Herbie the VW Beetle races to the top. Disney's own re-cut trailer from Disney+, not the 1969 theatrical trailer.",
+            "youtubeId": "gn3gK27HIsw",
+            "videoTitle": "The Love Bug | Unofficial Official Trailer | Disney+",
+            "channel": "Disney Plus",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Midnight Cowboy",
+            "date": "$20.5M in rentals",
+            "caption": "Jon Voight and Dustin Hoffman in New York. Official trailer from the rights holder. Rated X on release.",
+            "youtubeId": "o29GST0Lj28",
+            "videoTitle": "Midnight Cowboy (1969) | Official Trailer | MGM Studios",
+            "channel": "Amazon MGM Studios",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 TV Shows",
+        "note": "Nielsen ratings for the 1969–70 season (September 1969 to April 1970), which covers the fall of 1969.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1969–70 United States network television schedule (Nielsen ratings)",
+            "url": "https://en.wikipedia.org/wiki/1969%E2%80%9370_United_States_network_television_schedule"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Rowan & Martin's Laugh-In",
+            "date": "NBC · Nielsen rating 26.3",
+            "caption": "Official intro from the series' season 3 (1969–70), with Goldie Hawn and cameos.",
+            "youtubeId": "3v_yDm0tvfY",
+            "videoTitle": "Laugh-In Show Intro | Season 3 Episode 5 | Rowan & Martin's Laugh-In",
+            "channel": "Rowan & Martin's Laugh-In",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Gunsmoke",
+            "date": "CBS · Nielsen rating 25.9",
+            "caption": "Official Gunsmoke channel clip. The channel doesn't say which season it is from, so it may not be from 1969–70.",
+            "youtubeId": "EHSSm5YIBms",
+            "videoTitle": "Matt Dillon Brings in the Outlaws",
+            "channel": "Gunsmoke",
+            "embeddable": true,
+            "start": 0,
+            "end": 60
+          },
+          {
+            "rank": 3,
+            "title": "Bonanza",
+            "date": "NBC · Nielsen rating 24.8",
+            "caption": "Official Bonanza channel clip from season 1 (1959). Not from the 1969–70 season; the channel does not post that season's clips.",
+            "youtubeId": "wOaWGVyZI9c",
+            "videoTitle": "Little Joe And Hoss Fail Escaping | Bonanza | The Gunmen",
+            "channel": "Bonanza",
+            "embeddable": true,
+            "start": 0,
+            "end": 60
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": false,
+        "heading": "Fashion & Fads",
+        "note": "There is no official ranking of fashion. These are three well-documented looks of 1969, shown in no particular order.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1960s in fashion",
+            "url": "https://en.wikipedia.org/wiki/1960s_in_fashion"
+          }
+        ],
+        "items": [
+          {
+            "title": "Bell-bottoms and flared jeans",
+            "date": "Late 1960s",
+            "caption": "Wide, flared legs became the signature trouser shape of the hippie look. This pair is a 'Miss Levi's' flare from 1969–71.",
+            "image": {
+              "src": "assets/miss-levis-bell-bottoms.jpg",
+              "alt": "Blue Levi's flared jeans on a mannequin against a black background",
+              "credit": "Levi Strauss & Co, collection of Museum Rotterdam",
+              "license": "CC BY-SA 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+              "pageUrl": "https://commons.wikimedia.org/wiki/File:Blauwe_jeans_met_wijde_pijpen,_%E2%80%9CMiss_Levi%E2%80%99s%E2%80%9D,_objectnr_75483.JPG"
+            }
+          },
+          {
+            "title": "Hippie style",
+            "date": "1969",
+            "caption": "Long hair, headbands, beads and loose ethnic prints. A British Pathé newsreel from a Paris boutique selling the look.",
+            "youtubeId": "LZUia0fBPX4",
+            "videoTitle": "Hippie Fashions In Paris (1969)",
+            "channel": "British Pathé",
+            "embeddable": true,
+            "start": 0,
+            "end": 76
+          },
+          {
+            "title": "Pants for everyone",
+            "date": "Autumn 1969",
+            "caption": "Jumpsuits and trouser looks go mainstream. A British Movietone report: 'the theme this autumn is pants with everything'.",
+            "youtubeId": "DpH2DzrdE74",
+            "videoTitle": "Pants With Everything - 1969 | The Archivist Presents | #372",
+            "channel": "British Movietone",
+            "embeddable": true,
+            "start": 0,
+            "end": 75
+          }
+        ]
+      }
     }
   }
 }
