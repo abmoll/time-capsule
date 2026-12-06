@@ -1,6 +1,6 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages. News: UPI editors' poll. Movies: Wikipedia '1969 in film' (domestic rentals). TV: Nielsen season ratings via Wikipedia. Fashion & fads: notable picks, not ranked. Every YouTube ID verified with YouTube oEmbed and playableInEmbed.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25). Headlines: UPI editors' poll top 3, plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia '1969 in film' (domestic rentals, top 5). TV: Nielsen 1969–70 season ratings. Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular 1969 stage hits. Prices: sourced 1969 U.S. figures adjusted to October 2026 dollars with BLS CPI-U (1969 annual average 36.7; October 2026 337.511). Every YouTube ID verified with YouTube oEmbed and playableInEmbed.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
@@ -51,84 +51,191 @@
           "videoTitle": "Sly & The Family Stone - Everyday People (Official Video)",
           "channel": "SlyATFamilyStoneVEVO",
           "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Dizzy",
+          "artist": "Tommy Roe",
+          "youtubeId": "IrO8wUBJxyQ",
+          "videoTitle": "Dizzy",
+          "channel": "Tommy Roe - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "Hot Fun in the Summertime",
+          "artist": "Sly and the Family Stone",
+          "youtubeId": "Bg0tFRea0wA",
+          "videoTitle": "Sly & The Family Stone - Hot Fun in the Summertime (Official Audio)",
+          "channel": "SlyATFamilyStoneVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "I'll Never Fall in Love Again",
+          "artist": "Tom Jones",
+          "youtubeId": "n1cVBSA2eHM",
+          "videoTitle": "(It Looks Like) I'll Never Fall In Love Again",
+          "channel": "Tom Jones - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "Build Me Up Buttercup",
+          "artist": "The Foundations",
+          "youtubeId": "hSofzQURQDk",
+          "videoTitle": "The Foundations - Build Me Up Buttercup (Lyric Video)",
+          "channel": "The Foundations",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Crimson and Clover",
+          "artist": "Tommy James and the Shondells",
+          "youtubeId": "XS0niyiKlcw",
+          "videoTitle": "Tommy James and the Shondells - Crimson & Clover",
+          "channel": "Tommy James",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "One",
+          "artist": "Three Dog Night",
+          "youtubeId": "M8JO51TLGgg",
+          "videoTitle": "One (Single Version)",
+          "channel": "Three Dog Night - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "Crystal Blue Persuasion",
+          "artist": "Tommy James and the Shondells",
+          "youtubeId": "dqp8FIc_Bfg",
+          "videoTitle": "Crystal Blue Persuasion",
+          "channel": "Tommy James & The Shondells - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "Hair",
+          "artist": "The Cowsills",
+          "youtubeId": "d-1jsmgTYt4",
+          "videoTitle": "Hair",
+          "channel": "The Cowsills - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "Too Busy Thinking About My Baby",
+          "artist": "Marvin Gaye",
+          "youtubeId": "eyZgAbXfsL4",
+          "videoTitle": "Too Busy Thinking About My Baby",
+          "channel": "Marvin Gaye - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "Love Theme from Romeo and Juliet",
+          "artist": "Henry Mancini",
+          "youtubeId": "r3pzeS93j30",
+          "videoTitle": "Love Theme from \"Romeo & Juliet\" (A Paramount Picture)",
+          "channel": "Henry Mancini - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Get Together",
+          "artist": "The Youngbloods",
+          "youtubeId": "7xGxQXmu7Os",
+          "videoTitle": "The Youngbloods - Get Together (Audio)",
+          "channel": "LegacyRecordingsVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "Grazing in the Grass",
+          "artist": "The Friends of Distinction",
+          "youtubeId": "tKQ47h6S6p4",
+          "videoTitle": "Grazing In the Grass",
+          "channel": "The Friends Of Distinction - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "Suspicious Minds",
+          "artist": "Elvis Presley",
+          "youtubeId": "WrMGGouem3c",
+          "videoTitle": "Elvis Presley - Suspicious Minds (Official Music Video)",
+          "channel": "ElvisPresleyVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "Proud Mary",
+          "artist": "Creedence Clearwater Revival",
+          "youtubeId": "8quvq_GFEbQ",
+          "videoTitle": "Creedence Clearwater Revival - Proud Mary (Official Audio)",
+          "channel": "Creedence Clearwater Revival",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "What Does It Take (To Win Your Love)",
+          "artist": "Jr. Walker & The All Stars",
+          "youtubeId": "sHOYJEvtFFs",
+          "videoTitle": "What Does It Take (To Win Your Love)",
+          "channel": "Jr. Walker & The All Stars - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "It's Your Thing",
+          "artist": "The Isley Brothers",
+          "youtubeId": "Tqc_EhmL8-E",
+          "videoTitle": "The Isley Brothers - It's Your Thing (Official Audio)",
+          "channel": "TheIsleyBrothersVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Sweet Caroline",
+          "artist": "Neil Diamond",
+          "youtubeId": "4F_RCWVoL4s",
+          "videoTitle": "Neil Diamond - Sweet Caroline (Audio)",
+          "channel": "neildiamondVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Jean",
+          "artist": "Oliver",
+          "youtubeId": "Up-HbvbjDqs",
+          "videoTitle": "Oliver \"Jean\" on The Ed Sullivan Show",
+          "channel": "The Ed Sullivan Show",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Bad Moon Rising",
+          "artist": "Creedence Clearwater Revival",
+          "youtubeId": "zUQiUFZ5RDw",
+          "videoTitle": "Creedence Clearwater Revival - Bad Moon Rising (Official Lyric Video)",
+          "channel": "CCRVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "Get Back",
+          "artist": "The Beatles with Billy Preston",
+          "youtubeId": "mNcbF0n63fU",
+          "videoTitle": "Get Back (Remastered 2009)",
+          "channel": "The Beatles - Topic",
+          "embeddable": true
         }
       ],
-      "news": {
-        "ranked": true,
-        "heading": "Top 5 News Stories",
-        "note": "Ranked by the UPI editors' poll of North American newspaper editors, published on Dec 31, 1969 (top ten; this is the top five). Each clip is a short excerpt of archival newsreel footage.",
-        "sources": [
-          {
-            "label": "UPI top-ten news stories of 1969, as printed in the Radford News Journal, Dec 31, 1969, p. 1",
-            "url": "https://newspaperarchive.com/radford-news-journal-dec-31-1969-p-1/"
-          }
-        ],
-        "items": [
-          {
-            "rank": 1,
-            "title": "Apollo 11 lands on the Moon",
-            "date": "July 20, 1969",
-            "caption": "Neil Armstrong takes the first steps on the Moon, as CBS News covered it live with Walter Cronkite.",
-            "youtubeId": "gg5Ncc9GODY",
-            "videoTitle": "Watch Neil Armstrong's first steps on the moon",
-            "channel": "CBS News",
-            "embeddable": true,
-            "start": 100,
-            "end": 190
-          },
-          {
-            "rank": 2,
-            "title": "Vietnam War: first US troop withdrawals announced",
-            "date": "June 8, 1969",
-            "caption": "President Nixon and South Vietnam's President Thieu meet at Midway Island and announce the withdrawal of 25,000 US troops.",
-            "youtubeId": "S9eBUHcm9f8",
-            "videoTitle": "SYND 10-6-69 PRESIDENT NIXON AND PRESIDENT TIEU DISCUSS TROOP WITHDRAWAL",
-            "channel": "AP Archive",
-            "embeddable": true,
-            "start": 20,
-            "end": 110
-          },
-          {
-            "rank": 3,
-            "title": "Chappaquiddick",
-            "date": "July 18 and July 25, 1969",
-            "caption": "Senator Edward Kennedy addresses the nation a week after the fatal car accident on Chappaquiddick Island.",
-            "youtubeId": "pwvVxmzeOz8",
-            "videoTitle": "Chappaquiddick Incident - 1969 | Today In History | 18 July 18",
-            "channel": "AP Archive",
-            "embeddable": true,
-            "start": 55,
-            "end": 145
-          },
-          {
-            "rank": 4,
-            "title": "Youth culture and protest: Woodstock opens",
-            "date": "August 15, 1969",
-            "caption": "Newsreel footage of the crowds, helicopters and food lines as the Woodstock festival begins. Stands in for the poll's youth-unrest story.",
-            "youtubeId": "Mns_S54Pqkk",
-            "videoTitle": "Woodstock - 1969 | Today in History | 15 Aug 16",
-            "channel": "British Movietone",
-            "embeddable": true,
-            "start": 0,
-            "end": 75
-          },
-          {
-            "rank": 5,
-            "title": "My Lai massacre comes to light",
-            "date": "November 21, 1969",
-            "caption": "A Pentagon press conference with Gen. Robert Jordan on the Army's investigation. Report only, no graphic footage.",
-            "youtubeId": "96ceRfVoPYY",
-            "videoTitle": "SYND 22 11 69 PRESS CONFERENCE WITH GENERAL ROBERT JORDAN ON MY LAI MASSACRE",
-            "channel": "AP Archive",
-            "embeddable": true,
-            "start": 0,
-            "end": 90
-          }
-        ]
-      },
       "movies": {
         "ranked": true,
-        "heading": "Top 3 Movies",
+        "heading": "Top 5 Movies",
         "note": "Ranked by domestic (US and Canada) theatrical rentals for films released in 1969, per Wikipedia's '1969 in film' table. Rentals are the studios' share of box office, so they run lower than gross.",
         "sources": [
           {
@@ -166,13 +273,33 @@
             "videoTitle": "Midnight Cowboy (1969) | Official Trailer | MGM Studios",
             "channel": "Amazon MGM Studios",
             "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "Easy Rider",
+            "date": "$16.9M in rentals",
+            "caption": "Peter Fonda, Dennis Hopper and Jack Nicholson on the road. Official trailer from Sony Pictures' Japanese channel, posted for Columbia Pictures' 100th anniversary.",
+            "youtubeId": "s49OZpaFaxk",
+            "videoTitle": "【コロンビア・ピクチャーズ100周年！】『イージー★ライダー』予告編／自由のどこが悪い？60年代アメリカが舞台の3人バイク旅",
+            "channel": "ソニー・ピクチャーズ 公式チャンネル",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "Hello, Dolly!",
+            "date": "$15.0M in rentals",
+            "caption": "Barbra Streisand and Walter Matthau. The 1969 theatrical trailer is not on an official studio channel; this is Fathom Entertainment's official 50th-anniversary theatrical-reissue promo, presented with TCM and 20th Century Fox.",
+            "youtubeId": "tCLVa-aO7Hc",
+            "videoTitle": "Hello, Dolly! 50th Anniversary (1969) presented by TCM - In Cinemas 08/11 & 8/14 Only",
+            "channel": "Fathom Entertainment",
+            "embeddable": true
           }
         ]
       },
       "tv": {
         "ranked": true,
         "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 1969–70 season (September 1969 to April 1970), which covers the fall of 1969.",
+        "note": "Nielsen ratings for the 1969–70 season (September 1969 to April 1970). Laugh-In uses a clip from that season (season 3). No official, embeddable clip from the 1969–70 season was available for Gunsmoke or Bonanza; those cards use the closest official clip, and each caption names the season and air date.",
         "sources": [
           {
             "label": "Wikipedia: 1969–70 United States network television schedule (Nielsen ratings)",
@@ -184,7 +311,7 @@
             "rank": 1,
             "title": "Rowan & Martin's Laugh-In",
             "date": "NBC · Nielsen rating 26.3",
-            "caption": "Official intro from the series' season 3 (1969–70), with Goldie Hawn and cameos.",
+            "caption": "Official intro from Season 3, Episode 5, which aired October 13, 1969, with Goldie Hawn and cameos.",
             "youtubeId": "3v_yDm0tvfY",
             "videoTitle": "Laugh-In Show Intro | Season 3 Episode 5 | Rowan & Martin's Laugh-In",
             "channel": "Rowan & Martin's Laugh-In",
@@ -194,43 +321,104 @@
             "rank": 2,
             "title": "Gunsmoke",
             "date": "CBS · Nielsen rating 25.9",
-            "caption": "Official Gunsmoke channel clip. The channel doesn't say which season it is from, so it may not be from 1969–70.",
-            "youtubeId": "EHSSm5YIBms",
-            "videoTitle": "Matt Dillon Brings in the Outlaws",
+            "caption": "Clip from season 7, episode “Lacey,” which aired January 13, 1962, the closest official, embeddable clip available. No official clip from the 1969–70 season (season 15) was available to embed.",
+            "youtubeId": "thfycAMDGX0",
+            "videoTitle": "Lacey Confronts Her Cheating Lover",
             "channel": "Gunsmoke",
-            "embeddable": true,
-            "start": 0,
-            "end": 60
+            "embeddable": true
           },
           {
             "rank": 3,
             "title": "Bonanza",
             "date": "NBC · Nielsen rating 24.8",
-            "caption": "Official Bonanza channel clip from season 1 (1959). Not from the 1969–70 season; the channel does not post that season's clips.",
-            "youtubeId": "wOaWGVyZI9c",
-            "videoTitle": "Little Joe And Hoss Fail Escaping | Bonanza | The Gunmen",
+            "caption": "Clip from season 2, episode “The Spitfire,” which aired January 14, 1961, the closest official, embeddable clip available. No official clip from the 1969–70 season (season 11) was available to embed.",
+            "youtubeId": "KWCyVdqdZaM",
+            "videoTitle": "The Hoads Arrive On The Ponderosa | Bonanza | The Spitfire",
             "channel": "Bonanza",
-            "embeddable": true,
-            "start": 0,
-            "end": 60
+            "embeddable": true
           }
         ]
       },
       "fashion": {
-        "ranked": false,
-        "heading": "Fashion & Fads",
-        "note": "There is no official ranking of fashion. These are three well-documented looks of 1969, shown in no particular order.",
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1969, not by an official ranking. Theatre comes last: two 1969 stage hits, one the Tony Award winner for Best Musical and one the year’s most popular musical.",
         "sources": [
           {
             "label": "Wikipedia: 1960s in fashion",
             "url": "https://en.wikipedia.org/wiki/1960s_in_fashion"
+          },
+          {
+            "label": "Wikipedia: Woodstock",
+            "url": "https://en.wikipedia.org/wiki/Woodstock"
+          },
+          {
+            "label": "Wikipedia: Moratorium to End the War in Vietnam, Oct 15, 1969",
+            "url": "https://en.wikipedia.org/wiki/Moratorium_to_End_the_War_in_Vietnam"
+          },
+          {
+            "label": "Wikipedia: 23rd Tony Awards",
+            "url": "https://en.wikipedia.org/wiki/23rd_Tony_Awards"
+          },
+          {
+            "label": "Tony Awards history, 1969",
+            "url": "https://www.tonyawards.com/history/year-by-year/1969/"
+          },
+          {
+            "label": "Wikipedia: Hair (musical)",
+            "url": "https://en.wikipedia.org/wiki/Hair_(musical)"
           }
         ],
         "items": [
           {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by cultural reach in 1969. Woodstock was the year’s defining youth-culture event; the peace symbol was its most visible emblem.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "Woodstock",
+            "date": "August 15–18, 1969",
+            "caption": "About 400,000 people gathered on Max Yasgur’s farm in Bethel, New York, for “3 days of peace and music,” the year’s defining youth-culture event. British Movietone’s color newsreel was filed August 17, 1969, while the festival was still going. The archive print has no soundtrack.",
+            "youtubeId": "2dwxJsQIVws",
+            "videoTitle": "WOODSTOCK FOLK FESTIVAL - COLOUR - NO SOUND",
+            "channel": "British Movietone",
+            "embeddable": true
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "Peace symbols",
+            "date": "1969",
+            "caption": "The peace sign, already a protest emblem, became the year’s most visible wearable fad—buttons, jewelry, painted signs. This British Movietone color newsreel was shot in Central Park on October 15, 1969, the day of the Moratorium to End the War in Vietnam. The archive print has no soundtrack.",
+            "youtubeId": "jbid4PXVzV4",
+            "videoTitle": "CENTRAL PARK - COLOUR - NO SOUND",
+            "channel": "British Movietone",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1969, not by an official list. All three were well documented that year.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "Hippie style",
+            "date": "1969",
+            "caption": "Long hair, headbands, beads and loose ethnic prints—the look that went mainstream in the Woodstock year. A British Pathé newsreel from a Paris boutique selling the style.",
+            "youtubeId": "LZUia0fBPX4",
+            "videoTitle": "Hippie Fashions In Paris (1969)",
+            "channel": "British Pathé",
+            "embeddable": true,
+            "start": 0,
+            "end": 76
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
             "title": "Bell-bottoms and flared jeans",
             "date": "Late 1960s",
-            "caption": "Wide, flared legs became the signature trouser shape of the hippie look. This pair is a 'Miss Levi's' flare from 1969–71.",
+            "caption": "Wide, flared legs became the signature trouser of the late-1960s look, on men and women. This pair is a “Miss Levi’s” flare from 1969–71.",
             "image": {
               "src": "assets/miss-levis-bell-bottoms.jpg",
               "alt": "Blue Levi's flared jeans on a mannequin against a black background",
@@ -241,26 +429,316 @@
             }
           },
           {
-            "title": "Hippie style",
-            "date": "1969",
-            "caption": "Long hair, headbands, beads and loose ethnic prints. A British Pathé newsreel from a Paris boutique selling the look.",
-            "youtubeId": "LZUia0fBPX4",
-            "videoTitle": "Hippie Fashions In Paris (1969)",
-            "channel": "British Pathé",
-            "embeddable": true,
-            "start": 0,
-            "end": 76
-          },
-          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 3,
             "title": "Pants for everyone",
             "date": "Autumn 1969",
-            "caption": "Jumpsuits and trouser looks go mainstream. A British Movietone report: 'the theme this autumn is pants with everything'.",
+            "caption": "Jumpsuits and trouser looks go mainstream for women as well as men. A British Movietone report: “the theme this autumn is pants with everything.”",
             "youtubeId": "DpH2DzrdE74",
             "videoTitle": "Pants With Everything - 1969 | The Archivist Presents | #372",
             "channel": "British Movietone",
             "embeddable": true,
             "start": 0,
             "end": 75
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Exactly two 1969 stage hits, both award-winning or very popular: the winner of the 1969 Tony Award for Best Musical, presented at the 23rd Tony Awards on April 20, 1969, and Hair, a 1969 Tony nominee that was the year’s most visible musical. Promises, Promises and Zorba were the other Best Musical nominees. The Great White Hope won the 1969 Tony for Best Play.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 23rd Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/23rd_Tony_Awards"
+              },
+              {
+                "label": "Tony Awards history, 1969",
+                "url": "https://www.tonyawards.com/history/year-by-year/1969/"
+              },
+              {
+                "label": "Wikipedia: Hair (musical)",
+                "url": "https://en.wikipedia.org/wiki/Hair_(musical)"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "1776",
+            "date": "Tony Award for Best Musical · April 20, 1969",
+            "caption": "The original Broadway cast, led by William Daniels as John Adams, performs “Sit Down, John” on The Ed Sullivan Show. The telecast is from October 4, 1970, while the Tony-winning production was still running. 1776 opened on Broadway on March 16, 1969.",
+            "youtubeId": "MPBNmtcqDqM",
+            "videoTitle": "William Daniels & Cast Of 1776 \"Sit Down John\" on The Ed Sullivan Show",
+            "channel": "The Ed Sullivan Show",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "Hair",
+            "date": "1969 Tony nominee for Best Musical · opened Broadway April 29, 1968",
+            "caption": "The original Broadway company performs “Aquarius” and “Let the Sunshine In” on The Ed Sullivan Show, March 30, 1969. Hair was still a smash in 1969 and was nominated for that year’s Tony for Best Musical; the 5th Dimension’s recording of the song was the No. 2 single of 1969.",
+            "youtubeId": "rCXSA_biSw4",
+            "videoTitle": "Cast Of Hair \"Aquarius & Let The Sunshine In\" on The Ed Sullivan Show",
+            "channel": "The Ed Sullivan Show",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1969",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of North American newspaper editors, published Dec 31, 1969. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings.",
+        "sources": [
+          {
+            "label": "UPI poll, Radford News Journal, Dec 31, 1969, p. 1",
+            "url": "https://newspaperarchive.com/radford-news-journal-dec-31-1969-p-1/"
+          },
+          {
+            "label": "HISTORY: ARPANET, Oct 29, 1969",
+            "url": "https://www.history.com/this-day-in-history/october-29/first-electronic-message-sent-arpanet-internet-precursor"
+          },
+          {
+            "label": "Wikipedia: Boeing 747, first flight Feb 9, 1969",
+            "url": "https://en.wikipedia.org/wiki/Boeing_747"
+          },
+          {
+            "label": "AP Male Athlete of the Year, 1969 (Tom Seaver)",
+            "url": "https://en.wikipedia.org/wiki/Associated_Press_Athlete_of_the_Year"
+          },
+          {
+            "label": "SI Sportsman of the Year, 1969 (Tom Seaver)",
+            "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Sportsperson_of_the_Year"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Apollo 11 lands on the Moon",
+            "date": "July 20, 1969",
+            "caption": "Neil Armstrong takes the first steps on the Moon, as CBS News covered it live with Walter Cronkite.",
+            "youtubeId": "gg5Ncc9GODY",
+            "videoTitle": "Watch Neil Armstrong's first steps on the moon",
+            "channel": "CBS News",
+            "embeddable": true,
+            "start": 100,
+            "end": 190,
+            "category": "News"
+          },
+          {
+            "rank": 2,
+            "title": "Vietnam War: first US troop withdrawals announced",
+            "date": "June 8, 1969",
+            "caption": "President Nixon and South Vietnam's President Thieu meet at Midway Island and announce the withdrawal of 25,000 US troops.",
+            "youtubeId": "S9eBUHcm9f8",
+            "videoTitle": "SYND 10-6-69 PRESIDENT NIXON AND PRESIDENT TIEU DISCUSS TROOP WITHDRAWAL",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "start": 20,
+            "end": 110,
+            "category": "News"
+          },
+          {
+            "rank": 3,
+            "title": "Chappaquiddick",
+            "date": "July 18 and July 25, 1969",
+            "caption": "Senator Edward Kennedy addresses the nation a week after the fatal car accident on Chappaquiddick Island.",
+            "youtubeId": "pwvVxmzeOz8",
+            "videoTitle": "Chappaquiddick Incident - 1969 | Today In History | 18 July 18",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "start": 55,
+            "end": 145,
+            "category": "News"
+          },
+          {
+            "category": "Invention 1",
+            "title": "ARPANET sends its first message",
+            "date": "October 29, 1969",
+            "caption": "At UCLA, Charley Kline typed LOGIN to a computer at the Stanford Research Institute. The system crashed after L-O, so the first message on the network that became the internet was simply “LO.” There is no official “invention of the year” ranking for 1969; this is chosen as the year’s most consequential technology milestone.",
+            "youtubeId": "vuiBTJZfeo8",
+            "videoTitle": "The first Internet connection, with UCLA's Leonard Kleinrock",
+            "channel": "UCLA",
+            "embeddable": true,
+            "start": 178,
+            "end": 259,
+            "rank": 4
+          },
+          {
+            "category": "Invention 2",
+            "title": "The Boeing 747 jumbo jet makes its first flight",
+            "date": "February 9, 1969",
+            "caption": "The first 747, named City of Everett, took off from Paine Field in Everett, Washington, with test pilot Jack Waddell at the controls. British Movietone’s color newsreel, filed the next day, shows the takeoff and the crew’s first report. There is no official invention ranking for 1969; this is chosen as the year’s most visible aviation milestone.",
+            "youtubeId": "nAwLt1s2I_o",
+            "videoTitle": "747 SUPER JET FLIES FOR THE FIRST TIME - SOUND - COLOUR",
+            "channel": "British Movietone",
+            "embeddable": true,
+            "rank": 5
+          },
+          {
+            "category": "Sports",
+            "title": "The Miracle Mets win the World Series",
+            "date": "October 16, 1969",
+            "caption": "The New York Mets beat the Baltimore Orioles in five games. Tom Seaver, 25–7 that year, was named both AP Male Athlete of the Year and Sports Illustrated Sportsman of the Year for 1969.",
+            "youtubeId": "JmjuuQQX3Z4",
+            "videoTitle": "1969 WS Gm5: Mets win their first World Series title",
+            "channel": "MLB",
+            "embeddable": true,
+            "rank": 6
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1969",
+        "note": "1969 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1969,
+          "baseLabel": "1969 annual average",
+          "baseValue": 36.7,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 6, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1969 annual average 36.7, October 2026 337.511, a 9.196× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": "avg. new-car spend",
+            "icon": "car",
+            "price1969": 3556,
+            "display1969": "$3,556",
+            "note": "What buyers actually spent, not quality-adjusted.",
+            "source": "U.S. Bureau of Economic Analysis, NIPA Underlying Detail Table 7.2.5S, as compiled by True Driving Cost (updated September 26, 2026); the same 1969 figure appears in the AxleGeeks BEA series.",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "sourceUrl2": "https://www.ihavenet.com/Auto/Cost-Of-a-Car-Since-1967.html",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time"
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "price1969": 25600,
+            "display1969": "$25,600",
+            "note": null,
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data; also FRED series MSPNHSUSA.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA"
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from 55.1¢ per ½ gal, in stores",
+            "icon": "milk",
+            "price1969": 1.102,
+            "display1969": "$1.10",
+            "note": null,
+            "derived": null,
+            "source": "USDA ERS, Marketing and Transportation Situation, MTS-184, February 1972, Table 12: 55.1¢ per half-gallon, sold in stores. Gallon equivalent is 2 × 55.1¢ = $1.102.",
+            "sourceUrl": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/zg64tq14x/rn301471b/MTS-02-28-1972.pdf",
+            "sourceUrl2": "https://www2.census.gov/prod2/statcomp/documents/CT1970p1-06.pdf",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "leaded regular",
+            "icon": "gas",
+            "price1969": 0.348,
+            "display1969": "34.8¢",
+            "note": null,
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RLUCUUS, annual 1969, leaded regular including taxes.",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.04",
+            "sourceUrl2": "https://www.eia.gov/totalenergy/data/monthly/",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "price1969": 0.23,
+            "display1969": "23¢",
+            "note": null,
+            "source": "BLS via Historical Statistics of the United States, Colonial Times to 1970, series E 188 (white pan bread, per pound). USDA MTS-184 Table 12 also lists 23.0¢/lb for 1969.",
+            "sourceUrl": "https://www2.census.gov/prod2/statcomp/documents/CT1970p1-06.pdf",
+            "sourceUrl2": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/zg64tq14x/rn301471b/MTS-02-28-1972.pdf",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "per lb",
+            "icon": "chicken",
+            "price1969": 0.421,
+            "display1969": "42.1¢",
+            "note": null,
+            "source": "USDA ERS, Marketing and Transportation Situation, MTS-184, February 1972, Table 12, frying chicken, per pound, 1969.",
+            "sourceUrl": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/zg64tq14x/rn301471b/MTS-02-28-1972.pdf",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "price1969": 1.42,
+            "display1969": "$1.42",
+            "note": "NATO figure; 1969 is in the page text, not the year table.",
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price: “The average ticket price in 1969 was $1.42.” Archived February 17, 2024.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/"
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way jet coach fare",
+            "icon": "plane",
+            "price1969": 145,
+            "display1969": "$145",
+            "note": "CAB fare most of 1969; $141 from Oct. 1.",
+            "source": "Civil Aeronautics Board fare cited in The New York Times, Sept. 13, 1969 (“from the current $145 coach fare to $141” on New York–Los Angeles, effective Oct. 1), and in the Congressional Record, Dec. 11, 1969 (“Los Angeles-New York from $145 to $141”).",
+            "sourceUrl": "https://www.nytimes.com/1969/09/13/archives/air-fare-increase-of-635-approved-air-fare-increase-of-635-is.html",
+            "sourceUrl2": "https://archive.org/details/sim_congressional-record-proceedings-and-debates_december-5-1969-december-11-1969_115"
+          },
+          {
+            "id": "levis",
+            "name": "Pair of Levi's",
+            "unit": null,
+            "icon": "jeans",
+            "price1969": null,
+            "display1969": null,
+            "note": "No dated 1969 catalog or ad price found.",
+            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1969 price). Catalogs checked: 1969 Sears Fall/Winter (Internet Archive, incomplete scan), 1969 Sears Christmas Wish Book, 1969 JCPenney Summer Catalog.",
+            "sourceUrl": "http://tinyurl.com/y44sl552",
+            "missing": true
           }
         ]
       }

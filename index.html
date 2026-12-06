@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Time Capsule — songs, news, movies, TV and fashion by year</title>
+  <title>Time Capsule — songs, news, movies, TV, fashion and prices by year</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e3b34f'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%230a090c'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -262,6 +262,26 @@
       border: 1px solid var(--line);
       border-radius: var(--radius);
       box-shadow: var(--shadow);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .song.is-playing {
+      border-color: rgba(227, 179, 79, 0.7);
+      box-shadow: 0 0 0 1px rgba(227, 179, 79, 0.35), var(--shadow);
+      background: linear-gradient(180deg, rgba(227,179,79,0.1), rgba(255,255,255,0.02));
+    }
+    .media .now-badge {
+      position: absolute;
+      left: 8px;
+      top: 8px;
+      z-index: 2;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #1a1408;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
     }
 
     .rank {
@@ -408,6 +428,109 @@
     .tab:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 
     .section-head { margin: 0 0 14px; }
+    .section-head-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 16px;
+    }
+    .queue-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .queue-btn {
+      appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      color: #1a1408;
+      background: var(--gold);
+      transition: transform 0.15s, background 0.2s;
+    }
+    .queue-btn:hover { background: #f0c56a; }
+    .queue-btn:active { transform: scale(0.97); }
+    .queue-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .queue-btn-alt {
+      color: var(--gold);
+      background: transparent;
+      border: 1px solid rgba(227, 179, 79, 0.55);
+    }
+    .queue-btn-alt:hover { background: var(--gold-soft); }
+
+    .now-playing {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(16, 14, 20, 0.94);
+      border-top: 1px solid rgba(227, 179, 79, 0.35);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 -12px 32px rgba(0,0,0,0.4);
+    }
+    .now-playing[hidden] { display: none !important; }
+    .now-playing-video {
+      flex: 0 0 168px;
+      width: 168px;
+      aspect-ratio: 16 / 9;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #000;
+    }
+    .now-playing-video iframe,
+    .now-playing-video div { width: 100%; height: 100%; border: 0; }
+    .now-playing-meta { flex: 1; min-width: 0; }
+    .now-playing-kicker {
+      display: block;
+      color: var(--gold);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+    .now-playing-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .now-playing-sub {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .now-playing-controls { display: flex; gap: 8px; flex-shrink: 0; }
+    .now-ctl {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .now-ctl:hover { border-color: rgba(227,179,79,0.5); }
+    .now-ctl:disabled { opacity: 0.35; cursor: default; }
+    .now-ctl.stop { color: #1a1408; background: var(--gold); border-color: transparent; }
+    body.queue-active { padding-bottom: 120px; }
+
     .section-head h2 {
       margin: 0;
       font-family: "Big Shoulders", "Arial Narrow", sans-serif;
@@ -464,6 +587,74 @@
     .credit a { color: var(--muted); }
     .thumb.contain { object-fit: contain; background: #000; }
 
+    .cat-badge {
+      display: inline-block;
+      margin: 0 0 8px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .cat-badge.news { color: #1a1408; background: var(--gold); }
+    .cat-badge.invention,
+    .cat-badge.invention-1,
+    .cat-badge.invention-2 { color: #efe8ff; background: rgba(126, 58, 180, 0.55); border: 1px solid rgba(200,160,255,0.35); }
+    .cat-badge.sports { color: #e8f6ee; background: rgba(36, 120, 72, 0.55); border: 1px solid rgba(120,200,150,0.35); }
+    .cat-badge.fad { color: #fff4ea; background: rgba(180, 80, 40, 0.6); border: 1px solid rgba(230,160,110,0.4); }
+    .cat-badge.fashion { color: #eaf6ff; background: rgba(40, 90, 140, 0.55); border: 1px solid rgba(140,190,230,0.35); }
+    .cat-badge.stage,
+    .cat-badge.theatre { color: #1a1408; background: #e8d5b0; }
+
+    .media.missing {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px;
+      text-align: center;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+    }
+    .media.missing p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
+
+    .compact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .song.compact {
+      grid-template-columns: 44px minmax(110px, 150px) 1fr;
+      gap: 10px 12px;
+      padding: 10px;
+      border-radius: 14px;
+    }
+    .song.compact .rank { font-size: 28px; }
+    .song.compact .title { font-size: 16px; }
+    .song.compact .artist { margin: 3px 0 8px; font-size: 13px; }
+    .song.compact .play-icon { width: 42px; height: 42px; }
+    .song.compact .play-icon svg { width: 13px; height: 14px; }
+
+    .subhead { margin: 28px 0 14px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .subhead h2, .subhead h3 {
+      margin: 0;
+      font-family: "Big Shoulders", "Arial Narrow", sans-serif;
+      font-weight: 800;
+      font-size: 26px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .more-note {
+      margin: 0 0 12px;
+      color: var(--dim);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+
     .empty, .error {
       text-align: center;
       padding: 48px 16px;
@@ -489,6 +680,131 @@
     }
     footer a { color: var(--muted); }
 
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .price-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .price-visual {
+      display: grid;
+      place-items: center;
+      height: 92px;
+      border-bottom: 1px solid var(--line);
+      color: var(--gold);
+    }
+    .price-visual svg { display: block; }
+    .price-visual.icon-car { color: #f0b429; background: radial-gradient(120px 70px at 50% 80%, rgba(240,180,41,0.28), transparent 70%), linear-gradient(180deg, rgba(240,180,41,0.16), rgba(255,255,255,0.02)); }
+    .price-visual.icon-house { color: #e26d5a; background: radial-gradient(120px 70px at 50% 80%, rgba(226,109,90,0.28), transparent 70%), linear-gradient(180deg, rgba(226,109,90,0.16), rgba(255,255,255,0.02)); }
+    .price-visual.icon-milk { color: #8ecae6; background: radial-gradient(120px 70px at 50% 80%, rgba(142,202,230,0.28), transparent 70%), linear-gradient(180deg, rgba(142,202,230,0.16), rgba(255,255,255,0.02)); }
+    .price-visual.icon-gas { color: #ef5d4d; background: radial-gradient(120px 70px at 50% 80%, rgba(239,93,77,0.28), transparent 70%), linear-gradient(180deg, rgba(239,93,77,0.16), rgba(255,255,255,0.02)); }
+    .price-visual.icon-bread { color: #e09f3e; background: radial-gradient(120px 70px at 50% 80%, rgba(224,159,62,0.28), transparent 70%), linear-gradient(180deg, rgba(224,159,62,0.16), rgba(255,255,255,0.02)); }
+    .price-visual.icon-chicken { color: #f4a261; background: radial-gradient(120px 70px at 50% 80%, rgba(244,162,97,0.28), transparent 70%), linear-gradient(180deg, rgba(244,162,97,0.16), rgba(255,255,255,0.02)); }
+    .price-visual.icon-ticket { color: #d67ad2; background: radial-gradient(120px 70px at 50% 80%, rgba(214,122,210,0.28), transparent 70%), linear-gradient(180deg, rgba(214,122,210,0.16), rgba(255,255,255,0.02)); }
+    .price-visual.icon-plane { color: #4d9de0; background: radial-gradient(120px 70px at 50% 80%, rgba(77,157,224,0.28), transparent 70%), linear-gradient(180deg, rgba(77,157,224,0.16), rgba(255,255,255,0.02)); }
+    .price-visual.icon-jeans { color: #5b7cde; background: radial-gradient(120px 70px at 50% 80%, rgba(91,124,222,0.28), transparent 70%), linear-gradient(180deg, rgba(91,124,222,0.16), rgba(255,255,255,0.02)); }
+    /* Desktop and tablet (721px and up, including typical iPad portrait 768px): exactly 3 cards per row. Phones (720px and below) stack to 1. */
+    .price-body { padding: 14px 16px 14px; display: flex; flex-direction: column; flex: 1; }
+    .price-name {
+      margin: 0;
+      font-family: "Big Shoulders", "Arial Narrow", sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.05;
+    }
+    .price-unit {
+      margin: 4px 0 0;
+      color: var(--dim);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .price-then {
+      margin: 10px 0 0;
+      font-family: "Big Shoulders", "Arial Narrow", sans-serif;
+      font-weight: 800;
+      font-size: clamp(34px, 5vw, 48px);
+      letter-spacing: -0.03em;
+      line-height: 0.95;
+      color: var(--ink);
+    }
+    .price-then.missing {
+      font-size: clamp(22px, 4vw, 30px);
+      letter-spacing: 0;
+      color: var(--muted);
+    }
+    .price-now {
+      margin: 6px 0 0;
+      color: var(--gold);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .price-now strong {
+      font-family: "Big Shoulders", "Arial Narrow", sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 0.02em;
+      margin-left: 3px;
+    }
+    .price-actual {
+      margin: 10px 0 0;
+      padding: 7px 9px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+    .price-actual span {
+      display: block;
+      color: var(--dim);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1px;
+    }
+    .price-note {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.45;
+      font-weight: 300;
+    }
+    .price-src {
+      margin: 10px 0 0;
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+      font-size: 11px;
+    }
+    .price-src a { color: var(--gold); text-decoration: none; }
+    .price-src a:hover { text-decoration: underline; }
+    .cpi-foot {
+      margin: 16px 0 0;
+      padding: 12px 14px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: rgba(20,18,24,0.7);
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+      font-weight: 300;
+    }
+    .cpi-foot a { color: var(--gold); }
+
+
     @media (max-width: 720px) {
       .wrap { width: min(100% - 28px, 980px); padding-top: 18px; }
       .year-display { font-size: clamp(92px, 26vw, 132px); }
@@ -509,8 +825,31 @@
       .artist { margin-bottom: 8px; }
       .caption { margin: 6px 0 10px; font-size: 14px; }
       .section-head h2 { font-size: 26px; }
-      .tab { padding: 10px 11px; font-size: 13px; }
-      .tabs { gap: 2px; padding: 4px; }
+      .tab { flex: 1 1 auto; padding: 8px 10px; font-size: 12px; }
+      .tabs { gap: 4px; padding: 4px; flex-wrap: wrap; justify-content: center; border-radius: 18px; overflow-x: visible; }
+      .compact-grid { grid-template-columns: 1fr; }
+      .song.compact {
+        grid-template-columns: 36px 92px 1fr;
+        grid-template-areas: "rank media meta";
+        align-items: center;
+      }
+      .song.compact .rank { font-size: 24px; }
+      .song.compact .title { font-size: 15px; }
+      .song.compact .artist { margin-bottom: 6px; }
+      .subhead h2, .subhead h3 { font-size: 22px; }
+      .price-grid { grid-template-columns: 1fr; }
+      .price-then { font-size: 42px; }
+      .price-visual { height: 84px; }
+      .section-head-row { align-items: flex-start; }
+      .queue-btn { padding: 9px 14px; font-size: 13px; }
+      .now-playing {
+        flex-wrap: wrap;
+        gap: 10px 12px;
+        padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      }
+      .now-playing-video { flex: 0 0 120px; width: 120px; }
+      .now-playing-controls { width: 100%; justify-content: flex-end; }
+      body.queue-active { padding-bottom: 160px; }
     }
   </style>
 </head>
@@ -519,7 +858,7 @@
     <header>
       <div class="kicker">Time Capsule</div>
       <h1 class="wordmark">Top of the Year</h1>
-      <p class="sub">Pick a year. Play its biggest songs, news stories, movies, TV shows and fads, right here.</p>
+      <p class="sub">Pick a year. Play its biggest songs, headlines, movies, TV shows, fads, fashion and theatre, and see what everyday things cost, right here.</p>
     </header>
 
     <section class="year-stage" aria-label="Year selector">
@@ -544,22 +883,37 @@
 
     <footer>
       A time capsule, one year at a time. More years coming.
-      Each section names its own source above the list; fashion is a set of notable picks, not a ranking.
+      Each section names its own source above the list. Fads and fashion are ranked separately by our assessment of influence, not by an official list; the theatre entries are award-winning or very popular 1969 stage hits. Prices use official 1969 averages, adjusted with the CPI-U; each card cites its source.
       Videos play in YouTube’s own player; nothing is copied or hosted here.
       Every video has a Watch on YouTube link, used instead of the player if embedding is turned off.
     </footer>
+  </div>
+
+  <div id="nowPlaying" class="now-playing" hidden>
+    <div class="now-playing-video"><div id="ytQueueMount"></div></div>
+    <div class="now-playing-meta">
+      <span class="now-playing-kicker" id="nowPlayingKicker">Now playing</span>
+      <p class="now-playing-title" id="nowPlayingTitle"></p>
+      <p class="now-playing-sub" id="nowPlayingSub"></p>
+    </div>
+    <div class="now-playing-controls">
+      <button type="button" class="now-ctl" data-queue="prev">Previous</button>
+      <button type="button" class="now-ctl" data-queue="next">Next</button>
+      <button type="button" class="now-ctl stop" data-queue="stop">Stop</button>
+    </div>
   </div>
 
   <script>
     const $ = (id) => document.getElementById(id);
     const TABS = [
       { id: "songs", label: "Music" },
-      { id: "news", label: "News" },
-      { id: "movies", label: "Movies" },
-      { id: "tv", label: "TV" },
-      { id: "fashion", label: "Fashion & Fads" },
+      { id: "headlines", label: "Headlines" },
+      { id: "movies", label: "Movies & TV" },
+      { id: "fashion", label: "Fads, Fashion, Theatre" },
+      { id: "prices", label: "Prices" },
     ];
-    const state = { data: null, years: [], year: 1969, tab: "songs", playingKey: null };
+    const TAB_ALIASES = { news: "headlines", tv: "movies", stage: "fashion", theatre: "fashion", fads: "fashion", price: "prices", costs: "prices" };
+    const state = { data: null, years: [], year: 1969, tab: "songs", playingKey: null, queue: null, ytPlayer: null };
 
     const thumbUrl = (id) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
     const watchUrl = (id, start) => `https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ""}`;
@@ -608,6 +962,14 @@
 
     // item: { title, youtubeId?, start?, end?, embeddable?, videoTitle?, image? }
     function mediaHtml(item, key) {
+      if (item.noClip) {
+        const label = escapeHtml(item.searchLabel || "Search YouTube");
+        const href = escapeHtml(item.searchUrl || "#");
+        return `<div class="media missing">
+          <p>${escapeHtml(item.noClipNote || "No clip from this season is available to embed.")}</p>
+          <a class="yt-link" href="${href}" target="_blank" rel="noopener noreferrer">${label}</a>
+        </div>`;
+      }
       if (item.image) {
         return `<div class="media"><img class="thumb contain" src="${escapeHtml(item.image.src)}" alt="${escapeHtml(item.image.alt)}" loading="lazy"></div>`;
       }
@@ -623,6 +985,12 @@
         </div>`;
       }
       if (state.playingKey === key) {
+        if (state.queue) {
+          return `<div class="media">
+            <img class="thumb" src="${thumbUrl(id)}" alt="${alt}" width="480" height="360">
+            <span class="now-badge">Now playing</span>
+          </div>`;
+        }
         return `<div class="media">
           <iframe
             src="${embedUrl(id, item.start, item.end)}"
@@ -657,9 +1025,9 @@
     function sectionFor(entry, tab) {
       if (tab === "songs") {
         return {
-          heading: "Top 5 Songs",
+          heading: "Top 25 Songs",
           ranked: true,
-          note: "Billboard Year-End Hot 100 singles.",
+          note: "Billboard Year-End Hot 100 singles. The top five are shown as full cards; 6–25 follow in a tighter list.",
           sources: entry.source ? [{ label: `Wikipedia: Billboard Year-End Hot 100 singles of ${state.year}`, url: entry.source }] : [],
           items: (entry.songs || []).map((s) => ({ ...s, sub: s.artist })),
         };
@@ -671,9 +1039,150 @@
 
     function renderTabs() {
       const entry = state.data.years[String(state.year)] || {};
-      $("tabs").innerHTML = TABS.filter((t) => t.id === "songs" ? !!entry.songs : !!entry[t.id]).map((t) =>
+      $("tabs").innerHTML = TABS.filter((t) => {
+        if (t.id === "songs") return !!entry.songs;
+        if (t.id === "movies") return !!(entry.movies || entry.tv);
+        return !!entry[t.id];
+      }).map((t) =>
         `<button class="tab" type="button" role="tab" id="tab-${t.id}" aria-selected="${t.id === state.tab}" data-tab="${t.id}">${t.label}</button>`
       ).join("");
+    }
+
+    function sourceLine(sources) {
+      if (!sources || !sources.length) return "";
+      const srcs = sources.map((x) =>
+        `<a href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.label)}</a>`).join("; ");
+      return ` Source: ${srcs}.`;
+    }
+
+    function sectionHeading(sec, tag, extra) {
+      const t = tag || "h2";
+      const badge = sec.badge ? `<span class="badge">${escapeHtml(sec.badge)}</span>` : "";
+      const title = `<${t}>${escapeHtml(sec.heading)}${badge}</${t}>`;
+      const row = extra ? `<div class="section-head-row">${title}${extra}</div>` : title;
+      return `${row}
+        <p class="section-note">${escapeHtml(sec.note || "")}${sourceLine(sec.sources)}</p>`;
+    }
+
+    const QUEUE_BUTTONS = `<div class="queue-actions">
+      <button type="button" class="queue-btn" id="playAllBtn">Play All</button>
+      <button type="button" class="queue-btn queue-btn-alt" id="countdownBtn">Countdown from 25</button>
+    </div>`;
+
+    function cardHtml(item, key, { ranked, isSong, compact } = {}) {
+      let rankCell;
+      if (item.rank) {
+        rankCell = `<div class="rank" aria-label="Rank ${item.rank}">${padRank(item.rank)}</div>`;
+      } else if (ranked) {
+        rankCell = `<div class="rank" aria-label="Rank ${item.rank}">${padRank(item.rank)}</div>`;
+      } else {
+        rankCell = `<div class="rank dot" aria-hidden="true">✦</div>`;
+      }
+      const badge = item.category
+        ? `<span class="cat-badge ${escapeHtml(String(item.category).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""))}">${escapeHtml(item.category)}</span>`
+        : "";
+      const playing = state.playingKey === key;
+      return `<article class="song${compact ? " compact" : ""}${playing ? " is-playing" : ""}"${key ? ` data-song-key="${escapeHtml(key)}"${playing ? ' id="playing-song"' : ""}` : ""}>
+        ${rankCell}
+        ${mediaHtml(item, key)}
+        <div class="meta">
+          ${badge}
+          <h3 class="title">${escapeHtml(item.title)}</h3>
+          ${isSong ? `<p class="artist">${escapeHtml(item.sub || "")}</p>` : `<p class="date">${escapeHtml(item.sub || "")}</p>${item.caption ? `<p class="caption">${escapeHtml(item.caption)}</p>` : ""}`}
+          ${item.youtubeId ? `${ytLink(item.youtubeId, item.start)}${clipTag(item)}` : ""}
+          ${creditHtml(item)}
+        </div>
+      </article>`;
+    }
+
+    function cardsFor(sec, tabId, opts = {}) {
+      const featured = opts.featuredCount;
+      if (featured && sec.items.length > featured) {
+        const top = sec.items.slice(0, featured).map((item, i) =>
+          cardHtml(item, `${state.year}-${tabId}-${i}`, { ranked: sec.ranked, isSong: opts.isSong })).join("");
+        const rest = sec.items.slice(featured).map((item, i) =>
+          cardHtml(item, `${state.year}-${tabId}-${i + featured}`, { ranked: sec.ranked, isSong: opts.isSong, compact: true })).join("");
+        return top + `<p class="more-note">Nos. ${featured + 1}–${sec.items.length}</p><div class="compact-grid">${rest}</div>`;
+      }
+      let html = "";
+      let lastGroup = null;
+      sec.items.forEach((item, i) => {
+        const group = item.group || "main";
+        if (group !== lastGroup) {
+          if (item.groupHeading) {
+            html += `<div class="subhead"><h3>${escapeHtml(item.groupHeading)}</h3>
+              <p class="section-note">${escapeHtml(item.groupNote || "")}${sourceLine(item.groupSources)}</p></div>`;
+          }
+          lastGroup = group;
+        }
+        html += cardHtml(item, `${state.year}-${tabId}-${i}`, { ranked: sec.ranked, isSong: opts.isSong });
+      });
+      return html;
+    }
+
+
+    const PRICE_ICONS = {
+      car: '<svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M7.8 7.2h8.4c.9 0 1.68.57 1.96 1.42L19.9 14.4H4.1l1.74-5.78c.28-.85 1.06-1.42 1.96-1.42ZM4 15.5h16v2.6a1.4 1.4 0 0 1-1.4 1.4h-1.1a1.4 1.4 0 0 1-1.4-1.4v-.15H7.9v.15a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 18.1v-2.6Zm3.3-.15a1.45 1.45 0 1 0 0-2.9 1.45 1.45 0 0 0 0 2.9Zm9.4 0a1.45 1.45 0 1 0 0-2.9 1.45 1.45 0 0 0 0 2.9Z"/></svg>',
+      house: '<svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 3.1 21.2 11.4h-2.1V20.8H4.9v-9.4H2.8L12 3.1Zm-2.2 10.2h4.4v6.3h-4.4v-6.3Z"/></svg>',
+      milk: '<svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.3 2h3.4v1.7h1.85l1.25 3.15V20.6c0 .77-.63 1.4-1.4 1.4H8.6c-.77 0-1.4-.63-1.4-1.4V6.85L8.45 3.7H10.3V2Z"/></svg>',
+      gas: '<svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6.2 6.1h8.1c.94 0 1.7.76 1.7 1.7V21H4.5V7.8c0-.94.76-1.7 1.7-1.7Zm1.7 2.7h4.8v3.4H7.9V8.8Zm9.1 2.4h1.55c.7 0 1.25.55 1.25 1.25v5.7a1.7 1.7 0 1 0 1.7-1.7v-4.2A3 3 0 0 0 18.4 9.4H16.2v1.8Z"/></svg>',
+      bread: '<svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 4.6c4.4 0 8 2.28 8 5.9v7.3A1.8 1.8 0 0 1 18.2 19.6H5.8A1.8 1.8 0 0 1 4 17.8V10.5c0-3.62 3.6-5.9 8-5.9Z"/></svg>',
+      chicken: '<svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.4 3.4c.55.15 1.05.7 1.15 1.25L17.8 3.4c.4-.35 1.05-.05.95.5l-.45 2.15C20.05 6.7 21 8.55 21 10.5c0 5.1-3.85 8.15-8.35 9.65-2.3.77-5.05.7-6.55-.95-1.5-1.65-1.05-4.2.2-6.05C7.85 10.4 10.7 5.7 15.4 5.7V3.4Zm1.15 5.45a1 1 0 1 1-1.4-1.4 1 1 0 0 1 1.4 1.4Z"/></svg>',
+      ticket: '<svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 7.2h18v2.15a2.55 2.55 0 0 0 0 5.1V17.6H3v-3.15a2.55 2.55 0 0 0 0-5.1V7.2Zm6.2.9v8.6h1.4V8.1H9.2Z"/></svg>',
+      plane: '<svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 10.15 4.1 5.4c-.7-.2-1.35.45-1.15 1.15L6.2 12 2.95 16.9c-.3.45.05 1.05.55 1.05h3.15L10 14.4l4.85 1.35L21 10.15Z"/></svg>',
+      jeans: '<svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 3h8l.15 2.6H7.85L8 3Zm-.05 3.7h8.1L14.35 21h-2.55L12 11.4 12.2 21H9.65L7.95 6.7Z"/></svg>'
+    };
+
+    function formatAdjusted(n) {
+      if (n == null || Number.isNaN(n)) return "—";
+      const abs = Math.abs(n);
+      const opts = abs >= 100
+        ? { style: "currency", currency: "USD", maximumFractionDigits: 0, minimumFractionDigits: 0 }
+        : { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 };
+      return n.toLocaleString("en-US", opts);
+    }
+
+    function priceCard(item, cpi) {
+      const missing = item.missing || item.price1969 == null;
+      const multiplier = cpi.latestValue / cpi.baseValue;
+      const adjusted = missing ? null : item.price1969 * multiplier;
+      const icon = PRICE_ICONS[item.icon] || PRICE_ICONS.ticket;
+      const then = missing
+        ? `<p class="price-then missing">Not found</p>`
+        : `<p class="price-then">${escapeHtml(item.display1969)}</p>`;
+      const now = missing
+        ? ""
+        : `<p class="price-now">in ${escapeHtml(cpi.adjustedIn)} <strong>${formatAdjusted(adjusted)}</strong></p>`;
+      const actual = item.todayActual != null
+        ? `<p class="price-actual"><span>Typical now</span>${escapeHtml(item.todayDisplay)} — ${escapeHtml(item.todayLabel)}</p>`
+        : "";
+      const src = item.sourceUrl
+        ? `<p class="price-src"><a href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">Source</a></p>`
+        : "";
+      return `<article class="price-card">
+        <div class="price-visual icon-${escapeHtml(item.icon || "ticket")}" aria-hidden="true">${icon}</div>
+        <div class="price-body">
+          <h3 class="price-name">${escapeHtml(item.name)}</h3>
+          ${item.unit ? `<p class="price-unit">${escapeHtml(item.unit)}</p>` : ""}
+          ${then}
+          ${now}
+          ${actual}
+          ${item.note ? `<p class="price-note">${escapeHtml(item.note)}</p>` : ""}
+          ${src}
+        </div>
+      </article>`;
+    }
+
+    function renderPrices(entry) {
+      const block = entry.prices;
+      if (!block) return false;
+      const cpi = block.cpi;
+      $("sectionHead").innerHTML = `<h2>${escapeHtml(block.heading || "Prices")}${block.badge ? `<span class="badge">${escapeHtml(block.badge)}</span>` : ""}</h2>
+        <p class="section-note">${escapeHtml(block.note || "")}</p>`;
+      const cards = (block.items || []).map((it) => priceCard(it, cpi)).join("");
+      $("list").innerHTML = `<div class="price-grid">${cards}</div>
+        <div class="cpi-foot">${escapeHtml(cpi.footnote)} <a href="${escapeHtml(cpi.sourceUrl)}" target="_blank" rel="noopener noreferrer">BLS CPI</a></div>`;
+      return true;
     }
 
     function renderList() {
@@ -687,35 +1196,250 @@
         return;
       }
       renderTabs();
+      if (state.tab === "prices") {
+        if (!renderPrices(entry)) { state.tab = "songs"; renderTabs(); return renderList(); }
+        return;
+      }
+      if (state.tab === "movies") {
+        const movies = sectionFor(entry, "movies");
+        const tv = sectionFor(entry, "tv");
+        if (!movies && !tv) { state.tab = "songs"; renderTabs(); return renderList(); }
+        head.innerHTML = movies ? sectionHeading(movies) : "";
+        let html = movies ? cardsFor(movies, "movies") : "";
+        if (tv) html += `<div class="subhead">${sectionHeading(tv)}</div>` + cardsFor(tv, "tv");
+        list.innerHTML = html;
+        return;
+      }
       let sec = sectionFor(entry, state.tab);
       if (!sec) { state.tab = "songs"; renderTabs(); sec = sectionFor(entry, "songs"); }
-      const srcs = (sec.sources || []).map((x) =>
-        `<a href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.label)}</a>`).join("; ");
-      head.innerHTML = `<h2>${escapeHtml(sec.heading)}${sec.ranked ? "" : '<span class="badge">NOTABLE, NOT RANKED</span>'}</h2>
-        <p class="section-note">${escapeHtml(sec.note || "")}${srcs ? ` Source: ${srcs}.` : ""}</p>`;
-      list.innerHTML = sec.items.map((item, i) => {
-        const key = `${state.year}-${state.tab}-${i}`;
-        const isSong = state.tab === "songs";
-        const rankCell = sec.ranked
-          ? `<div class="rank" aria-label="Rank ${item.rank}">${padRank(item.rank)}</div>`
-          : `<div class="rank dot" aria-hidden="true">✦</div>`;
-        return `<article class="song">
-          ${rankCell}
-          ${mediaHtml(item, key)}
-          <div class="meta">
-            <h3 class="title">${escapeHtml(item.title)}</h3>
-            ${isSong ? `<p class="artist">${escapeHtml(item.sub)}</p>` : `<p class="date">${escapeHtml(item.sub || "")}</p>${item.caption ? `<p class="caption">${escapeHtml(item.caption)}</p>` : ""}`}
-            ${item.youtubeId ? `${ytLink(item.youtubeId, item.start)}${clipTag(item)}` : ""}
-            ${creditHtml(item)}
-          </div>
-        </article>`;
-      }).join("");
+      head.innerHTML = sectionHeading(sec, "h2", state.tab === "songs" ? QUEUE_BUTTONS : "");
+      list.innerHTML = cardsFor(sec, state.tab, { isSong: state.tab === "songs", featuredCount: state.tab === "songs" ? 5 : 0 });
     }
+
+    function songItems() {
+      const entry = state.data && state.data.years[String(state.year)];
+      const sec = entry ? sectionFor(entry, "songs") : null;
+      return (sec && sec.items) ? sec.items : [];
+    }
+
+    function songKey(index) {
+      return `${state.year}-songs-${index}`;
+    }
+
+    function preloadYtApi() {
+      if (window.YT && window.YT.Player) return Promise.resolve();
+      if (state._ytApiPromise) return state._ytApiPromise;
+      state._ytApiPromise = new Promise((resolve) => {
+        const prev = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = () => {
+          if (typeof prev === "function") prev();
+          resolve();
+        };
+        if (!document.querySelector('script[src="https://www.youtube.com/iframe_api"]')) {
+          const s = document.createElement("script");
+          s.src = "https://www.youtube.com/iframe_api";
+          s.async = true;
+          document.head.appendChild(s);
+        }
+        if (window.YT && window.YT.Player) resolve();
+      });
+      return state._ytApiPromise;
+    }
+
+    function queueRow() {
+      return state.queue ? state.queue.order[state.queue.pos] : null;
+    }
+
+    function showNowPlaying(on) {
+      $("nowPlaying").hidden = !on;
+      document.body.classList.toggle("queue-active", !!on);
+    }
+
+    function updateQueueChrome() {
+      const row = queueRow();
+      if (!row) return;
+      const n = row.item.rank || (row.index + 1);
+      $("nowPlayingKicker").textContent = `Now playing · #${n}`;
+      $("nowPlayingTitle").textContent = row.item.title || "";
+      $("nowPlayingSub").textContent = row.item.sub || "";
+      const prev = document.querySelector('[data-queue="prev"]');
+      const next = document.querySelector('[data-queue="next"]');
+      if (prev) prev.disabled = state.queue.pos <= 0;
+      if (next) next.disabled = state.queue.pos >= state.queue.order.length - 1;
+    }
+
+    function scrollToSong(key) {
+      const el = document.getElementById("playing-song") || document.querySelector(`[data-song-key="${key}"]`);
+      if (!el) return;
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.setAttribute("tabindex", "-1");
+      try { el.focus({ preventScroll: true }); } catch (err) { el.focus(); }
+    }
+
+    function startSeconds(item) {
+      const n = Number(item.start);
+      return Number.isFinite(n) && n >= 0 ? n : null;
+    }
+
+    function endSeconds(item) {
+      const n = Number(item.end);
+      return Number.isFinite(n) && n > 0 ? n : null;
+    }
+
+    function videoOpts(item) {
+      const opts = { videoId: item.youtubeId };
+      const start = startSeconds(item);
+      const end = endSeconds(item);
+      if (start != null) opts.startSeconds = start;
+      if (end != null) opts.endSeconds = end;
+      return opts;
+    }
+
+    function playerVarsFor(item) {
+      const vars = {
+        autoplay: 1,
+        rel: 0,
+        modestbranding: 1,
+        playsinline: 1,
+        enablejsapi: 1,
+        origin: location.origin
+      };
+      const start = startSeconds(item);
+      const end = endSeconds(item);
+      if (start != null) vars.start = Math.floor(start);
+      if (end != null) vars.end = Math.floor(end);
+      return vars;
+    }
+
+    function ensurePlayerMount() {
+      const wrap = document.querySelector(".now-playing-video");
+      wrap.innerHTML = '<div id="ytQueueMount"></div>';
+    }
+
+    function destroyQueuePlayer() {
+      if (state.ytPlayer) {
+        try { state.ytPlayer.destroy(); } catch (err) {}
+        state.ytPlayer = null;
+      }
+    }
+
+    function playerIsReady() {
+      try {
+        return !!(state.ytPlayer && typeof state.ytPlayer.loadVideoById === "function" && state.ytPlayer.getIframe);
+      } catch (err) {
+        return false;
+      }
+    }
+
+    function createOrLoadPlayer(item) {
+      const start = () => {
+        if (playerIsReady()) {
+          try {
+            state.ytPlayer.loadVideoById(videoOpts(item));
+            return;
+          } catch (err) {}
+        }
+        destroyQueuePlayer();
+        ensurePlayerMount();
+        state.ytPlayer = new YT.Player("ytQueueMount", {
+          host: "https://www.youtube-nocookie.com",
+          videoId: item.youtubeId,
+          width: "168",
+          height: "94",
+          playerVars: playerVarsFor(item),
+          events: {
+            onReady(e) {
+              try { e.target.playVideo(); } catch (err) {}
+            },
+            onStateChange(e) {
+              if (window.YT && e.data === YT.PlayerState.ENDED) advanceQueue(1, { fromEnded: true });
+            },
+            onError() {
+              advanceQueue(1, { fromError: true });
+            }
+          }
+        });
+      };
+      if (window.YT && window.YT.Player) start();
+      else preloadYtApi().then(start);
+    }
+
+    function startQueue(mode, fromIndex) {
+      const items = songItems();
+      const playable = items
+        .map((item, index) => ({ item, index, key: songKey(index) }))
+        .filter((row) => row.item.youtubeId && row.item.embeddable !== false && !row.item.noClip);
+      let order;
+      if (mode === "countdown") order = playable.slice().reverse();
+      else if (mode === "single") order = playable.filter((row) => row.index === fromIndex);
+      else order = playable;
+      if (!order.length) return;
+      state.queue = { mode, order, pos: 0 };
+      state.playingKey = order[0].key;
+      showNowPlaying(true);
+      updateQueueChrome();
+      renderList();
+      scrollToSong(order[0].key);
+      createOrLoadPlayer(order[0].item);
+    }
+
+    function advanceQueue(delta, { fromEnded, fromError } = {}) {
+      if (window.__freezeQueue) return;
+      if (!state.queue) return;
+      const nextPos = state.queue.pos + delta;
+      if (nextPos < 0) return;
+      if (nextPos >= state.queue.order.length) {
+        if (fromEnded || fromError) stopQueue();
+        return;
+      }
+      state.queue.pos = nextPos;
+      const row = queueRow();
+      state.playingKey = row.key;
+      updateQueueChrome();
+      renderList();
+      scrollToSong(row.key);
+      createOrLoadPlayer(row.item);
+    }
+
+    function stopQueue() {
+      destroyQueuePlayer();
+      ensurePlayerMount();
+      state.queue = null;
+      state.playingKey = null;
+      showNowPlaying(false);
+      if (state.data) renderList();
+    }
+
+    window.__timeCapsuleQueue = function () {
+      const row = queueRow();
+      if (!row || !state.queue) return null;
+      let videoId = row.item.youtubeId;
+      try {
+        if (state.ytPlayer && typeof state.ytPlayer.getVideoData === "function") {
+          const data = state.ytPlayer.getVideoData();
+          if (data && data.video_id) videoId = data.video_id;
+        }
+      } catch (err) {}
+      let iframeSrc = "";
+      const iframe = document.querySelector("#nowPlaying iframe");
+      if (iframe) iframeSrc = iframe.src || "";
+      return {
+        mode: state.queue.mode,
+        pos: state.queue.pos,
+        length: state.queue.order.length,
+        index: row.index,
+        rank: row.item.rank || (row.index + 1),
+        title: row.item.title,
+        videoId,
+        iframeSrc,
+        hasPlayer: !!state.ytPlayer
+      };
+    };
 
     function setYear(year, { resetPlayer } = { resetPlayer: true }) {
       const y = Number(year);
       if (!state.years.includes(y)) return;
-      if (resetPlayer) state.playingKey = null;
+      if (resetPlayer) stopQueue();
       state.year = y;
       renderChrome();
       renderList();
@@ -738,16 +1462,36 @@
     $("list").addEventListener("click", (e) => {
       const btn = e.target.closest("[data-play]");
       if (!btn) return;
+      if (state.tab === "songs") {
+        const key = btn.dataset.play;
+        const idx = songItems().findIndex((_, i) => songKey(i) === key);
+        if (idx >= 0) startQueue("single", idx);
+        return;
+      }
+      stopQueue();
       state.playingKey = btn.dataset.play;
       renderList();
     });
     $("tabs").addEventListener("click", (e) => {
       const btn = e.target.closest("[data-tab]");
       if (!btn) return;
-      state.tab = btn.dataset.tab;
-      state.playingKey = null;
+      const next = btn.dataset.tab;
+      if (next !== "songs") stopQueue();
+      state.tab = next;
+      if (next !== "songs") state.playingKey = null;
       history.replaceState(null, "", `#${state.tab}`);
       renderList();
+    });
+    $("sectionHead").addEventListener("click", (e) => {
+      if (e.target.closest("#playAllBtn")) startQueue("all");
+      if (e.target.closest("#countdownBtn")) startQueue("countdown");
+    });
+    $("nowPlaying").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-queue]");
+      if (!btn) return;
+      if (btn.dataset.queue === "prev") advanceQueue(-1);
+      if (btn.dataset.queue === "next") advanceQueue(1);
+      if (btn.dataset.queue === "stop") stopQueue();
     });
 
     document.addEventListener("keydown", (e) => {
@@ -755,6 +1499,8 @@
       if (e.key === "ArrowLeft") stepYear(-1);
       if (e.key === "ArrowRight") stepYear(1);
     });
+
+    preloadYtApi();
 
     fetch("data.json")
       .then((r) => {
@@ -764,7 +1510,8 @@
       .then((data) => {
         state.data = data;
         state.years = Object.keys(data.years).map(Number).sort((a, b) => a - b);
-        const hashTab = location.hash.slice(1);
+        const rawHash = location.hash.slice(1);
+        const hashTab = TAB_ALIASES[rawHash] || rawHash;
         if (TABS.some((t) => t.id === hashTab)) state.tab = hashTab;
         setYear(state.years.includes(1969) ? 1969 : state.years[0]);
       })
