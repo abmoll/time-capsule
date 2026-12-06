@@ -378,10 +378,10 @@
             "rank": 1,
             "title": "Woodstock",
             "date": "August 15–18, 1969",
-            "caption": "About 400,000 people gathered on Max Yasgur’s farm in Bethel, New York, for “3 days of peace and music,” the year’s defining youth-culture event. British Movietone’s color newsreel was filed August 17, 1969, while the festival was still going. The archive print has no soundtrack.",
-            "youtubeId": "2dwxJsQIVws",
-            "videoTitle": "WOODSTOCK FOLK FESTIVAL - COLOUR - NO SOUND",
-            "channel": "British Movietone",
+            "caption": "About 400,000 people gathered on Max Yasgur’s farm in Bethel, New York, for “3 days of peace and music,” the year’s defining youth-culture event. This ABC News throwback marks the festival’s opening day, August 15, 1969, with archive footage and sound.",
+            "youtubeId": "hkBPhHX2Rtk",
+            "videoTitle": "August 15, 1969: Woodstock Music Festival",
+            "channel": "ABC News",
             "embeddable": true
           },
           {
@@ -390,11 +390,13 @@
             "rank": 2,
             "title": "Peace symbols",
             "date": "1969",
-            "caption": "The peace sign, already a protest emblem, became the year’s most visible wearable fad—buttons, jewelry, painted signs. This British Movietone color newsreel was shot in Central Park on October 15, 1969, the day of the Moratorium to End the War in Vietnam. The archive print has no soundtrack.",
-            "youtubeId": "jbid4PXVzV4",
-            "videoTitle": "CENTRAL PARK - COLOUR - NO SOUND",
-            "channel": "British Movietone",
-            "embeddable": true
+            "caption": "The peace sign, already a protest emblem, became the year’s most visible wearable fad—buttons, jewelry, painted signs. This AP Archive newsreel covers Moratorium Day, October 15, 1969, when millions across the US marched against the Vietnam War; speeches by Eugene McCarthy, John Lindsay, Dr. Benjamin Spock and Edward Kennedy appear in the film.",
+            "youtubeId": "WXxEbYPtTGc",
+            "videoTitle": "SYND 15-10-69 MILLIONS OF AMERICANS TAKE PART IN A MORATORIUM DAY PROTEST AGAINST THE VIETNAM WAR",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "start": 20,
+            "end": 110
           },
           {
             "group": "fashion",
@@ -404,13 +406,13 @@
             "rank": 1,
             "title": "Hippie style",
             "date": "1969",
-            "caption": "Long hair, headbands, beads and loose ethnic prints—the look that went mainstream in the Woodstock year. A British Pathé newsreel from a Paris boutique selling the style.",
-            "youtubeId": "LZUia0fBPX4",
-            "videoTitle": "Hippie Fashions In Paris (1969)",
-            "channel": "British Pathé",
+            "caption": "Long hair, headbands, beads and loose ethnic prints—the look that went mainstream in the Woodstock year. An AP Archive newsreel from November 13, 1969: gypsy-style fashions shown on a Paris runway.",
+            "youtubeId": "7RvXQcyLe1I",
+            "videoTitle": "SYND 13-11-69 GYPSY STYLES DISPLAYED AT PARIS FASHION SHOW",
+            "channel": "AP Archive",
             "embeddable": true,
             "start": 0,
-            "end": 76
+            "end": 100
           },
           {
             "group": "fashion",

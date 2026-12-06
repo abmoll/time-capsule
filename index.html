@@ -550,6 +550,23 @@
     .now-ctl:disabled { opacity: 0.35; cursor: default; }
     .now-ctl.stop { color: #1a1408; background: var(--gold); border-color: transparent; }
     body.queue-active { padding-bottom: 120px; }
+    .now-ctl.sound {
+      color: #1a1408; background: var(--gold); border-color: transparent; font-weight: 600;
+      animation: soundPulse 1.6s ease-in-out infinite;
+    }
+    .now-ctl.sound[hidden] { display: none !important; }
+    .now-ctl { white-space: nowrap; }
+    .now-playing-controls { flex-wrap: wrap; }
+    @keyframes soundPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(227,179,79,0.55); }
+      50% { box-shadow: 0 0 0 8px rgba(227,179,79,0); }
+    }
+    .sound-tap {
+      position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); z-index: 3;
+      appearance: none; border: 0; border-radius: 999px; padding: 9px 16px;
+      background: var(--gold); color: #1a1408; font: inherit; font-size: 13px; font-weight: 600;
+      cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    }
 
     .section-head h2 {
       margin: 0;
@@ -937,6 +954,7 @@
       <p class="now-playing-sub" id="nowPlayingSub"></p>
     </div>
     <div class="now-playing-controls">
+      <button type="button" class="now-ctl sound" data-queue="sound" id="soundBtn" hidden>Tap for sound</button>
       <button type="button" class="now-ctl" data-queue="prev">Previous</button>
       <button type="button" class="now-ctl" data-queue="next">Next</button>
       <button type="button" class="now-ctl" data-queue="full" aria-label="Watch full screen">Full screen</button>
@@ -955,12 +973,13 @@
       { id: "prices", label: "Prices" },
     ];
     const TAB_ALIASES = { news: "headlines", tv: "movies", stage: "fashion", theatre: "fashion", fads: "fashion", price: "prices", costs: "prices" };
-    const state = { data: null, years: [], year: 1969, tab: "songs", playingKey: null, queue: null, ytPlayer: null };
+    const state = { data: null, years: [], year: 1969, tab: "songs", playingKey: null, queue: null, ytPlayer: null, ytReady: false, pendingItem: null, cardPlayer: null, stallTimer: null, loadToken: 0 };
 
     const thumbUrl = (id) => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
     const watchUrl = (id, start) => `https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ""}`;
     const embedUrl = (id, start, end) => {
-      let u = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+      // Never add mute=1. enablejsapi lets us call unMute()/setVolume(100) on the card player.
+      let u = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
       if (start) u += `&start=${start}`;
       if (end) u += `&end=${end}`;
       return u;
@@ -1271,6 +1290,11 @@
     }
 
     function renderList() {
+      renderListCore();
+      attachCardPlayer();
+    }
+
+    function renderListCore() {
       const entry = state.data.years[String(state.year)];
       const list = $("list");
       const head = $("sectionHead");
@@ -1409,31 +1433,105 @@
       wrap.innerHTML = '<div id="ytQueueMount"></div>';
     }
 
+    // ---- Audio safety ---------------------------------------------------
+    // Browsers (and iPhone Safari especially) can start a scripted/auto-advanced
+    // video muted or not at all. We always ask for full volume, verify it, and
+    // fall back to a visible "Tap for sound" / "Tap to play" button that gives us
+    // a real user gesture.
+    function applyAudio(p) {
+      try { if (p && p.unMute) p.unMute(); } catch (err) {}
+      try { if (p && p.setVolume) p.setVolume(100); } catch (err) {}
+    }
+
+    function isSilenced(p) {
+      try { return !!(p.isMuted && p.isMuted()) || (p.getVolume && p.getVolume() === 0); } catch (err) { return false; }
+    }
+
+    function showSoundPrompt(kind) {
+      const b = $("soundBtn");
+      b.textContent = kind === "play" ? "Tap to play" : "Tap for sound";
+      b.dataset.kind = kind;
+      b.hidden = false;
+    }
+
+    function hideSoundPrompt() {
+      const b = $("soundBtn");
+      b.hidden = true;
+      delete b.dataset.kind;
+    }
+
+    function clearStallWatch() {
+      if (state.stallTimer) { clearTimeout(state.stallTimer); state.stallTimer = null; }
+    }
+
+    // If the player has not started playing a few seconds after we asked it to,
+    // the browser blocked scripted playback: ask for a tap.
+    function armStallWatch() {
+      clearStallWatch();
+      const token = state.loadToken;
+      state.stallTimer = setTimeout(() => {
+        if (token !== state.loadToken || !state.ytPlayer) return;
+        try {
+          const s = state.ytPlayer.getPlayerState();
+          if (s !== YT.PlayerState.PLAYING && s !== YT.PlayerState.BUFFERING && s !== YT.PlayerState.ENDED) showSoundPrompt("play");
+        } catch (err) {}
+      }, 4000);
+    }
+
+    // Re-check a few times after PLAYING: unmute, then if it is STILL muted
+    // (autoplay policy blocked unmute without a gesture) show the prompt.
+    function verifySound(p, token, onSilenced, onOk) {
+      applyAudio(p);
+      [0, 350, 1200].forEach((ms) => setTimeout(() => {
+        if (token !== state.loadToken) return;
+        try { if (p.getPlayerState() !== YT.PlayerState.PLAYING) return; } catch (err) { return; }
+        if (isSilenced(p)) { applyAudio(p); if (isSilenced(p)) onSilenced(); else onOk(); }
+        else onOk();
+      }, ms));
+    }
+
+    function userUnlockQueueAudio() {
+      const p = state.ytPlayer;
+      if (!p) return;
+      applyAudio(p);
+      try { p.playVideo(); } catch (err) {}
+      hideSoundPrompt();
+      // confirm after the gesture
+      const token = state.loadToken;
+      setTimeout(() => { if (token === state.loadToken && isSilenced(p)) showSoundPrompt("sound"); }, 600);
+    }
+
     function destroyQueuePlayer() {
+      clearStallWatch();
+      state.ytReady = false;
+      state.pendingItem = null;
       if (state.ytPlayer) {
         try { state.ytPlayer.destroy(); } catch (err) {}
         state.ytPlayer = null;
       }
+      hideSoundPrompt();
     }
 
-    function playerIsReady() {
-      try {
-        return !!(state.ytPlayer && typeof state.ytPlayer.loadVideoById === "function" && state.ytPlayer.getIframe);
-      } catch (err) {
-        return false;
-      }
-    }
-
+    // One YT.Player for the whole queue. Songs advance with loadVideoById so the
+    // same (already unmuted, already user-activated) player keeps playing.
     function createOrLoadPlayer(item) {
-      const start = () => {
-        if (playerIsReady()) {
+      state.loadToken += 1;
+      hideSoundPrompt();
+      const go = () => {
+        if (state.ytPlayer && state.ytReady) {
           try {
             state.ytPlayer.loadVideoById(videoOpts(item));
+            applyAudio(state.ytPlayer);
+            armStallWatch();
             return;
           } catch (err) {}
+          destroyQueuePlayer();
+        } else if (state.ytPlayer && !state.ytReady) {
+          state.pendingItem = item;   // player still booting: load when onReady fires
+          return;
         }
-        destroyQueuePlayer();
         ensurePlayerMount();
+        state.ytReady = false;
         state.ytPlayer = new YT.Player("ytQueueMount", {
           host: "https://www.youtube-nocookie.com",
           videoId: item.youtubeId,
@@ -1442,10 +1540,26 @@
           playerVars: playerVarsFor(item),
           events: {
             onReady(e) {
-              try { e.target.playVideo(); } catch (err) {}
+              state.ytReady = true;
+              applyAudio(e.target);
+              try {
+                if (state.pendingItem) { const next = state.pendingItem; state.pendingItem = null; e.target.loadVideoById(videoOpts(next)); }
+                else e.target.playVideo();
+              } catch (err) {}
+              applyAudio(e.target);
+              armStallWatch();
             },
             onStateChange(e) {
-              if (window.YT && e.data === YT.PlayerState.ENDED) advanceQueue(1, { fromEnded: true });
+              if (!window.YT) return;
+              if (e.data === YT.PlayerState.PLAYING) {
+                clearStallWatch();
+                verifySound(e.target, state.loadToken, () => showSoundPrompt("sound"), hideSoundPrompt);
+              } else if (e.data === YT.PlayerState.ENDED) {
+                advanceQueue(1, { fromEnded: true });
+              }
+            },
+            onAutoplayBlocked() {
+              showSoundPrompt("play");
             },
             onError() {
               advanceQueue(1, { fromError: true });
@@ -1453,8 +1567,48 @@
           }
         });
       };
-      if (window.YT && window.YT.Player) start();
-      else preloadYtApi().then(start);
+      if (window.YT && window.YT.Player) go();
+      else preloadYtApi().then(go);
+    }
+
+    // ---- In-card iframes (movies, headlines, fads...) ------------------
+    function destroyCardPlayer() {
+      if (state.cardPlayer) { try { state.cardPlayer.destroy(); } catch (err) {} state.cardPlayer = null; }
+    }
+
+    function attachCardPlayer() {
+      destroyCardPlayer();
+      if (state.queue || !state.playingKey) return;
+      const iframe = document.querySelector(".song.is-playing .media iframe");
+      if (!iframe) return;
+      const media = iframe.parentElement;
+      const addTap = () => {
+        if (media.querySelector(".sound-tap")) return;
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "sound-tap"; b.textContent = "Tap for sound";
+        b.addEventListener("click", () => {
+          const p = state.cardPlayer;
+          if (p) { applyAudio(p); try { p.playVideo(); } catch (err) {} }
+          b.remove();
+        });
+        media.appendChild(b);
+      };
+      preloadYtApi().then(() => {
+        if (!iframe.isConnected) return;
+        try {
+          state.cardPlayer = new YT.Player(iframe, {
+            events: {
+              onReady(e) { applyAudio(e.target); },
+              onStateChange(e) {
+                if (e.data !== YT.PlayerState.PLAYING) return;
+                applyAudio(e.target);
+                setTimeout(() => { if (isSilenced(e.target)) addTap(); else { const old = media.querySelector(".sound-tap"); if (old) old.remove(); } }, 500);
+              },
+              onAutoplayBlocked() { addTap(); }
+            }
+          });
+        } catch (err) {}
+      });
     }
 
     function startQueue(mode, fromIndex) {
@@ -1545,7 +1699,9 @@
         title: row.item.title,
         videoId,
         iframeSrc,
-        hasPlayer: !!state.ytPlayer
+        hasPlayer: !!state.ytPlayer,
+        ready: state.ytReady,
+        soundPrompt: !$("soundBtn").hidden ? $("soundBtn").textContent : null
       };
     };
 
@@ -1606,6 +1762,7 @@
       if (btn.dataset.queue === "stop") stopQueue();
       if (btn.dataset.queue === "full") enterFullScreen();
       if (btn.dataset.queue === "exitfull") exitFullScreen();
+      if (btn.dataset.queue === "sound") userUnlockQueueAudio();
     });
 
     document.addEventListener("keydown", (e) => {
