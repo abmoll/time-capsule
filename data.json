@@ -1,0 +1,58 @@
+{
+  "chart": "Billboard Year-End Hot 100 singles",
+  "sourceNote": "Year-end top 5 taken from Wikipedia's Billboard Year-End Hot 100 singles of YYYY pages. YouTube IDs are official artist, VEVO, or 'Provided to YouTube' topic uploads, verified with YouTube oEmbed.",
+  "minYear": 1959,
+  "maxYear": 2025,
+  "years": {
+    "1969": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1969",
+      "songs": [
+        {
+          "rank": 1,
+          "title": "Sugar, Sugar",
+          "artist": "The Archies",
+          "youtubeId": "j3plj_Xplus",
+          "videoTitle": "The Archies - Sugar, Sugar (Official Animated Music Video)",
+          "channel": "TheArchiesVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "Aquarius/Let the Sunshine In",
+          "artist": "The 5th Dimension",
+          "youtubeId": "VlrQ-bOzpkQ",
+          "videoTitle": "The 5th Dimension - Aquarius / Let the Sunshine In (The Flesh Failures) (Audio)",
+          "channel": "FifthDimensionVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "I Can't Get Next to You",
+          "artist": "The Temptations",
+          "youtubeId": "TYn_xGp-GWA",
+          "videoTitle": "I Can't Get Next To You",
+          "channel": "The Temptations - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Honky Tonk Women",
+          "artist": "The Rolling Stones",
+          "youtubeId": "urqALF0-dX4",
+          "videoTitle": "Honky Tonk Women",
+          "channel": "The Rolling Stones - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "Everyday People",
+          "artist": "Sly and the Family Stone",
+          "youtubeId": "YUUhDoCx8zc",
+          "videoTitle": "Sly & The Family Stone - Everyday People (Official Video)",
+          "channel": "SlyATFamilyStoneVEVO",
+          "embeddable": true
+        }
+      ]
+    }
+  }
+}
