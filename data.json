@@ -1,6 +1,6 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years); for 1933, before Billboard charts, Wikipedia's 'Top popular recordings 1933' compiled from Joel Whitburn's Pop Memories (24 recordings). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP members' survey for 2002), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1962 and 1964, domestic gross for 1979 and 2002, from Box Office Mojo for 2002). TV: Nielsen season ratings for the season that began that fall; for 1933, radio (Crossley ratings) stands in for TV. Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 2002 179.9; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States). \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years); for 1933 and 1943, before Billboard year-end charts, Wikipedia's 'Top popular recordings' lists compiled from Joel Whitburn's Pop Memories (24 recordings for 1933; 25 for 1943, scored from Billboard's weekly Best Selling Retail Records chart). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP year-end poll in the Britannica Book of the Year for 1943, AP survey of news executives for 1992 and AP members' survey for 2002), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1943, 1962 and 1964, domestic gross for 1979 and 2002; for 1985, 1992 and 2002, from Box Office Mojo). TV: Nielsen season ratings for the season that began that fall; for 1933 and 1943, radio stands in for TV (Crossley ratings for 1933, C.E. Hooper ratings for the 1943–44 season). Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1943 17.3, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 1985 107.6, 1992 140.3, 2002 179.9; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933 and 1943, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States, Series D 722). \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
@@ -723,6 +723,769 @@
             "displayThen": "$1,048",
             "note": "About $20.15 a week, or $0.50 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The Social Security Administration’s National Average Wage Index begins in 1951, so this card uses a different official series: average annual earnings of full-time employees.",
             "source": "U.S. Bureau of the Census, Historical Statistics of the United States, Colonial Times to 1970, Bicentennial Edition, Chapter D, Series D 722 (average annual earnings of full-time employees, compiled from the Office of Business Economics / Bureau of Economic Analysis): 1933, $1,048.",
+            "sourceUrl": "https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p1-chD.pdf",
+            "sourceUrl2": "https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html"
+          }
+        ]
+      }
+    },
+    "1943": {
+      "source": "https://en.wikipedia.org/wiki/1943_in_music#Top_popular_recordings_1943",
+      "songsMeta": {
+        "heading": "Top 25 Songs",
+        "note": "There were no Billboard year-end charts in 1943, so this list is not an official year-end ranking. It is Wikipedia’s “Top popular recordings 1943” (from the ‘1943 in music’ article), which scores each record by its weekly positions on Billboard’s ‘Best Selling Retail Records’ chart (regional charts set ranks 11–25), with details from Joel Whitburn’s Pop Memories 1890–1954 and the Discography of American Historical Recordings. Each rank is a specific recording, so a song can appear twice: “Pistol Packin’ Mama” (Al Dexter; Bing Crosby with the Andrews Sisters) and “As Time Goes By” (Jacques Renard; Rudy Vallee). Not every hit was new: Harry James and Frank Sinatra recorded “All or Nothing at All” in 1939, and both “As Time Goes By” records date from 1931; all three were reissued and became hits in 1943. During the 1942–44 musicians’ recording strike, labels recorded singers with vocal groups instead of orchestras, which is why Bing Crosby’s “Sunday, Monday or Always” and Dick Haymes’s records are a cappella. The top five are shown as full cards; 6–25 follow in a tighter list. Every clip is a period 78 rpm record transfer posted by The78Prof, so they are audio only.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1943 in music — Top popular recordings 1943",
+            "url": "https://en.wikipedia.org/wiki/1943_in_music#Top_popular_recordings_1943"
+          },
+          {
+            "label": "Wikipedia: 1942–1944 musicians’ strike",
+            "url": "https://en.wikipedia.org/wiki/1942%E2%80%931944_musicians%27_strike"
+          }
+        ]
+      },
+      "tabLabels": {
+        "movies": "Movies & Radio"
+      },
+      "songs": [
+        {
+          "rank": 1,
+          "title": "Paper Doll",
+          "artist": "The Mills Brothers",
+          "youtubeId": "yYGtbXCADWQ",
+          "videoTitle": "1943 HITS ARCHIVE: Paper Doll - Mills Brothers (a #1 record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "I’ve Heard That Song Before",
+          "artist": "Harry James and His Orchestra (vocal: Helen Forrest)",
+          "youtubeId": "cK0j8_N_dBg",
+          "videoTitle": "1943 HITS ARCHIVE: I’ve Heard That Song Before - Harry James (Helen Forrest, vocal) (a #1 record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "There Are Such Things",
+          "artist": "Tommy Dorsey and His Orchestra (vocal: Frank Sinatra & Pied Pipers)",
+          "youtubeId": "6lBmxVnhVW4",
+          "videoTitle": "1943 HITS ARCHIVE: There Are Such Things - Tommy Dorsey (Frank Sinatra & Pied Pipers) (a #1 record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Sunday, Monday or Always",
+          "artist": "Bing Crosby",
+          "youtubeId": "5jpH1__t2rU",
+          "videoTitle": "1943 HITS ARCHIVE: Sunday Monday Or Always - Bing Crosby (a cappella) (a #1 record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "Brazil",
+          "artist": "Xavier Cugat & His Waldorf-Astoria Orchestra",
+          "youtubeId": "U--LHqNwnUU",
+          "videoTitle": "1943 HITS ARCHIVE: Brazil - Xavier Cugat",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Pistol Packin’ Mama",
+          "artist": "Al Dexter and His Troopers",
+          "youtubeId": "EwsJDFgBO9k",
+          "videoTitle": "1943 HITS ARCHIVE: Pistol Packin’ Mama - Al Dexter (a #1 C&W and Pop record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "You’ll Never Know",
+          "artist": "Dick Haymes & the Song Spinners",
+          "youtubeId": "hLLOvnwA8H0",
+          "videoTitle": "1943 HITS ARCHIVE: You’ll Never Know - Dick Haymes (a cappella) (a #1 record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "I Had the Craziest Dream",
+          "artist": "Harry James and His Orchestra (vocal: Helen Forrest)",
+          "youtubeId": "iKjpoMqJrPw",
+          "videoTitle": "1943 HITS ARCHIVE: I Had The Craziest Dream - Harry James (Helen Forrest, vocal) (a #1 record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "All or Nothing at All",
+          "artist": "Harry James and His Orchestra (vocal: Frank Sinatra)",
+          "youtubeId": "5QpMycB7oNA",
+          "videoTitle": "1943 HITS ARCHIVE: All Or Nothing At All - Harry James & Frank Sinatra (recorded 1939)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "That Old Black Magic",
+          "artist": "Glenn Miller and His Orchestra",
+          "youtubeId": "uZI5ezWkUhQ",
+          "videoTitle": "1943 HITS ARCHIVE: That Old Black Magic - Glenn Miller (Skip Nelson & Mods, voc) (#1 record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "In the Blue of Evening",
+          "artist": "Tommy Dorsey and His Orchestra (vocal: Frank Sinatra)",
+          "youtubeId": "m27MhMAihLA",
+          "videoTitle": "1943 HITS ARCHIVE: In The Blue Of Evening - Tommy Dorsey (Frank Sinatra, vocal) (a #1 record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "You’d Be So Nice to Come Home To",
+          "artist": "Dinah Shore",
+          "youtubeId": "LT0DUeG1jJM",
+          "videoTitle": "1943 HITS ARCHIVE: You’d Be So Nice To Come Home To - Dinah Shore",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "It Can’t Be Wrong",
+          "artist": "Dick Haymes & the Song Spinners",
+          "youtubeId": "E2LSlBiqA3g",
+          "videoTitle": "1943 HITS ARCHIVE: It Can’t Be Wrong - Dick Haymes (a cappella)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "Velvet Moon",
+          "artist": "Harry James and His Orchestra",
+          "youtubeId": "IJhCBXXa8Fc",
+          "videoTitle": "1943 HITS ARCHIVE: Velvet Moon - Harry James",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "As Time Goes By",
+          "artist": "Jacques Renard & His Orchestra",
+          "youtubeId": "1r_Hwurz7H8",
+          "videoTitle": "1943 HITS ARCHIVE: As Time Goes By - Jacques Renard (Frank Munn, vocal) (recorded October 1931)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Pistol Packin’ Mama",
+          "artist": "Bing Crosby and the Andrews Sisters",
+          "youtubeId": "L6Mmch3hf8Q",
+          "videoTitle": "1943 HITS ARCHIVE: Pistol Packin’ Mama - Bing Crosby & Andrews Sisters",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "Why Don’t You Do Right?",
+          "artist": "Benny Goodman and His Orchestra (vocal: Peggy Lee)",
+          "youtubeId": "KSpgTew7iE0",
+          "videoTitle": "1943 HITS ARCHIVE: Why Don’t You Do Right - Benny Goodman (Peggy Lee, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "Moonlight Becomes You",
+          "artist": "Bing Crosby",
+          "youtubeId": "B3BKZiQnISs",
+          "videoTitle": "1943 HITS ARCHIVE: Moonlight Becomes You - Bing Crosby",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "It Started All Over Again",
+          "artist": "Tommy Dorsey and His Orchestra (vocal: Frank Sinatra)",
+          "youtubeId": "B3c4lDZireQ",
+          "videoTitle": "1943 HITS ARCHIVE: It Started All Over Again - Tommy Dorsey (Frank Sinatra & Pied Pipers, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "Why Don’t You Fall in Love with Me",
+          "artist": "Dinah Shore",
+          "youtubeId": "0vqzMKJSGRY",
+          "videoTitle": "1943 HITS ARCHIVE: Why Don’t You Fall In Love With Me? - Dinah Shore",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "As Time Goes By",
+          "artist": "Rudy Vallee & His Connecticut Yankees",
+          "youtubeId": "ewKuIWedBJE",
+          "videoTitle": "1943 HITS ARCHIVE: As Time Goes By - Rudy Vallee (recorded July 1931)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "For Me and My Gal",
+          "artist": "Judy Garland & Gene Kelly",
+          "youtubeId": "bGlufdUslfA",
+          "videoTitle": "1943 HITS ARCHIVE: For Me And My Gal - Judy Garland & Gene Kelly",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "I’ll Be Home for Christmas",
+          "artist": "Bing Crosby",
+          "youtubeId": "fnamkFCprT4",
+          "videoTitle": "1943 HITS ARCHIVE: I’ll Be Home For Christmas - Bing Crosby",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Comin’ In on a Wing and a Prayer",
+          "artist": "Song Spinners",
+          "youtubeId": "53bC2KCRAAI",
+          "videoTitle": "1943 HITS ARCHIVE: Comin’ In On A Wing And A Prayer - Song Spinners (a cappella) (a #1 record)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "I Heard You Cried Last Night",
+          "artist": "Harry James and His Orchestra",
+          "youtubeId": "NiLMR_OIfGM",
+          "videoTitle": "1943 HITS ARCHIVE: I Heard You Cried Last Night - Harry James (Helen Forrest, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        }
+      ],
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by domestic (US and Canada) theatrical rentals for films released in 1943, per Wikipedia’s ‘1943 in film’ table. Rentals are the studios’ share of box office, so they run lower than gross (the same measure used for 1933, 1962 and 1964). Star Spangled Rhythm premiered in New York on December 30, 1942 and opened nationwide on February 12, 1943; Wikipedia counts it as a 1943 release. Casablanca, also in general release in 1943, ranks seventh. Every clip is the film’s original trailer, mostly posted by fan or classic-trailer channels.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1943 in film",
+            "url": "https://en.wikipedia.org/wiki/1943_in_film"
+          },
+          {
+            "label": "Wikipedia: Star Spangled Rhythm",
+            "url": "https://en.wikipedia.org/wiki/Star_Spangled_Rhythm"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "This Is the Army",
+            "date": "$8.30M in rentals",
+            "caption": "Irving Berlin’s all-soldier musical, with George Murphy, Joan Leslie and Ronald Reagan. The original trailer, posted by Porkpie Cinema.",
+            "youtubeId": "ftDbY1LA45Y",
+            "videoTitle": "This Is The Army (1943) Trailer | George Murphy, Joan Leslie, Ronald Reagan",
+            "channel": "Porkpie Cinema",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "For Whom the Bell Tolls",
+            "date": "$6.30M in rentals",
+            "caption": "Gary Cooper and Ingrid Bergman in Paramount’s Technicolor film of Hemingway’s Spanish Civil War novel. The original trailer, from Rotten Tomatoes’ classic-trailers channel.",
+            "youtubeId": "ZKB-Suz_2DQ",
+            "videoTitle": "For Whom the Bell Tolls (1943) Official Trailer - Gary Cooper, Ingrid Bergman Movie HD",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "The Song of Bernadette",
+            "date": "$4.70M in rentals",
+            "caption": "Jennifer Jones as Bernadette of Lourdes in 20th Century Fox’s drama. The trailer, posted by 20th Century Studios as a #TBT trailer.",
+            "youtubeId": "tdyLL5koREM",
+            "videoTitle": "The Song Of Bernadette | #TBT Trailer | 20th Century FOX",
+            "channel": "20th Century Studios",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "Stage Door Canteen",
+            "date": "$4.35M in rentals",
+            "caption": "United Artists’ wartime revue set in the New York canteen where stars entertained servicemen. The original trailer, posted by MVD Entertainment Group; the sound is fairly quiet.",
+            "youtubeId": "aCiewXQ62oo",
+            "videoTitle": "Stage Door Canteen (1943) | Official Trailer",
+            "channel": "MVD Entertainment Group",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "Star Spangled Rhythm",
+            "date": "$3.85M in rentals",
+            "caption": "Paramount’s all-star wartime musical revue (premiered December 30, 1942; nationwide February 12, 1943). The original trailer, posted by The Old Hollywood Times, a classic-film channel.",
+            "youtubeId": "RfSkCvkJThU",
+            "videoTitle": "Star Spangled Rhythm - Trailer",
+            "channel": "The Old Hollywood Times",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 Radio Shows",
+        "noteLabel": "Radio",
+        "note": "Television had no regular network schedule in 1943, so radio takes TV’s place here, as it does for 1933. Ranked by C.E. Hooper ratings for the 1943–44 season (September 1943 to June 1944), from Jim Ramsburg’s Gold Time Radio list of the season’s top 50 network programs: Bob Hope 31.7, Fibber McGee & Molly 31.3, Red Skelton 29.9, all on NBC on Tuesday nights. Every clip is a full broadcast from that season posted by an old-time-radio fan channel; each card plays the first 150 seconds.",
+        "sources": [
+          {
+            "label": "Gold Time Radio: The 1943–44 season (C.E. Hooper ratings, from Jim Ramsburg’s Network Radio Ratings, 1932–1953)",
+            "url": "https://www.worldradiohistory.com/GOLDTIME-RADIO/the-1943-44-season.html"
+          },
+          {
+            "label": "Wikipedia: The Pepsodent Show (Bob Hope)",
+            "url": "https://en.wikipedia.org/wiki/The_Pepsodent_Show"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Bob Hope Show (Pepsodent)",
+            "date": "NBC · Hooper rating 31.7",
+            "caption": "Bob Hope’s Tuesday-night comedy show, the most-listened-to program of the 1943–44 season. The September 28, 1943 broadcast, with guest Orson Welles, posted by FrankNelsonNet.",
+            "youtubeId": "louWUppe97Y",
+            "videoTitle": "Bob Hope radio show 9/28/43 Orson Welles",
+            "channel": "FrankNelsonNet",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 2,
+            "title": "Fibber McGee & Molly",
+            "date": "NBC · Hooper rating 31.3",
+            "caption": "Jim and Marian Jordan’s small-town comedy. The December 21, 1943 episode, “Looking for a Christmas Tree,” posted by a fan channel.",
+            "youtubeId": "q3Jh8mrCJa0",
+            "videoTitle": "Fibber McGee & Molly Christmas 1943",
+            "channel": "OTR HALLOWEEN HOLIDAZE",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 3,
+            "title": "The Red Skelton Show (Raleigh)",
+            "date": "NBC · Hooper rating 29.9",
+            "caption": "Red Skelton’s comedy show, with Ozzie Nelson and Harriet Hilliard. The May 9, 1944 broadcast, late in the same season, posted by a fan channel.",
+            "youtubeId": "jkii7II8Dac",
+            "videoTitle": "The Red Skelton Show: May 9th, 1944.",
+            "channel": "Kendrick Sims",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1943, not by an official ranking. The Tony Awards did not exist until 1947, so theatre picks are two of the year’s biggest Broadway openings. Theatre clips are 1943 recordings by the original stars, so they are audio only. Most other clips are wartime films or later explainers, as noted on each card.",
+        "sources": [
+          {
+            "label": "Wikipedia: Victory garden",
+            "url": "https://en.wikipedia.org/wiki/Victory_garden"
+          },
+          {
+            "label": "Wikipedia: Bobby-soxer",
+            "url": "https://en.wikipedia.org/wiki/Bobby-soxer"
+          },
+          {
+            "label": "Wikipedia: Higher and Higher (film)",
+            "url": "https://en.wikipedia.org/wiki/Higher_and_Higher_(film)"
+          },
+          {
+            "label": "Wikipedia: Zoot Suit Riots",
+            "url": "https://en.wikipedia.org/wiki/Zoot_Suit_Riots"
+          },
+          {
+            "label": "Wikipedia: 1940s in Western fashion (L-85)",
+            "url": "https://en.wikipedia.org/wiki/1940s_in_Western_fashion"
+          },
+          {
+            "label": "Wikipedia: Oklahoma!",
+            "url": "https://en.wikipedia.org/wiki/Oklahoma!"
+          },
+          {
+            "label": "Wikipedia: One Touch of Venus",
+            "url": "https://en.wikipedia.org/wiki/One_Touch_of_Venus"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by reach in 1943. By May 1943 Americans had planted 18 million victory gardens, and Frank Sinatra’s screaming bobby-soxer fans were the year’s teen craze.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "Victory gardens",
+            "date": "1943",
+            "caption": "By May 1943 there were 18 million victory gardens in the U.S. (12 million in cities, 6 million on farms), and Eleanor Roosevelt planted one on the White House lawn. A wartime Office of Civilian Defense film, “The Gardens of Victory” (its exact year is not given), from Ball State University Libraries; the card plays the first 150 seconds.",
+            "youtubeId": "uBg1ND5X3tA",
+            "videoTitle": "The Gardens of Victory (WWII film)",
+            "channel": "Ball State University Libraries",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "Sinatra and the bobby-soxers",
+            "date": "1943",
+            "caption": "Teenage “bobby-soxers” mobbed Frank Sinatra after his December 1942 shows at New York’s Paramount Theatre. No sound footage of the fans was embeddable, so this is Sinatra singing “The Music Stopped” in Higher and Higher, his RKO musical released December 31, 1943, posted by Night Owl TV.",
+            "youtubeId": "818skKNPEWY",
+            "videoTitle": "Frank Sinatra - \"The Music Stopped\" from Higher and Higher (1943)",
+            "channel": "Night Owl TV",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1943, not by an official list.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "Zoot suits",
+            "date": "June 1943",
+            "caption": "The high-waisted, wide-legged zoot suit was worn mostly by young Mexican American, Black and Filipino American men. In the Zoot Suit Riots of June 3–8, 1943, servicemen in Los Angeles attacked zoot-suit wearers. A modern explainer from PBS American Experience, not 1943 footage.",
+            "youtubeId": "SisGQx5loKk",
+            "videoTitle": "PBS | How did the Zoot Suit Riots begin? | Zoot Suit Riots | American Experience | PBS",
+            "channel": "American Experience",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "L-85: rationed, slimmer styles",
+            "date": "1942–1943",
+            "caption": "From April 8, 1942, U.S. order L-85 limited fabric in clothing: no French cuffs, short hems, and skirts no more than 28 inches long, so 1943 styles were narrow and simple. A 2026 explainer by Vintage Threads with Colleen, not 1943 footage; the card plays the first 150 seconds.",
+            "youtubeId": "ivqFX_LmFVg",
+            "videoTitle": "The Wartime Order That Policed What Women Wore (L85 Restrictions)",
+            "channel": "Vintage Threads with Colleen",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Two of the biggest Broadway openings of 1943. There were no Tony Awards yet.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: Oklahoma!",
+                "url": "https://en.wikipedia.org/wiki/Oklahoma!"
+              },
+              {
+                "label": "Wikipedia: One Touch of Venus",
+                "url": "https://en.wikipedia.org/wiki/One_Touch_of_Venus"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "Oklahoma!",
+            "date": "Opened March 31, 1943",
+            "caption": "Rodgers and Hammerstein’s first musical ran an unprecedented 2,212 performances. Alfred Drake, the original Curly, sings “Oh, What a Beautiful Mornin’” on the original-cast album. Audio only.",
+            "youtubeId": "lyaCmhBg4H0",
+            "videoTitle": "1943 HITS ARCHIVE: Oh, What A Beautiful Mornin’ - Alfred Drake (“Oklahoma!” cast album)",
+            "channel": "The78Prof",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "One Touch of Venus",
+            "date": "Opened October 7, 1943",
+            "caption": "Kurt Weill’s musical, directed by Elia Kazan, ran 567 performances. Its stars, Mary Martin and Kenny Baker, sing “Speak Low” on a 1943 record. Audio only.",
+            "youtubeId": "2wgLe68psDQ",
+            "videoTitle": "Mary Martin, Kenny Baker - Speak Low! (1943)",
+            "channel": "Tube Radio",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1943",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press’s year-end poll of 1943’s biggest stories, as listed in the Britannica Book of the Year 1944: the Allies’ blueprint for winning the war and keeping the peace (their wartime conferences), Russia turning the tide, and the air war that “invaded Germany through the roof.” (The UPI editors’ poll used in other years did not carry a 1943 list we could find.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings. Newsreels from 1943 are often silent, so every clip was checked for sound.",
+        "sources": [
+          {
+            "label": "Associated Press year-end poll, in Britannica Book of the Year 1944 (Internet Archive)",
+            "url": "https://archive.org/details/britannicabookof030471mbp"
+          },
+          {
+            "label": "Wikipedia: Tehran Conference",
+            "url": "https://en.wikipedia.org/wiki/Tehran_Conference"
+          },
+          {
+            "label": "Wikipedia: Battle of Stalingrad",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+          },
+          {
+            "label": "Wikipedia: The Memphis Belle: A Story of a Flying Fortress",
+            "url": "https://en.wikipedia.org/wiki/The_Memphis_Belle:_A_Story_of_a_Flying_Fortress"
+          },
+          {
+            "label": "Wikipedia: Colossus computer",
+            "url": "https://en.wikipedia.org/wiki/Colossus_computer"
+          },
+          {
+            "label": "Wikipedia: Slinky",
+            "url": "https://en.wikipedia.org/wiki/Slinky"
+          },
+          {
+            "label": "Wikipedia: Count Fleet",
+            "url": "https://en.wikipedia.org/wiki/Count_Fleet"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Allies map out victory and the peace",
+            "date": "1943 (Tehran Conference, Nov. 28–Dec. 1)",
+            "caption": "Roosevelt, Churchill and Stalin meet together for the first time at Tehran, after earlier 1943 Allied conferences. British Movietone’s 1943 newsreel, re-posted in 2016 as “Today in History.”",
+            "category": "News",
+            "youtubeId": "QwvuGUqsXwo",
+            "videoTitle": "WWII: Tehran Conference - 1943  | Today in History | 28 Nov 16",
+            "channel": "British Movietone",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Russia turns the tide: Stalingrad",
+            "date": "Battle ends February 2, 1943",
+            "caption": "The German Sixth Army surrenders at Stalingrad, ending the battle on February 2, 1943, and Soviet forces push west for the rest of the year. British Movietone’s 1943 newsreel of the surrender, re-posted in 2020; the card plays the first 150 seconds.",
+            "category": "News",
+            "youtubeId": "njAjFqd5mp4",
+            "videoTitle": "Stalingrad Surrenders - 1943 | Movietone Moments | 31 Jan 20",
+            "channel": "British Movietone",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 3,
+            "title": "Germany “invaded through the roof”",
+            "date": "1943",
+            "caption": "U.S. and British bombers carry the war to Germany. William Wyler’s documentary The Memphis Belle (released 1944) follows a B-17 crew that, in May 1943, became one of the first U.S. heavy bomber crews to finish 25 missions. From the Library of Congress; the card plays the first 150 seconds.",
+            "category": "News",
+            "youtubeId": "DW4F_ZMrS3A",
+            "videoTitle": "The Memphis Belle: A Story of a Flying Fortress",
+            "channel": "Library of Congress",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "category": "Invention 1",
+            "title": "Colossus, an early electronic computer",
+            "date": "December 1943",
+            "caption": "Britain’s Colossus, built by Tommy Flowers’s team to break German codes, was working by December 1943 and in use at Bletchley Park in early 1944. A modern explainer from Bletchley Park, not 1943 footage; the card plays the first 150 seconds. There is no official “invention of the year” ranking for 1943.",
+            "rank": 4,
+            "youtubeId": "_ZJXb_eSvwI",
+            "videoTitle": "Colossus: The World's First Large-Scale Electronic Digital Computer - Part 1 | Bletchley Park",
+            "channel": "Bletchley Park",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "category": "Invention 2",
+            "title": "The Slinky",
+            "date": "1943",
+            "caption": "Naval engineer Richard James watched a spring “step” down after it fell off a shelf in 1943; the Slinky was first demonstrated and sold at Gimbels in Philadelphia on November 27, 1945. A short CNBC feature on James, posted by a fan, not 1943 footage. There is no official invention ranking for 1943.",
+            "rank": 5,
+            "youtubeId": "tCWgobuyUVM",
+            "videoTitle": "Richard T. James the Slinky Inventor -- CNBC spotlight",
+            "channel": "kguy70",
+            "embeddable": true
+          },
+          {
+            "category": "Sports",
+            "title": "Count Fleet wins the Triple Crown",
+            "date": "June 5, 1943",
+            "caption": "Count Fleet wins the Belmont Stakes by 25 lengths to become the sixth Triple Crown winner, after the Kentucky Derby and Preakness. A 35-second fan upload of the race film.",
+            "rank": 6,
+            "youtubeId": "kTQzv5ofrEw",
+            "videoTitle": "Count Fleet wins Triple Crown 1943",
+            "channel": "Marty Perlmutter",
+            "embeddable": true
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1943",
+        "note": "1943 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1943,
+          "baseLabel": "1943 annual average",
+          "baseValue": 17.3,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 7, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1943 annual average 17.3, October 2026 337.511, a 19.509× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": null,
+            "icon": "car",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No new cars were built for civilians from early 1942 to 1945.",
+            "source": "No 1943 new-car price exists: U.S. automobile factories stopped making civilian models in early February 1942 and switched to war production (Wikipedia, Rationing in the United States). The BEA average-spend series used for later years (via True Driving Cost) begins in 1967.",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Rationing_in_the_United_States",
+            "sourceUrl2": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "missing": true
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "Census series begins in 1963.",
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data from 1963; also FRED series MSPNHSUSA. No 1943 figure found.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "missing": true
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from 15.5¢ per qt, delivered",
+            "icon": "milk",
+            "priceThen": 0.62,
+            "displayThen": "62.0¢",
+            "note": null,
+            "source": "U.S. Bureau of Labor Statistics, Bulletin No. 799, Retail Prices of Food, 1942 and 1943 (1945), Table 4 (large cities combined, average for 1943): milk, fresh, delivered, 15.5¢ per quart. Gallon equivalent is 4 × 15.5¢ = 62.0¢.",
+            "sourceUrl": "https://fraser.stlouisfed.org/title/retail-prices-food-3963/retail-prices-food-1942-1943-494943",
+            "sourceUrl2": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0799_1945.pdf",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "regular leaded",
+            "icon": "gas",
+            "priceThen": 0.21,
+            "displayThen": "21¢",
+            "note": "Published to the nearest cent. Gasoline was rationed: most drivers’ “A” sticker allowed 3 to 4 gallons a week.",
+            "source": "U.S. Energy Information Administration (Annual Energy Review Table 5.4; Monthly Energy Review Table 9.4), via DOE Vehicle Technologies Fact #741: 1943 price of regular leaded gasoline including federal and state taxes, $0.21 per gallon. Rationing detail: Wikipedia, Rationing in the United States.",
+            "sourceUrl": "https://web.archive.org/web/20120927190913/https://www1.eere.energy.gov/vehiclesandfuels/facts/2012_fotw741.html",
+            "sourceUrl2": "https://en.wikipedia.org/wiki/Rationing_in_the_United_States",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 0.089,
+            "displayThen": "8.9¢",
+            "note": null,
+            "source": "U.S. Bureau of Labor Statistics, Bulletin No. 799, Retail Prices of Food, 1942 and 1943 (1945), Table 4 (large cities combined, average for 1943): bread, white, 8.9¢ per pound.",
+            "sourceUrl": "https://fraser.stlouisfed.org/title/retail-prices-food-3963/retail-prices-food-1942-1943-494943",
+            "sourceUrl2": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0799_1945.pdf",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "roasting, per lb",
+            "icon": "chicken",
+            "priceThen": 0.449,
+            "displayThen": "44.9¢",
+            "note": null,
+            "source": "U.S. Bureau of Labor Statistics, Bulletin No. 799, Retail Prices of Food, 1942 and 1943 (1945), Table 4 (large cities combined, average for 1943): poultry, roasting chickens, 44.9¢ per pound.",
+            "sourceUrl": "https://fraser.stlouisfed.org/title/retail-prices-food-3963/retail-prices-food-1942-1943-494943",
+            "sourceUrl2": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0799_1945.pdf",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "NATO’s series begins in 1948 ($0.36).",
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: the table starts in 1948, with no 1943 entry.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/",
+            "missing": true
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way coach fare",
+            "icon": "plane",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 1943 coast-to-coast fare found.",
+            "source": "No 1943 one-way New York–Los Angeles airline fare was found in an accessible source.",
+            "missing": true
+          },
+          {
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "full-time employees, Commerce/BEA",
+            "icon": "wage",
+            "priceThen": 1951,
+            "displayThen": "$1,951",
+            "note": "About $37.52 a week, or $0.94 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The Social Security Administration’s National Average Wage Index begins in 1951, so this card uses a different official series: average annual earnings of full-time employees (the same series used for 1933).",
+            "source": "U.S. Bureau of the Census, Historical Statistics of the United States, Colonial Times to 1970, Bicentennial Edition, Chapter D, Series D 722 (average annual earnings of full-time employees, compiled from the Office of Business Economics / Bureau of Economic Analysis): 1943, $1,951.",
             "sourceUrl": "https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p1-chD.pdf",
             "sourceUrl2": "https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html"
           }
@@ -3636,6 +4399,1466 @@
             "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
             "priceThen": 11479.46,
             "displayThen": "$11,479"
+          }
+        ]
+      }
+    },
+    "1985": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1985",
+      "songsMeta": {
+        "heading": "Top 25 Songs",
+        "note": "Billboard Year-End Hot 100 singles for 1985, as listed on Wikipedia. The top five are shown as full cards; 6–25 follow in a tighter list. Most clips are the song’s official music video, posted by the artist or label on YouTube years after 1985. Exceptions to note: “Part-Time Lover” is the official audio only (a still image), from Stevie Wonder’s channel, because no official video was embeddable; “I Want to Know What Love Is” and “St. Elmo’s Fire (Man in Motion)” are official videos posted by the reissue label Rhino; and “Cherish” is on a channel called KoolandthegangShow, which may not be the band’s official channel.",
+        "sources": [
+          {
+            "label": "Wikipedia: Billboard Year-End Hot 100 singles of 1985",
+            "url": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1985"
+          }
+        ]
+      },
+      "songs": [
+        {
+          "rank": 1,
+          "title": "Careless Whisper",
+          "artist": "George Michael",
+          "youtubeId": "izGwDsrQ1eQ",
+          "videoTitle": "George Michael - Careless Whisper (Official Video)",
+          "channel": "George Michael",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "Like a Virgin",
+          "artist": "Madonna",
+          "youtubeId": "s__rX_WL100",
+          "videoTitle": "Madonna - Like A Virgin (Official Video)",
+          "channel": "Madonna",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "Wake Me Up Before You Go-Go",
+          "artist": "Wham!",
+          "youtubeId": "pIgZ7gMze7A",
+          "videoTitle": "Wham! - Wake Me Up Before You Go-Go (Official Video)",
+          "channel": "WHAM!",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "I Want to Know What Love Is",
+          "artist": "Foreigner",
+          "youtubeId": "r3Pr1_v7hsw",
+          "videoTitle": "Foreigner - I Want To Know What Love Is (Official Music Video)",
+          "channel": "RHINO",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "I Feel for You",
+          "artist": "Chaka Khan",
+          "youtubeId": "YW0sxgYAmLM",
+          "videoTitle": "Chaka Khan - I Feel for You (Official Music Video) [HD Remaster]",
+          "channel": "Chaka Khan",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Out of Touch",
+          "artist": "Daryl Hall & John Oates",
+          "youtubeId": "D00M2KZH1J0",
+          "videoTitle": "Daryl Hall & John Oates - Out Of Touch (Official HD Video)",
+          "channel": "Daryl Hall & John Oates",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "Everybody Wants to Rule the World",
+          "artist": "Tears for Fears",
+          "youtubeId": "aGCdLKXNF3w",
+          "videoTitle": "Tears For Fears - Everybody Wants To Rule The World (Official Music Video)",
+          "channel": "Tears For Fears",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "Money for Nothing",
+          "artist": "Dire Straits",
+          "youtubeId": "wTP2RUD_cL0",
+          "videoTitle": "Dire Straits - Money For Nothing (Official Music Video)",
+          "channel": "Dire Straits",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "Crazy for You",
+          "artist": "Madonna",
+          "youtubeId": "DHutZXREZ0E",
+          "videoTitle": "Madonna - Crazy For You (Official Video)",
+          "channel": "Madonna",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Take On Me",
+          "artist": "a-ha",
+          "youtubeId": "djV11Xbc914",
+          "videoTitle": "a-ha - Take On Me (Official Video) [4K]",
+          "channel": "a-ha",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "Everytime You Go Away",
+          "artist": "Paul Young",
+          "youtubeId": "nfk6sCzRTbM",
+          "videoTitle": "Paul Young - Everytime You Go Away (Official Video)",
+          "channel": "PaulYoungVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "Easy Lover",
+          "artist": "Philip Bailey and Phil Collins",
+          "youtubeId": "JkRKT6T0QLg",
+          "videoTitle": "Philip Bailey, Phil Collins - Easy Lover",
+          "channel": "Philip Bailey",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "Can't Fight This Feeling",
+          "artist": "REO Speedwagon",
+          "youtubeId": "zpOULjyy-n8",
+          "videoTitle": "REO Speedwagon - Can't Fight This Feeling (Official HD Video)",
+          "channel": "REO Speedwagon",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "We Built This City",
+          "artist": "Starship",
+          "youtubeId": "IDI2WQJyE7I",
+          "videoTitle": "Starship - We Built This City (Official Music Video)",
+          "channel": "Starship",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "The Power of Love",
+          "artist": "Huey Lewis and the News",
+          "youtubeId": "wBl2QGAIx1s",
+          "videoTitle": "Huey Lewis & The News - The Power Of Love (Official Music Video)",
+          "channel": "hueylewisofficial",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Don't You (Forget About Me)",
+          "artist": "Simple Minds",
+          "youtubeId": "CdqoNKCCt7A",
+          "videoTitle": "Simple Minds - Don't You (Forget About Me)",
+          "channel": "Simple Minds",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "Cherish",
+          "artist": "Kool & the Gang",
+          "youtubeId": "s09LuDYX12g",
+          "videoTitle": "Kool & The Gang - Cherish",
+          "channel": "KoolandthegangShow",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "St. Elmo's Fire (Man in Motion)",
+          "artist": "John Parr",
+          "youtubeId": "dx7vNdAb5e4",
+          "videoTitle": "John Parr - St. Elmo's Fire (Man In Motion) (Official Music Video)",
+          "channel": "RHINO",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "The Heat Is On",
+          "artist": "Glenn Frey",
+          "youtubeId": "uZD8HKVKneI",
+          "videoTitle": "Glenn Frey - The Heat Is On (From \"Beverly Hills Cop\" Soundtrack)",
+          "channel": "GlennFreyVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "We Are the World",
+          "artist": "USA for Africa",
+          "youtubeId": "182f6dTagkU",
+          "videoTitle": "We Are The World (Official Music Video) [Enhanced Video Version]",
+          "channel": "USA For Africa",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "Shout",
+          "artist": "Tears for Fears",
+          "youtubeId": "Ye7FKc1JQe4",
+          "videoTitle": "Tears For Fears - Shout (Official Music Video)",
+          "channel": "Tears For Fears",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Part-Time Lover",
+          "artist": "Stevie Wonder",
+          "youtubeId": "bgmMpT_m-t4",
+          "videoTitle": "Part-Time Lover",
+          "channel": "Stevie Wonder",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Saving All My Love for You",
+          "artist": "Whitney Houston",
+          "youtubeId": "ewxmv2tyeRs",
+          "videoTitle": "Whitney Houston - Saving All My Love For You (Official HD Video)",
+          "channel": "Whitney Houston",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Heaven",
+          "artist": "Bryan Adams",
+          "youtubeId": "3eT464L1YRA",
+          "videoTitle": "Bryan Adams - Heaven (Official Music Video)",
+          "channel": "Bryan Adams",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "Everything She Wants",
+          "artist": "Wham!",
+          "youtubeId": "Yf_Lwe6p-Cg",
+          "videoTitle": "Wham! - Everything She Wants (Official Video)",
+          "channel": "WHAM!",
+          "embeddable": true
+        }
+      ],
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by total domestic (US and Canada) gross for films released in 1985, from Box Office Mojo’s 1985 page. Box Office Mojo also lists films still playing from 1984, such as Beverly Hills Cop; those are left out. The Color Purple and Out of Africa opened on December 20, 1985, so most of their gross came in 1986. Figures are total gross, including any later re-releases (Back to the Future, for example, earned $190.6M in 1985 itself).",
+        "sources": [
+          {
+            "label": "Box Office Mojo: 1985 domestic box office",
+            "url": "https://www.boxofficemojo.com/year/1985/"
+          },
+          {
+            "label": "Wikipedia: 1985 in film",
+            "url": "https://en.wikipedia.org/wiki/1985_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Back to the Future",
+            "date": "$212.3M domestic gross",
+            "caption": "Michael J. Fox time-travels to 1955 in a DeLorean. The original 1985 trailer, posted by Amblin Entertainment.",
+            "youtubeId": "WRrCVyT09ow",
+            "videoTitle": "BACK TO THE FUTURE (1985) | Theatrical Trailer | Amblin",
+            "channel": "Amblin Entertainment",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Rambo: First Blood Part II",
+            "date": "$150.4M domestic gross",
+            "caption": "Sylvester Stallone returns to Vietnam as John Rambo. The 1985 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "jtPNhGWxY4g",
+            "videoTitle": "Rambo: First Blood Part II (1985) Trailer #1",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Rocky IV",
+            "date": "$127.9M domestic gross",
+            "caption": "Rocky Balboa takes on the Soviet boxer Ivan Drago. The 1985 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "mIE5HYkzvV0",
+            "videoTitle": "Rocky IV Official Trailer #1 - Burt Young Movie (1985) HD",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "The Color Purple",
+            "date": "$94.2M domestic gross",
+            "caption": "Steven Spielberg’s film of Alice Walker’s novel, with Whoopi Goldberg and Oprah Winfrey; opened December 20, 1985. The theatrical trailer, posted by Amblin Entertainment.",
+            "youtubeId": "yFMCW5-jdqM",
+            "videoTitle": "THE COLOR PURPLE (1985) | Theatrical Trailer #2 | Amblin",
+            "channel": "Amblin Entertainment",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "Out of Africa",
+            "date": "$87.1M domestic gross",
+            "caption": "Meryl Streep and Robert Redford in the year’s Best Picture winner; opened December 20, 1985. The 1985 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "2EW2kNCmZZ0",
+            "videoTitle": "Out of Africa Official Trailer #1 - Robert Redford, Meryl Streep Movie (1985) HD",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 TV Shows",
+        "note": "Nielsen ratings for the 1985–86 season (September 1985 to April 1986). Each clip comes from that season. The Cosby Show clip is a full season 2 episode posted by a fan channel, not by the show’s owners; the card plays it from the start.",
+        "sources": [
+          {
+            "label": "Wikipedia: Top-rated United States television programs of 1985–86",
+            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1985%E2%80%9386"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Cosby Show",
+            "date": "NBC · Nielsen rating 33.7",
+            "caption": "Season 2, episode 4, “The Juicer” (1985), from an unofficial fan channel.",
+            "youtubeId": "nT_H68BH3Fc",
+            "videoTitle": "Season 2 Episode 04-The Juicer",
+            "channel": "cosbyshow",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Family Ties",
+            "date": "NBC · Nielsen rating 30.0",
+            "caption": "Official clip from season 4 (1985–86): the Keatons meet Mallory’s new boyfriend, Nick. From the show’s official channel.",
+            "youtubeId": "ydRnKbTfDsw",
+            "videoTitle": "Family Ties - Season 4 - The Keatons meet Nick",
+            "channel": "Family Ties",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Murder, She Wrote",
+            "date": "CBS · Nielsen rating 25.3",
+            "caption": "Official clip from season 2 (1985–86), “Sing a Song of Murder,” in which Angela Lansbury also plays Jessica’s cousin Emma McGill. From the show’s official channel.",
+            "youtubeId": "VJfoX336uM0",
+            "videoTitle": "Emma McGill Catches The Suspect | Murder, She Wrote",
+            "channel": "Murder, She Wrote",
+            "embeddable": true
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1985, not by an official ranking. Theatre picks are the 1985 Tony winner for Best Musical and the biggest new musical of late 1985.",
+        "sources": [
+          {
+            "label": "Wikipedia: Teddy Ruxpin",
+            "url": "https://en.wikipedia.org/wiki/Teddy_Ruxpin"
+          },
+          {
+            "label": "Wikipedia: New Coke",
+            "url": "https://en.wikipedia.org/wiki/New_Coke"
+          },
+          {
+            "label": "Wikipedia: Miami Vice",
+            "url": "https://en.wikipedia.org/wiki/Miami_Vice"
+          },
+          {
+            "label": "Wikipedia: Madonna wannabe",
+            "url": "https://en.wikipedia.org/wiki/Madonna_wannabe"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by reach in 1985.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "Teddy Ruxpin",
+            "date": "1985",
+            "caption": "The storytelling animatronic bear, whose mouth and eyes moved with a cassette, was one of the best-selling toys of 1985 and 1986. A 1985 TV commercial, posted by a fan.",
+            "youtubeId": "xFX8ua5uTXY",
+            "videoTitle": "1985 Teddy Ruxpin Commercial",
+            "channel": "Beta MAX",
+            "embeddable": true
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "New Coke",
+            "date": "April 23 – July 11, 1985",
+            "caption": "Coca-Cola replaced its formula on April 23, 1985, then brought the original back as “Coca-Cola Classic” 79 days later after a public outcry. The CBS Evening News report on the launch, from its own channel.",
+            "youtubeId": "a8j97dOLsyk",
+            "videoTitle": "1985: Coca-Cola launches new Coke",
+            "channel": "CBS Evening News",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1985, not by an official list.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "The Miami Vice look",
+            "date": "1984–1986",
+            "caption": "Pastel T-shirts under unstructured Armani-style jackets, no socks: Miami Vice (which premiered in 1984) set men’s fashion. A compilation of the show’s looks from its official channel; the card plays the first 150 seconds.",
+            "youtubeId": "joInaJHzdA4",
+            "videoTitle": "The Best Looks | Miami Style  | Miami Vice",
+            "channel": "Miami Vice",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "Madonna “wannabes”",
+            "date": "1985",
+            "caption": "Lace gloves, crucifixes, layered bangles and hair bows. Time’s May 27, 1985 cover story popularized the term “Madonna wannabe.” A 36-second fan video of fans dressed up for her 1985 Virgin Tour.",
+            "youtubeId": "U6A3qmXbN1I",
+            "videoTitle": "1985 Virgin Tour Madonna Wannabe",
+            "channel": "Lara Wineman",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "The 1985 Best Musical Tony winner, and the musical that opened in December 1985 and won the next year.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 39th Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/39th_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: Big River (musical)",
+                "url": "https://en.wikipedia.org/wiki/Big_River_(musical)"
+              },
+              {
+                "label": "Wikipedia: The Mystery of Edwin Drood (musical)",
+                "url": "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_(musical)"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "Big River",
+            "date": "Opened April 25, 1985",
+            "caption": "Roger Miller’s Huckleberry Finn musical won seven Tony Awards, including Best Musical, on June 2, 1985, and ran 1,005 performances. The cast’s 1985 Tony Awards performance, posted by a fan.",
+            "youtubeId": "0dDYPWDOaRM",
+            "videoTitle": "Big River | 1985 Tony Awards",
+            "channel": "Matt Hagmeier Curtis",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "The Mystery of Edwin Drood",
+            "date": "Opened December 2, 1985",
+            "caption": "Rupert Holmes’s musical, in which the audience votes on the ending, ran 608 performances and won Best Musical at the 1986 Tonys. “Off to the Races” from the original-cast album, led by George Rose. Audio only.",
+            "youtubeId": "d6dx9ptzusw",
+            "videoTitle": "Off To The Races (Chairman, Durdles, Deputy, With Ensemble)",
+            "channel": "George Rose - Topic",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1985",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top three “most significant stories” in UPI’s 1985 year-end poll of editors at its subscriber newspapers, radio and TV stations (December 13, 1985). Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings.",
+        "sources": [
+          {
+            "label": "UPI Archives: Here are the top news stories for 1985 (December 13, 1985)",
+            "url": "https://www.upi.com/Archives/1985/12/13/Here-are-the-top-news-stories-for-1985-determined/5903503298000/"
+          },
+          {
+            "label": "Wikipedia: Geneva Summit (1985)",
+            "url": "https://en.wikipedia.org/wiki/Geneva_Summit_(1985)"
+          },
+          {
+            "label": "Wikipedia: 1983–1985 famine in Ethiopia",
+            "url": "https://en.wikipedia.org/wiki/1983%E2%80%931985_famine_in_Ethiopia"
+          },
+          {
+            "label": "Wikipedia: Windows 1.0",
+            "url": "https://en.wikipedia.org/wiki/Windows_1.0"
+          },
+          {
+            "label": "Wikipedia: Nintendo Entertainment System",
+            "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
+          },
+          {
+            "label": "Wikipedia: Pete Rose",
+            "url": "https://en.wikipedia.org/wiki/Pete_Rose"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Reagan and Gorbachev meet in Geneva",
+            "date": "November 19–21, 1985",
+            "caption": "Ronald Reagan and Mikhail Gorbachev hold their first summit. CBS News archive footage; the card plays the first 150 seconds.",
+            "category": "News",
+            "youtubeId": "g9k7nOZtMI8",
+            "videoTitle": "From the archives: Reagan, Gorbachev meet for first time in 1985",
+            "channel": "CBS News",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 2,
+            "title": "South Africa: violence and pressure to end apartheid",
+            "date": "1985",
+            "caption": "South Africa declares a state of emergency in July 1985 as protests spread through Black townships. An AP report from August 2, 1985.",
+            "category": "News",
+            "youtubeId": "l_gvfGjybio",
+            "videoTitle": "South Africa: State of Emergency Kindles Black Defiance (A)",
+            "channel": "AP Archive",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Famine in Africa",
+            "date": "1985",
+            "caption": "Famine in Ethiopia drives the year’s Live Aid concerts and “We Are the World.” An October 1985 TV report from Ethiopia, posted by a fan history channel; the card plays the first 150 seconds.",
+            "category": "News",
+            "youtubeId": "R6SonCHFL0U",
+            "videoTitle": "Ethiopia - A year after the world's largest famine relief operation October 1985",
+            "channel": "Biniam Hirut's History Tube",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "category": "Invention 1",
+            "title": "Microsoft Windows 1.0",
+            "date": "November 20, 1985",
+            "caption": "Microsoft ships Windows 1.0. Steve Ballmer’s TV commercial for it is from 1986, the year after launch, re-posted by Guru3D.com. There is no official “invention of the year” ranking for 1985.",
+            "rank": 4,
+            "youtubeId": "OonpXElRLVw",
+            "videoTitle": "Microsoft Windows 1.0 Commercial With Steve Ballmer 1986",
+            "channel": "Guru3D.com",
+            "embeddable": true
+          },
+          {
+            "category": "Invention 2",
+            "title": "The Nintendo Entertainment System",
+            "date": "October 18, 1985",
+            "caption": "Nintendo test-launches the NES in New York City, helping revive the U.S. home video game business after the 1983 crash. The first NES TV commercial (1985), posted by a fan.",
+            "rank": 5,
+            "youtubeId": "jbijYdtApRg",
+            "videoTitle": "The Very First NES Television Commercial (from 1985)",
+            "channel": "Super Nintendan",
+            "embeddable": true
+          },
+          {
+            "category": "Sports",
+            "title": "Pete Rose passes Ty Cobb",
+            "date": "September 11, 1985",
+            "caption": "Pete Rose singles off San Diego’s Eric Show for hit No. 4,192, breaking Ty Cobb’s career record. From MLB’s channel; the card plays the first 150 seconds.",
+            "rank": 6,
+            "youtubeId": "dWdtSTfAbR8",
+            "videoTitle": "SD@CIN: Rose becomes hit king with No. 4,192",
+            "channel": "MLB",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1985",
+        "note": "1985 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1985,
+          "baseLabel": "1985 annual average",
+          "baseValue": 107.6,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 7, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1985 annual average 107.6, October 2026 337.511, a 3.137× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": "avg. new-car spend",
+            "icon": "car",
+            "priceThen": 11838,
+            "displayThen": "$11,838",
+            "note": "What buyers actually spent, not quality-adjusted.",
+            "source": "U.S. Bureau of Economic Analysis, NIPA Underlying Detail Table 7.2.5S, as compiled by True Driving Cost (updated September 26, 2026): 1985 average new-car spend $11,838.",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time"
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": 84300,
+            "displayThen": "$84,300",
+            "note": null,
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data (1985 median $84,300); also FRED series MSPNHSUSA.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA"
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from $1.13 per ½ gal, in stores",
+            "icon": "milk",
+            "priceThen": 2.268,
+            "displayThen": "$2.27",
+            "note": "Average of the 12 monthly prices. BLS’s per-gallon series has no 1985 data, so this is twice the half-gallon price.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000709111 (milk, fresh, whole, fortified, per ½ gallon): mean of the twelve 1985 monthly prices, $1.134. Gallon equivalent is 2 × $1.134 = $2.268.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000709111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "unleaded regular",
+            "icon": "gas",
+            "priceThen": 1.202,
+            "displayThen": "$1.20",
+            "note": "Leaded regular averaged $1.115.",
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RUUCUUS, annual 1985, unleaded regular including taxes, $1.202 (leaded regular, RLUCUUS, $1.115).",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.04",
+            "sourceUrl2": "https://www.eia.gov/totalenergy/data/monthly/",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 0.553,
+            "displayThen": "55.3¢",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000702111 (bread, white, pan, per lb): mean of the twelve 1985 monthly prices, $0.553.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000702111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "whole, fresh, per lb",
+            "icon": "chicken",
+            "priceThen": 0.763,
+            "displayThen": "76.3¢",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000706111 (chicken, fresh, whole, per lb): mean of the twelve 1985 monthly prices, $0.763.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000706111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": 3.55,
+            "displayThen": "$3.55",
+            "note": null,
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: 1985, $3.55.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/"
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way jet coach fare",
+            "icon": "plane",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "Fares varied widely after 1978 deregulation; no single dated 1985 coach fare found.",
+            "source": "Airlines were deregulated in 1978, and by 1985 they sold many competing discount and coach fares on New York–Los Angeles. No single, dated standard coach fare for 1985 was found in an accessible source.",
+            "missing": true
+          },
+          {
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "priceThen": 16822.51,
+            "displayThen": "$16,823",
+            "note": "About $323.51 a week, or $8.09 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 1985, $16,822.51. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html"
+          }
+        ]
+      }
+    },
+    "1992": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1992",
+      "songsMeta": {
+        "heading": "Top 25 Songs",
+        "note": "Billboard Year-End Hot 100 singles for 1992, as listed on Wikipedia. The top five are shown as full cards; 6–25 follow in a tighter list. Most clips are the song’s official music video, posted by the artist or label on YouTube years after 1992. Exceptions to note: “Tears in Heaven” is Eric Clapton’s official live video from his MTV Unplugged taping (January 1992, as reissued), not the single’s music video; “I’ll Be There” is Mariah Carey’s MTV Unplugged performance, which is the recording that became the hit; “All 4 Love” is the official video as posted by the reissue label Rhino; and “Just Another Day” is on a Jon Secada fan channel, because no official upload was embeddable.",
+        "sources": [
+          {
+            "label": "Wikipedia: Billboard Year-End Hot 100 singles of 1992",
+            "url": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1992"
+          }
+        ]
+      },
+      "songs": [
+        {
+          "rank": 1,
+          "title": "End of the Road",
+          "artist": "Boyz II Men",
+          "youtubeId": "zDKO6XYXioc",
+          "videoTitle": "Boyz II Men - End Of The Road",
+          "channel": "Boyz II Men",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "Baby Got Back",
+          "artist": "Sir Mix-a-Lot",
+          "youtubeId": "X53ZSxkQ3Ho",
+          "videoTitle": "Sir Mix-A-Lot - Baby Got Back (Official Music Video)",
+          "channel": "SirMixAlotChannel",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "Jump",
+          "artist": "Kris Kross",
+          "youtubeId": "010KyIQjkTk",
+          "videoTitle": "Kris Kross - Jump (Official Video)",
+          "channel": "Kris Kross",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Save the Best for Last",
+          "artist": "Vanessa Williams",
+          "youtubeId": "5EdmHSTwmWY",
+          "videoTitle": "Vanessa Williams - Save The Best For Last",
+          "channel": "Vanessa Williams",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "Baby-Baby-Baby",
+          "artist": "TLC",
+          "youtubeId": "Q2H6pTtEVlo",
+          "videoTitle": "TLC - Baby-Baby-Baby (Official Video)",
+          "channel": "TLC",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Tears in Heaven",
+          "artist": "Eric Clapton",
+          "youtubeId": "tUU1GLMdnkM",
+          "videoTitle": "Eric Clapton - Tears In Heaven [Unplugged...Over 30 Years Later] (Official Live Video)",
+          "channel": "Eric Clapton",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "My Lovin' (You're Never Gonna Get It)",
+          "artist": "En Vogue",
+          "youtubeId": "JIuYQ_4TcXg",
+          "videoTitle": "En Vogue - My Lovin' (You're Never Gonna Get It) (Official Music Video) [HD]",
+          "channel": "En Vogue",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "Under the Bridge",
+          "artist": "Red Hot Chili Peppers",
+          "youtubeId": "GLvohMXgcBo",
+          "videoTitle": "Red Hot Chili Peppers - Under The Bridge [Official Music Video]",
+          "channel": "Red Hot Chili Peppers",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "All 4 Love",
+          "artist": "Color Me Badd",
+          "youtubeId": "cVV7Y5qzbiY",
+          "videoTitle": "Color Me Badd - All 4 Love (Official Music Video)",
+          "channel": "RHINO",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Just Another Day",
+          "artist": "Jon Secada",
+          "youtubeId": "B6LhWbQthAI",
+          "videoTitle": "Jon Secada - Just Another Day",
+          "channel": "JON SECADA - Latin Crossover King LCK",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "I Love Your Smile",
+          "artist": "Shanice",
+          "youtubeId": "ysYyCElzB0A",
+          "videoTitle": "Shanice - I Love Your Smile",
+          "channel": "Shanice Wilson",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "To Be with You",
+          "artist": "Mr. Big",
+          "youtubeId": "L6-uJLteKek",
+          "videoTitle": "Mr. Big - To Be With You 4K Video",
+          "channel": "Mr. Big",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "I'm Too Sexy",
+          "artist": "Right Said Fred",
+          "youtubeId": "K-1B81eM5Yk",
+          "videoTitle": "Right Said Fred - I'm Too Sexy (Legacy Mix) | Official Music Video",
+          "channel": "Right Said Fred",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "Black or White",
+          "artist": "Michael Jackson",
+          "youtubeId": "F2AitTPI5U0",
+          "videoTitle": "Michael Jackson - Black Or White (Official Video - Shortened Version)",
+          "channel": "Michael Jackson",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "Achy Breaky Heart",
+          "artist": "Billy Ray Cyrus",
+          "youtubeId": "byQIPdHMpjc",
+          "videoTitle": "Billy Ray Cyrus - Achy Breaky Heart (Official Music Video)",
+          "channel": "Billy Ray Cyrus",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "I'll Be There",
+          "artist": "Mariah Carey",
+          "youtubeId": "UIt3dx4an9c",
+          "videoTitle": "Mariah Carey - I'll Be There (Live on MTV Unplugged)",
+          "channel": "Mariah Carey",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "November Rain",
+          "artist": "Guns N' Roses",
+          "youtubeId": "8SbUC-UaAxE",
+          "videoTitle": "Guns N' Roses - November Rain",
+          "channel": "Guns N' Roses",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "Life Is a Highway",
+          "artist": "Tom Cochrane",
+          "youtubeId": "U3sMjm9Eloo",
+          "videoTitle": "Tom Cochrane - Life Is A Highway (Official Video)",
+          "channel": "Tom Cochrane",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "Remember the Time",
+          "artist": "Michael Jackson",
+          "youtubeId": "LeiFF0gvqcc",
+          "videoTitle": "Michael Jackson - Remember the Time (Official Video - Upscaled)",
+          "channel": "Michael Jackson",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "Finally",
+          "artist": "CeCe Peniston",
+          "youtubeId": "xk8mm1Qmt-Y",
+          "videoTitle": "CeCe Peniston - Finally (Official Music Video)",
+          "channel": "CeCePenistonVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "This Used to Be My Playground",
+          "artist": "Madonna",
+          "youtubeId": "RhXDO2a3-sE",
+          "videoTitle": "Madonna - This Used To Be My Playground (Official Video)",
+          "channel": "Madonna",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Sometimes Love Just Ain't Enough",
+          "artist": "Patty Smyth and Don Henley",
+          "youtubeId": "qdzbjUWu2VU",
+          "videoTitle": "Patty Smyth - Sometimes Love Just Ain't Enough ft. Don Henley",
+          "channel": "Patty Smyth",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Can't Let Go",
+          "artist": "Mariah Carey",
+          "youtubeId": "yU1knfz15xI",
+          "videoTitle": "Mariah Carey - Can't Let Go (Official HD Video)",
+          "channel": "Mariah Carey",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Jump Around",
+          "artist": "House of Pain",
+          "youtubeId": "jrL_LzX5wv4",
+          "videoTitle": "House of Pain - Jump Around (Official 4K Music Video)",
+          "channel": "HouseOfPainTV",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "Diamonds and Pearls",
+          "artist": "Prince and The New Power Generation",
+          "youtubeId": "hwUKR_9Xdns",
+          "videoTitle": "Prince & The New Power Generation - Diamonds And Pearls (Official Video)",
+          "channel": "Prince",
+          "embeddable": true
+        }
+      ],
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by total domestic (US and Canada) gross for films released in 1992, from Box Office Mojo’s 1992 page. Box Office Mojo also lists films still playing from 1991, such as Beauty and the Beast; those are left out. Figures are total gross: Aladdin, Home Alone 2 and A Few Good Men opened in November and December 1992, so much of their gross came in 1993.",
+        "sources": [
+          {
+            "label": "Box Office Mojo: 1992 domestic box office",
+            "url": "https://www.boxofficemojo.com/year/1992/"
+          },
+          {
+            "label": "Wikipedia: 1992 in film",
+            "url": "https://en.wikipedia.org/wiki/1992_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Aladdin",
+            "date": "$217.4M domestic gross",
+            "caption": "Disney’s animated hit, with Robin Williams as the Genie. The 1992 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "eTjHiQKJUDY",
+            "videoTitle": "Aladdin (1992) Trailer #1 | Movieclips Classic Trailers",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Home Alone 2: Lost in New York",
+            "date": "$173.6M domestic gross",
+            "caption": "Macaulay Culkin’s Kevin is on his own again, this time in New York. The 1992 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "5h9VDUNtoto",
+            "videoTitle": "Home Alone 2: Lost in New York (1992) Trailer #1 | Movieclips Classic Trailers",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Batman Returns",
+            "date": "$162.8M domestic gross",
+            "caption": "Michael Keaton’s Batman faces the Penguin and Catwoman in Tim Burton’s sequel. The 1992 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "repBHGIny0c",
+            "videoTitle": "Batman Returns (1992) Trailer #1 | Movieclips Classic Trailers",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "Lethal Weapon 3",
+            "date": "$144.7M domestic gross",
+            "caption": "Mel Gibson and Danny Glover reunite as Riggs and Murtaugh. The 1992 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "PlJknryKpZs",
+            "videoTitle": "Lethal Weapon 3 (1992) Official Trailer - Danny Glover, Mel Gibson Action Movie HD",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "A Few Good Men",
+            "date": "$141.3M domestic gross",
+            "caption": "Tom Cruise, Demi Moore and Jack Nicholson in Rob Reiner’s courtroom drama. The trailer, posted by Sony Pictures Entertainment.",
+            "youtubeId": "iIaAL7JTEgE",
+            "videoTitle": "A FEW GOOD MEN [1992] - Official Trailer (HD)",
+            "channel": "Sony Pictures Entertainment",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 TV Shows",
+        "note": "Nielsen ratings for the 1992–93 season (September 1992 to April 1993). Each clip comes from that season or that year. The Home Improvement clip is on a channel named after the show that does not appear to be official, so treat it as a fan upload.",
+        "sources": [
+          {
+            "label": "Wikipedia: Top-rated United States television programs of 1992–93",
+            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1992%E2%80%9393"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "60 Minutes",
+            "date": "CBS · Nielsen rating 21.9",
+            "caption": "Steve Kroft’s 1992 interview with Woody Allen. From 60 Minutes’ own channel; the card plays the first 150 seconds.",
+            "youtubeId": "KPs5TAO8Hj4",
+            "videoTitle": "Woody Allen defends himself on 60 Minutes in '92",
+            "channel": "60 Minutes",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 2,
+            "title": "Roseanne",
+            "date": "ABC · Nielsen rating 20.7",
+            "caption": "A 42-second official clip from season 5, episode 2, “Terms of Estrangement, Part 2” (1992), from the show’s official channel.",
+            "youtubeId": "Pu9F2k3BRv4",
+            "videoTitle": "Roseanne Season 5, Episode 2 - Terms of Estrangement Part 2",
+            "channel": "Roseanne",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Home Improvement",
+            "date": "ABC · Nielsen rating 19.4",
+            "caption": "A clip from season 2, episode 2, “Rites and Wrongs of Passage” (1992), from what appears to be a fan channel.",
+            "youtubeId": "0pZuxVg_iwM",
+            "videoTitle": "Home Improvement Season 2 Episode 2 Rites And Wrongs Of Passage cool man",
+            "channel": "Home Improvement",
+            "embeddable": true
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1992, not by an official ranking. Theatre picks are the 1992 Tony winner for Best Musical and the season’s most-nominated musical.",
+        "sources": [
+          {
+            "label": "Wikipedia: Wayne’s World (film)",
+            "url": "https://en.wikipedia.org/wiki/Wayne%27s_World_(film)"
+          },
+          {
+            "label": "Wikipedia: Barney & Friends",
+            "url": "https://en.wikipedia.org/wiki/Barney_%26_Friends"
+          },
+          {
+            "label": "Wikipedia: Grunge fashion",
+            "url": "https://en.wikipedia.org/wiki/Grunge_fashion"
+          },
+          {
+            "label": "Wikipedia: Kris Kross",
+            "url": "https://en.wikipedia.org/wiki/Kris_Kross"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by reach in 1992.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "“Party on!” Wayne’s World catchphrases",
+            "date": "February 14, 1992",
+            "caption": "The Saturday Night Live sketch became a hit film on February 14, 1992, and “Party on,” “Schwing!,” “We’re not worthy!” and a tacked-on “…Not!” were everywhere. The 1992 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "r7nCIztbomg",
+            "videoTitle": "Wayne's World (1992) Trailer #1 | Movieclips Classic Trailers",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "Barney",
+            "date": "April 6, 1992",
+            "caption": "Barney & Friends premiered on PBS on April 6, 1992, and the purple dinosaur became a preschool craze. A 1992 PBS station promo (WNED), posted by a fan.",
+            "youtubeId": "XVciyUQ_lYA",
+            "videoTitle": "Barney & Friends (1992) Promo - PBS - WNED 17",
+            "channel": "Analog Memories",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1992, not by an official list.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "Grunge",
+            "date": "1992",
+            "caption": "Flannel shirts, ripped jeans and combat boots from the Seattle music scene reached the runway with Marc Jacobs’s Spring 1993 grunge collection for Perry Ellis, shown in late 1992. Footage from the Videofashion library.",
+            "youtubeId": "ZRbJsnTsEdQ",
+            "videoTitle": "Marc Jacobs' ICONIC grunge collection for Perry Ellis | Videofashion Library",
+            "channel": "Videofashion",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "Backward clothes (Kris Kross)",
+            "date": "1992",
+            "caption": "Kris Kross, whose debut album came out March 31, 1992, wore their baggy clothes backward, and fans copied them. The official video for “Warm It Up,” from their 1992 album.",
+            "youtubeId": "tAhp17Mp7Xs",
+            "videoTitle": "Kris Kross - Warm It Up",
+            "channel": "Kris Kross",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "The 1992 Best Musical Tony winner, and the season’s most-nominated musical.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 46th Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/46th_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: Crazy for You (musical)",
+                "url": "https://en.wikipedia.org/wiki/Crazy_for_You_(musical)"
+              },
+              {
+                "label": "Wikipedia: Jelly’s Last Jam",
+                "url": "https://en.wikipedia.org/wiki/Jelly%27s_Last_Jam"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "Crazy for You",
+            "date": "Opened February 19, 1992",
+            "caption": "The Gershwin musical won Best Musical at the Tony Awards on May 31, 1992, and ran 1,622 performances. Its Tony Awards performance, from the Tony Awards’ channel.",
+            "youtubeId": "xjhRXioeKvU",
+            "videoTitle": "1992 Tony Awards - Crazy For You - Best Musical",
+            "channel": "The Tony Awards",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "Jelly’s Last Jam",
+            "date": "Opened April 26, 1992",
+            "caption": "George C. Wolfe’s musical about Jelly Roll Morton led the 1992 Tonys with 11 nominations, and Gregory Hines won Best Actor in a Musical; it ran 569 performances. Hines and the cast at the 1992 Tony Awards, posted by a fan.",
+            "youtubeId": "RpsM-K4ZBhQ",
+            "videoTitle": "Jelly's Last Jam | 1992 Tony Awards",
+            "channel": "Matt Hagmeier Curtis",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1992",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top three stories in the Associated Press’s 56th annual survey of U.S. newspaper editors and broadcast news directors (as published December 28, 1992). (No UPI year-end list for 1992 was found.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings.",
+        "sources": [
+          {
+            "label": "Associated Press, “1992: Clinton victory, L.A. riots, hurricane lead list of year’s top news stories” (Deseret News, December 28, 1992)",
+            "url": "https://www.deseret.com/1992/12/28/19023658/1992-clinton-victory-l-a-riots-hurricane-lead-list-of-year-s-top-news-stories/"
+          },
+          {
+            "label": "Wikipedia: 1992 Los Angeles riots",
+            "url": "https://en.wikipedia.org/wiki/1992_Los_Angeles_riots"
+          },
+          {
+            "label": "Wikipedia: Hurricane Andrew",
+            "url": "https://en.wikipedia.org/wiki/Hurricane_Andrew"
+          },
+          {
+            "label": "Wikipedia: SMS",
+            "url": "https://en.wikipedia.org/wiki/SMS"
+          },
+          {
+            "label": "Wikipedia: IBM Simon",
+            "url": "https://en.wikipedia.org/wiki/IBM_Simon"
+          },
+          {
+            "label": "Wikipedia: Basketball at the 1992 Summer Olympics – Men’s tournament",
+            "url": "https://en.wikipedia.org/wiki/Basketball_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Bill Clinton is elected president",
+            "date": "November 3, 1992",
+            "caption": "Bill Clinton defeats President George H. W. Bush and Ross Perot. CBS News archive coverage; the card plays the first 150 seconds.",
+            "category": "News",
+            "youtubeId": "_OLZYW4o5FM",
+            "videoTitle": "From the archives: Bill Clinton elected president in 1992",
+            "channel": "CBS News",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 2,
+            "title": "The Los Angeles riots",
+            "date": "April 29 – May 3, 1992",
+            "caption": "Riots break out after four police officers are acquitted in the beating of Rodney King. An NBC Nightly News retrospective from 2017, with 1992 footage.",
+            "category": "News",
+            "youtubeId": "bIVQMZJZ7MI",
+            "videoTitle": "25 Years After LA Riots: The Verdict That Sparked Them | NBC Nightly News",
+            "channel": "NBC News",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Hurricane Andrew",
+            "date": "August 24, 1992",
+            "caption": "Andrew hits South Florida as a Category 5 hurricane, devastating Homestead. CNN’s 1992 coverage, posted by a fan channel; the card plays the first 150 seconds.",
+            "category": "News",
+            "youtubeId": "KfzlaCXrdFQ",
+            "videoTitle": "CNN Hurricane Andrew 1992 Homestead, Fla",
+            "channel": "20th Century Vision",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "category": "Invention 1",
+            "title": "The first text message",
+            "date": "December 3, 1992",
+            "caption": "Engineer Neil Papworth sends “Merry Christmas” from a computer to Vodafone’s Richard Jarvis, the first SMS. A later “This Day in History” piece from WSMV 4 Nashville, not 1992 footage. There is no official “invention of the year” ranking for 1992.",
+            "rank": 4,
+            "youtubeId": "R91PByeXQ_s",
+            "videoTitle": "This Day in History: First text message sent in 1992",
+            "channel": "WSMV 4 Nashville",
+            "embeddable": true
+          },
+          {
+            "category": "Invention 2",
+            "title": "IBM Simon, the first smartphone",
+            "date": "November 16, 1992",
+            "caption": "IBM shows its Simon prototype, a phone with a touchscreen, email and apps, at the COMDEX trade show; it went on sale in 1994. A later fan video about the Simon, not 1992 footage.",
+            "rank": 5,
+            "youtubeId": "7PT9dc3IDN4",
+            "videoTitle": "The IBM Simon Personal Communicator",
+            "channel": "Abby Grammer",
+            "embeddable": true
+          },
+          {
+            "category": "Sports",
+            "title": "The Dream Team wins Olympic gold",
+            "date": "August 8, 1992",
+            "caption": "The first U.S. Olympic team with NBA stars, including Michael Jordan, Magic Johnson and Larry Bird, beats Croatia 117–85 for gold in Barcelona. Highlights from the Olympics’ official channel.",
+            "rank": 6,
+            "youtubeId": "JTNIWbGmzGU",
+            "videoTitle": "The Best of the Dream Team at the Barcelona 92 Olympics | Throwback Thursday",
+            "channel": "Olympic Games",
+            "embeddable": true
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1992",
+        "note": "1992 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1992,
+          "baseLabel": "1992 annual average",
+          "baseValue": 140.3,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 7, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1992 annual average 140.3, October 2026 337.511, a 2.406× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": "avg. new-car spend",
+            "icon": "car",
+            "priceThen": 16334,
+            "displayThen": "$16,334",
+            "note": "What buyers actually spent, not quality-adjusted.",
+            "source": "U.S. Bureau of Economic Analysis, NIPA Underlying Detail Table 7.2.5S, as compiled by True Driving Cost (updated September 26, 2026): 1992 average new-car spend $16,334.",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time"
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": 121500,
+            "displayThen": "$121,500",
+            "note": null,
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data (1992 median $121,500); also FRED series MSPNHSUSA.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA"
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from $1.39 per ½ gal, in stores",
+            "icon": "milk",
+            "priceThen": 2.782,
+            "displayThen": "$2.78",
+            "note": "Average of the 12 monthly prices. BLS’s per-gallon series has no 1992 data, so this is twice the half-gallon price.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000709111 (milk, fresh, whole, fortified, per ½ gallon): mean of the twelve 1992 monthly prices, $1.391. Gallon equivalent is 2 × $1.391 = $2.782.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000709111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "unleaded regular",
+            "icon": "gas",
+            "priceThen": 1.127,
+            "displayThen": "$1.13",
+            "note": null,
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RUUCUUS, annual 1992, unleaded regular including taxes, $1.127.",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.04",
+            "sourceUrl2": "https://www.eia.gov/totalenergy/data/monthly/",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 0.75,
+            "displayThen": "75.0¢",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000702111 (bread, white, pan, per lb): mean of the twelve 1992 monthly prices, $0.750.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000702111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "whole, fresh, per lb",
+            "icon": "chicken",
+            "priceThen": 0.869,
+            "displayThen": "86.9¢",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000706111 (chicken, fresh, whole, per lb): mean of the twelve 1992 monthly prices, $0.869.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000706111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": 4.15,
+            "displayThen": "$4.15",
+            "note": null,
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: 1992, $4.15.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/"
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way jet coach fare",
+            "icon": "plane",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "Fares varied widely after 1978 deregulation; no single dated 1992 coach fare found.",
+            "source": "Airlines were deregulated in 1978, and by 1992 they sold many competing fares on New York–Los Angeles. No single, dated standard coach fare for 1992 was found in an accessible source.",
+            "missing": true
+          },
+          {
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "priceThen": 22935.42,
+            "displayThen": "$22,935",
+            "note": "About $441.07 a week, or $11.03 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 1992, $22,935.42. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html"
           }
         ]
       }
