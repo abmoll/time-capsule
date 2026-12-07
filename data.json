@@ -1,9 +1,1433 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25). Headlines: UPI editors' poll top 3, plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia '1969 in film' (domestic rentals, top 5). TV: Nielsen 1969–70 season ratings. Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular 1969 stage hits. Prices: sourced 1969 U.S. figures adjusted to October 2026 dollars with BLS CPI-U (1969 annual average 36.7; October 2026 337.511). Every YouTube ID verified with YouTube oEmbed and playableInEmbed.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25). Headlines: UPI editors' poll top 3, plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (domestic rentals, top 5). TV: Nielsen season ratings for the season that began that fall. Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1962 30.2, 1964 31.0, 1969 36.7; October 2026 337.511); \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
+    "1962": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1962",
+      "songs": [
+        {
+          "rank": 1,
+          "title": "Stranger on the Shore",
+          "artist": "Acker Bilk",
+          "youtubeId": "uOu64oPh0XA",
+          "videoTitle": "1962 HITS ARCHIVE: Stranger On The Shore - Acker Bilk (a #1 record U.S. & UK*)",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "I Can't Stop Loving You",
+          "artist": "Ray Charles",
+          "youtubeId": "H61YWtExfS0",
+          "videoTitle": "Ray Charles | I Can't Stop Loving You (Visualizer)",
+          "channel": "Ray Charles",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "Mashed Potato Time",
+          "artist": "Dee Dee Sharp",
+          "youtubeId": "JQgvVzriA88",
+          "videoTitle": "Dee Dee Sharp - Mashed Potato Time (Official Audio)",
+          "channel": "Dee Dee Sharp",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Roses Are Red (My Love)",
+          "artist": "Bobby Vinton",
+          "youtubeId": "HRFVpEMlz-8",
+          "videoTitle": "Roses Are Red (My Love) (Single Version)",
+          "channel": "Bobby Vinton - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "The Stripper",
+          "artist": "David Rose",
+          "youtubeId": "hcOtxUrx-ps",
+          "videoTitle": "The Stripper",
+          "channel": "David Rose",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Johnny Angel",
+          "artist": "Shelley Fabares",
+          "youtubeId": "mlDeMltJZ0M",
+          "videoTitle": "Johnny Angel (Single Version)",
+          "channel": "SHELLEY FABARES - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "The Loco-Motion",
+          "artist": "Little Eva",
+          "youtubeId": "JSVw-JHuCnk",
+          "videoTitle": "The Loco-Motion (Single Version)",
+          "channel": "Little Eva - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "Let Me In",
+          "artist": "The Sensations",
+          "youtubeId": "9HSBn_HWuWA",
+          "videoTitle": "Let Me In",
+          "channel": "THE SENSATIONS - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "The Twist",
+          "artist": "Chubby Checker",
+          "youtubeId": "-CCgDvUM4TM",
+          "videoTitle": "Chubby Checker - The Twist",
+          "channel": "Chubby Checker",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Soldier Boy",
+          "artist": "The Shirelles",
+          "youtubeId": "8OXOCRIZ0ZQ",
+          "videoTitle": "1962 HITS ARCHIVE: Soldier Boy - Shirelles (a #1 record)",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "Hey! Baby",
+          "artist": "Bruce Channel",
+          "youtubeId": "knwhV_uUNb0",
+          "videoTitle": "Hey Baby",
+          "channel": "Bruce Channel - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "The Wanderer",
+          "artist": "Dion",
+          "youtubeId": "FCW0HviPEEY",
+          "videoTitle": "The Wanderer",
+          "channel": "Dion",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "Duke of Earl",
+          "artist": "Gene Chandler",
+          "youtubeId": "IzfjTSPNS0c",
+          "videoTitle": "1962 HITS ARCHIVE: Duke Of Earl - Gene Chandler (a #1 record)",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "Palisades Park",
+          "artist": "Freddy Cannon",
+          "youtubeId": "ioiamja6ydI",
+          "videoTitle": "1962 HITS ARCHIVE: Palisades Park - Freddy Cannon",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "Breaking Up Is Hard to Do",
+          "artist": "Neil Sedaka",
+          "youtubeId": "qzliaVBQKDs",
+          "videoTitle": "Breaking Up Is Hard to Do (Remastered)",
+          "channel": "Neil Sedaka",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Wolverton Mountain",
+          "artist": "Claude King",
+          "youtubeId": "OA6UZuPBYjg",
+          "videoTitle": "Wolverton Mountain",
+          "channel": "Claude King - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "Slow Twistin'",
+          "artist": "Chubby Checker & Dee Dee Sharp",
+          "youtubeId": "xP52IGeX4b8",
+          "videoTitle": "Slow Twistin' (Original Hit Recordings)",
+          "channel": "Chubby Checker",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "It Keeps Right On a-Hurtin'",
+          "artist": "Johnny Tillotson",
+          "youtubeId": "NbYs6UOoKKs",
+          "videoTitle": "Johnny Tillotson - It Keeps Right on A Hurtin'   (Official Music Video)",
+          "channel": "Johnny Tillotson",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "The One Who Really Loves You",
+          "artist": "Mary Wells",
+          "youtubeId": "ab30LBKiwZI",
+          "videoTitle": "The One Who Really Loves You (Single Version)",
+          "channel": "Mary Wells - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "Good Luck Charm",
+          "artist": "Elvis Presley",
+          "youtubeId": "Z0gx4kPDW0w",
+          "videoTitle": "Elvis Presley - Good Luck Charm (Official Audio)",
+          "channel": "Elvis Presley",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "Midnight in Moscow",
+          "artist": "Kenny Ball",
+          "youtubeId": "xEG6VFUUKTM",
+          "videoTitle": "1962 HITS ARCHIVE: Midnight In Moscow - Kenny Ball (a #2 record--U.S. & UK)",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Sheila",
+          "artist": "Tommy Roe",
+          "youtubeId": "Mnmop4eTQa8",
+          "videoTitle": "1962 HITS ARCHIVE: Sheila - Tommy Roe (a #1 record)",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Twistin' the Night Away",
+          "artist": "Sam Cooke",
+          "youtubeId": "zTArYTvpLZA",
+          "videoTitle": "Twistin' the Night Away",
+          "channel": "Sam Cooke",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "The Wah-Watusi",
+          "artist": "The Orlons",
+          "youtubeId": "IRvFaGIO2Gc",
+          "videoTitle": "The Wah Watusi",
+          "channel": "The Orlons - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "Peppermint Twist",
+          "artist": "Joey Dee and the Starliters",
+          "youtubeId": "6IMa7LkBOwI",
+          "videoTitle": "Peppermint Twist, Pt. 1",
+          "channel": "Joey Dee - Topic",
+          "embeddable": true
+        }
+      ],
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by domestic (US and Canada) theatrical rentals for films released in 1962, per Wikipedia's '1962 in film' table. Rentals are the studios' share of box office, so they run lower than gross.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1962 in film",
+            "url": "https://en.wikipedia.org/wiki/1962_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Longest Day",
+            "date": "$15.3M in rentals",
+            "caption": "John Wayne, Henry Fonda and an all-star cast in the D-Day epic. The original trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "3KdNUlLzTvA",
+            "videoTitle": "The Longest Day (1962) Trailer #1 | Movieclips Classic Trailers",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Lawrence of Arabia",
+            "date": "$15.0M in rentals",
+            "caption": "Peter O’Toole in David Lean’s Best Picture winner. The original trailer, from Sony Pictures’ official channel.",
+            "youtubeId": "i0IzV1q9g9Q",
+            "videoTitle": "LAWRENCE OF ARABIA [1962] – Original Trailer (HD) | Now on 4K Ultra HD",
+            "channel": "Sony Pictures Entertainment",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "The Music Man",
+            "date": "$8.0M in rentals",
+            "caption": "Robert Preston and Shirley Jones in the Meredith Willson musical. The original theatrical trailer, from Warner Bros.’ classics channel.",
+            "youtubeId": "sIPL8Yb25T4",
+            "videoTitle": "The Music Man - Original Theatrical Trailer",
+            "channel": "Warner Bros. Rewind",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "That Touch of Mink",
+            "date": "$7.9M in rentals",
+            "caption": "Cary Grant and Doris Day in the romantic comedy. Trailer from Paramount’s official channel.",
+            "youtubeId": "uZ1ROf3dtIs",
+            "videoTitle": "That Touch of Mink - Trailer",
+            "channel": "Paramount Movies Digital",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "Mutiny on the Bounty",
+            "date": "$7.4M in rentals",
+            "caption": "Marlon Brando as Fletcher Christian. The original theatrical trailer, from Warner Bros.’ classics channel.",
+            "youtubeId": "Ur25pXcI52o",
+            "videoTitle": "Mutiny on the Bounty (1962) - Original Theatrical Trailer",
+            "channel": "Warner Bros. Rewind",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 TV Shows",
+        "note": "Nielsen ratings for the 1962–63 season (September 1962 to April 1963). Candid Camera and The Red Skelton Show tied for second with a 31.1 rating. All three clips are from 1962.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1962–63 United States network television schedule (Nielsen ratings)",
+            "url": "https://en.wikipedia.org/wiki/1962%E2%80%9363_United_States_network_television_schedule"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Beverly Hillbillies",
+            "date": "CBS · Nielsen rating 36.0",
+            "caption": "The Clampetts meet the telephone in season 1, episode 4, “The Clampetts Meet Mrs. Drysdale,” which aired October 17, 1962. Posted by a channel named for the show; its official status could not be confirmed.",
+            "youtubeId": "3tN5rBXFDEg",
+            "videoTitle": "THE CLAMPETTS DISCOVER THE TELEPHONE !! - Scene Clip",
+            "channel": "The Beverly Hillbillies",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Candid Camera",
+            "date": "CBS · Nielsen rating 31.1 (tied)",
+            "caption": "Allen Funt’s hidden-camera show. “Keep Quiet!”, a 1962 phone-booth stunt, from the show’s official classics channel.",
+            "youtubeId": "3omgrHolpFw",
+            "videoTitle": "Candid Camera Classic: Keep Quiet!",
+            "channel": "Candid Camera Classics",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "The Red Skelton Show",
+            "date": "CBS · Nielsen rating 31.1 (tied)",
+            "caption": "A CBS promo for Red Skelton’s fall 1962 season, restored by the stock-footage house SabuCat; no official clip from the show was available to embed.",
+            "youtubeId": "nbOyPX1D51A",
+            "videoTitle": "Red Skelton Show Promo for Fall 1962 on CBS",
+            "channel": "SabuCat",
+            "embeddable": true
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1962, not by an official ranking. Theatre comes last: two 1962 stage hits, the Tony Award winner for Best Musical and the year’s biggest new musical comedy.",
+        "sources": [
+          {
+            "label": "Wikipedia: Twist (dance)",
+            "url": "https://en.wikipedia.org/wiki/Twist_(dance)"
+          },
+          {
+            "label": "Wikipedia: Limbo",
+            "url": "https://en.wikipedia.org/wiki/Limbo"
+          },
+          {
+            "label": "Wikipedia: Pillbox hat",
+            "url": "https://en.wikipedia.org/wiki/Pillbox_hat"
+          },
+          {
+            "label": "Wikipedia: Bouffant",
+            "url": "https://en.wikipedia.org/wiki/Bouffant"
+          },
+          {
+            "label": "Wikipedia: 16th Tony Awards",
+            "url": "https://en.wikipedia.org/wiki/16th_Tony_Awards"
+          },
+          {
+            "label": "Wikipedia: A Funny Thing Happened on the Way to the Forum",
+            "url": "https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by cultural reach in 1962. The Twist was the dance of the year; the limbo craze followed late in the year.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "The Twist",
+            "date": "1962",
+            "caption": "Chubby Checker’s “The Twist” returned to No. 1 in January 1962 and the dance swept clubs from New York’s Peppermint Lounge to Europe. British Pathé newsreel of a 1962 non-stop twist marathon in Harlow, England.",
+            "youtubeId": "PlCZYbdEfzs",
+            "videoTitle": "Harlow Non-Stop Twist Aka Twist Marathon (1962)",
+            "channel": "British Pathé",
+            "embeddable": true
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "The limbo",
+            "date": "Late 1962",
+            "caption": "Chubby Checker’s “Limbo Rock” (a No. 2 hit in December 1962) set off a limbo-dancing craze. He performs it on The Ed Sullivan Show on March 24, 1963, the closest official clip.",
+            "youtubeId": "rays0_N4aIc",
+            "videoTitle": "Chubby Checker \"Let's Limbo Some More & Limbo Rock\" on The Ed Sullivan Show",
+            "channel": "The Ed Sullivan Show",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1962, not by an official list. Both were set by First Lady Jacqueline Kennedy.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "The Jackie look",
+            "date": "1962",
+            "caption": "Pillbox hats, boxy suits and simple sheath dresses made the First Lady the era’s style setter. CBS footage of her televised White House tour, February 14, 1962, watched by about 56 million people.",
+            "youtubeId": "Ft1wgQ0VYrc",
+            "videoTitle": "Jackie's White House Tour",
+            "channel": "CBS",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "The bouffant",
+            "date": "Early 1960s",
+            "caption": "Teased, rounded “bouffant” hair, popularized by Jackie Kennedy. A Houston KPRC-TV news report from January 24, 1961, about clients asking for her hairdo, is the closest clip available.",
+            "youtubeId": "1_aOtQzrLiQ",
+            "videoTitle": "When Jackie Kennedy's hairstyle was all the rage... | 1961 News Segment",
+            "channel": "Texas Archive of the Moving Image",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Two 1962 stage hits: the winner of the 1962 Tony Award for Best Musical, presented at the 16th Tony Awards on April 29, 1962 (it also won the 1962 Pulitzer Prize for Drama), and A Funny Thing Happened on the Way to the Forum, which opened May 8, 1962 and won the 1963 Tony for Best Musical. A Man for All Seasons won the 1962 Tony for Best Play.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 16th Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/16th_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: How to Succeed in Business Without Really Trying (musical)",
+                "url": "https://en.wikipedia.org/wiki/How_to_Succeed_in_Business_Without_Really_Trying_(musical)"
+              },
+              {
+                "label": "Wikipedia: A Funny Thing Happened on the Way to the Forum",
+                "url": "https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "How to Succeed in Business Without Really Trying",
+            "date": "Tony Award for Best Musical · April 29, 1962",
+            "caption": "Robert Morse and the original Broadway cast sing “Brotherhood of Man” on the Original Broadway Cast recording. The show opened October 14, 1961 and was still running throughout 1962. Audio only.",
+            "youtubeId": "Y8_m9xisraw",
+            "videoTitle": "Brotherhood of Man (From \"How to Succeed in Business Without Really Trying\")",
+            "channel": "Robert Morse - Topic",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "A Funny Thing Happened on the Way to the Forum",
+            "date": "Opened Broadway May 8, 1962 · 1963 Tony for Best Musical",
+            "caption": "Zero Mostel leads “Comedy Tonight” on the 1962 Original Broadway Cast recording (Capitol). Audio only.",
+            "youtubeId": "wqA2BFBVjR0",
+            "videoTitle": "Comedy Tonight",
+            "channel": "Zero Mostel - Topic",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1962",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of the year's ten biggest stories, as reported in Editor & Publisher, Dec 15, 1962 (the AP editors' poll had the same top two). Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings.",
+        "sources": [
+          {
+            "label": "UPI poll, Editor & Publisher, Dec 15, 1962",
+            "url": "https://archive.org/details/sim_editor-publisher_1962-12-15_95_50"
+          },
+          {
+            "label": "Wikipedia: Telstar 1",
+            "url": "https://en.wikipedia.org/wiki/Telstar_1"
+          },
+          {
+            "label": "Wikipedia: Nick Holonyak (first visible LED, 1962)",
+            "url": "https://en.wikipedia.org/wiki/Nick_Holonyak"
+          },
+          {
+            "label": "Wikipedia: Wilt Chamberlain's 100-point game",
+            "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Cuban Missile Crisis",
+            "date": "October 22–28, 1962",
+            "caption": "President Kennedy tells the nation that Soviet missile bases are being built in Cuba and orders a naval “quarantine.” AP Archive presents the October 22, 1962 address.",
+            "youtubeId": "u07rkwHTPLk",
+            "videoTitle": "JFK on the Cuban Missile Crisis - 1962  | Today in History | 22 Oct 16",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "category": "News"
+          },
+          {
+            "rank": 2,
+            "title": "John Glenn orbits the Earth",
+            "date": "February 20, 1962",
+            "caption": "Aboard Friendship 7, John Glenn becomes the first American to orbit the Earth, circling it three times. A 1962 Universal Newsreel, posted by C-SPAN.",
+            "youtubeId": "qY87RTXzA04",
+            "videoTitle": "John Glenn's 1962 Orbital Space Flight - Universal Newsreel - c-span.org/history",
+            "channel": "C-SPAN",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "category": "News"
+          },
+          {
+            "rank": 3,
+            "title": "James Meredith integrates Ole Miss",
+            "date": "October 1, 1962",
+            "caption": "Escorted by federal marshals after a night of rioting, James Meredith enrolls as the first Black student at the University of Mississippi. Footage recorded October 1, 1962.",
+            "youtubeId": "Mn4M8wmoPto",
+            "videoTitle": "James Meredith and Ole Miss",
+            "channel": "The Leadership Conference on Civil & Human Rights",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "category": "Invention 1",
+            "title": "Telstar relays live TV across the Atlantic",
+            "date": "July 10 and July 23, 1962",
+            "caption": "AT&T’s Telstar, launched July 10, carries the first live transatlantic television; on July 23 viewers in Europe saw President Kennedy’s press conference live. A Universal Newsreel from 1962, posted by C-SPAN. There is no official “invention of the year” ranking for 1962.",
+            "youtubeId": "4vakpDjQcr0",
+            "videoTitle": "Telstar July 23rd 1962 - First Live Satellite Broadcast - President Kennedy",
+            "channel": "C-SPAN",
+            "embeddable": true,
+            "rank": 4
+          },
+          {
+            "category": "Invention 2",
+            "title": "The first visible-light LED",
+            "date": "October 1962",
+            "caption": "At General Electric, Nick Holonyak Jr. demonstrates the first practical visible (red) light-emitting diode. This is the opening of a 2011 University of Illinois/Big Ten Network documentary, not 1962 footage. There is no official invention ranking for 1962.",
+            "youtubeId": "cvIHUt0HhZA",
+            "videoTitle": "A Brilliant Idea: Nick Holonyak, Jr. and the LED",
+            "channel": "University of Illinois Urbana-Champaign",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "rank": 5
+          },
+          {
+            "category": "Sports",
+            "title": "Wilt Chamberlain scores 100 points",
+            "date": "March 2, 1962",
+            "caption": "Philadelphia Warriors center Wilt Chamberlain scores 100 points against the New York Knicks in Hershey, Pennsylvania, still the NBA single-game record. Two days later, on March 4, 1962, he talked about it on The Ed Sullivan Show.",
+            "youtubeId": "vThSSK8yEmY",
+            "videoTitle": "Wilt Chamberlain 100 Point Game on The Ed Sullivan Show",
+            "channel": "The Ed Sullivan Show",
+            "embeddable": true,
+            "rank": 6
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1962",
+        "note": "1962 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1962,
+          "baseLabel": "1962 annual average",
+          "baseValue": 30.2,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 6, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1962 annual average 30.2, October 2026 337.511, a 11.176× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": null,
+            "icon": "car",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "BEA's average-spend series starts in 1967; no 1962 dollar figure found.",
+            "source": "U.S. Bureau of Economic Analysis, NIPA Underlying Detail Table 7.2.5S (via True Driving Cost) begins in 1967. The DOE Transportation Energy Data Book, Edition 30, Table 10.11, gives 1962 only in 2009 dollars ($19,295).",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "sourceUrl2": "https://doi.org/10.2172/1020812",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "missing": true
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "Census series begins in 1963 ($18,000).",
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data from 1963; also FRED series MSPNHSUSA.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "missing": true
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from 47.8¢ per ½ gal, in stores",
+            "icon": "milk",
+            "priceThen": 0.956,
+            "displayThen": "95.6¢",
+            "note": null,
+            "source": "USDA ERS, Marketing and Transportation Situation, MTS-156, February 1965, Table 8 (“Milk, fresh,” 1954–64): sold in retail stores, 47.8¢ per half-gallon in 1962. Gallon equivalent is 2 × 47.8¢ = 95.6¢.",
+            "sourceUrl": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/br86b7052/fn107201r/MTS-02-28-1965.pdf",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "leaded regular",
+            "icon": "gas",
+            "priceThen": 0.306,
+            "displayThen": "30.6¢",
+            "note": null,
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RLUCUUS, annual 1962, leaded regular including taxes.",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.04",
+            "sourceUrl2": "https://www.eia.gov/totalenergy/data/monthly/",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 0.212,
+            "displayThen": "21.2¢",
+            "note": null,
+            "source": "BLS via Historical Statistics of the United States, Colonial Times to 1970, series E 188 (white pan bread, per pound). USDA MTS-152, February 1964, Table 21 also lists 21.2¢/lb for 1962.",
+            "sourceUrl": "https://www2.census.gov/prod2/statcomp/documents/CT1970p1-06.pdf",
+            "sourceUrl2": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/0k225f473/02871015q/MTS-02-28-1964.pdf",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "frying, per lb",
+            "icon": "chicken",
+            "priceThen": 0.407,
+            "displayThen": "40.7¢",
+            "note": null,
+            "source": "USDA ERS, Marketing and Transportation Situation, MTS-152, February 1964, Table 21 (annual 1962): frying chickens, ready-to-cook, 40.7¢ per pound.",
+            "sourceUrl": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/0k225f473/02871015q/MTS-02-28-1964.pdf",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "NATO lists 1958 ($0.68) and 1963 ($0.86), not 1962.",
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: the table has no 1962 entry.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/",
+            "missing": true
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way jet coach fare",
+            "icon": "plane",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 1962 coach fare found.",
+            "source": "No 1962 Civil Aeronautics Board coach fare for New York–Los Angeles was found in an accessible source.",
+            "missing": true
+          },
+          {
+            "id": "levis",
+            "name": "Pair of Levi's",
+            "unit": null,
+            "icon": "jeans",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 1962 catalog or ad price found.",
+            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1962 price).",
+            "sourceUrl": "http://tinyurl.com/y44sl552",
+            "missing": true
+          }
+        ]
+      }
+    },
+    "1964": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1964",
+      "songs": [
+        {
+          "rank": 1,
+          "title": "I Want to Hold Your Hand",
+          "artist": "The Beatles",
+          "youtubeId": "jenWdylTtzs",
+          "videoTitle": "The Beatles - The Beatles - I Want To Hold Your Hand (Live on The Ed Sullivan Show)",
+          "channel": "The Beatles",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "She Loves You",
+          "artist": "The Beatles",
+          "youtubeId": "oVCwDl-S09A",
+          "videoTitle": "She Loves You (Mono / Remastered)",
+          "channel": "The Beatles",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "Hello, Dolly!",
+          "artist": "Louis Armstrong",
+          "youtubeId": "Kx2AYFvwxKY",
+          "videoTitle": "Louis Armstrong - Hello, Dolly! (Audio)",
+          "channel": "Louis Armstrong",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Oh, Pretty Woman",
+          "artist": "Roy Orbison",
+          "youtubeId": "Ikweq0THs88",
+          "videoTitle": "Roy Orbison - Oh, Pretty Woman (Audio)",
+          "channel": "Roy Orbison",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "I Get Around",
+          "artist": "The Beach Boys",
+          "youtubeId": "BchXkabxn4A",
+          "videoTitle": "I Get Around (Remastered 2001)",
+          "channel": "The Beach Boys",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Everybody Loves Somebody",
+          "artist": "Dean Martin",
+          "youtubeId": "z-2_OstpR5c",
+          "videoTitle": "Dean Martin - Everybody Loves Somebody (Official Audio)",
+          "channel": "Dean Martin",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "My Guy",
+          "artist": "Mary Wells",
+          "youtubeId": "MfRPMQGdnZw",
+          "videoTitle": "My Guy",
+          "channel": "Mary Wells - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "We'll Sing in the Sunshine",
+          "artist": "Gale Garnett",
+          "youtubeId": "csWk7wu0iP4",
+          "videoTitle": "We'll Sing in the Sunshine",
+          "channel": "GALE GARNETT - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "Last Kiss",
+          "artist": "J. Frank Wilson and the Cavaliers",
+          "youtubeId": "jGtKs5YvBao",
+          "videoTitle": "1964 HITS ARCHIVE: Last Kiss - J. Frank Wilson & the Cavaliers (a #1 record)",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Where Did Our Love Go",
+          "artist": "The Supremes",
+          "youtubeId": "rJMx8wSnW64",
+          "videoTitle": "Where Did Our Love Go",
+          "channel": "The Supremes",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "People",
+          "artist": "Barbra Streisand",
+          "youtubeId": "g1B-a1M7U58",
+          "videoTitle": "People",
+          "channel": "Barbra Streisand",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "Java",
+          "artist": "Al Hirt",
+          "youtubeId": "e1APLQb7L5w",
+          "videoTitle": "Java",
+          "channel": "Al Hirt - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "A Hard Day's Night",
+          "artist": "The Beatles",
+          "youtubeId": "zx2TFk0vh1I",
+          "videoTitle": "A Hard Day's Night (Remastered 2009)",
+          "channel": "The Beatles",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "Love Me Do",
+          "artist": "The Beatles",
+          "youtubeId": "0pGOFX1D_jg",
+          "videoTitle": "Love Me Do (Remastered 2009)",
+          "channel": "The Beatles",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "Do Wah Diddy Diddy",
+          "artist": "Manfred Mann",
+          "youtubeId": "IMb8wL7Z85A",
+          "videoTitle": "Do Wah Diddy Diddy (2007 Remaster)",
+          "channel": "Manfred Manns Earth Band (MMEB)",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Please Please Me",
+          "artist": "The Beatles",
+          "youtubeId": "czw8eqepir8",
+          "videoTitle": "Please Please Me (Remastered 2009)",
+          "channel": "The Beatles",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "Dancing in the Street",
+          "artist": "Martha and the Vandellas",
+          "youtubeId": "M4p9qXIWN2Q",
+          "videoTitle": "Martha Reeves & The Vandellas - Dancing In The Street (Official Music Video)",
+          "channel": "Classic Motown",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "Little Children",
+          "artist": "Billy J. Kramer & The Dakotas",
+          "youtubeId": "7t0xYjx16Ew",
+          "videoTitle": "Little Children",
+          "channel": "Billy J. Kramer (Official)",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "Love Me with All Your Heart (Cuando Calienta El Sol)",
+          "artist": "The Ray Charles Singers",
+          "youtubeId": "KiIdf4ghQ2Y",
+          "videoTitle": "Love Me With All Your Heart (Cuando Caliente El Sol)",
+          "channel": "The Ray Charles Singers - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "Under the Boardwalk",
+          "artist": "The Drifters",
+          "youtubeId": "uNbmmclS3Uo",
+          "videoTitle": "The Drifters - Under The Boardwalk (Official Audio)",
+          "channel": "RHINO",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "Chapel of Love",
+          "artist": "The Dixie Cups",
+          "youtubeId": "oBcXOmwq58U",
+          "videoTitle": "Chapel Of Love (Mono / Remastered 2022)",
+          "channel": "The Dixie Cups - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Suspicion",
+          "artist": "Terry Stafford",
+          "youtubeId": "_DrDq_2ZKQI",
+          "videoTitle": "Suspicion",
+          "channel": "TERRY STAFFORD - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Glad All Over",
+          "artist": "The Dave Clark Five",
+          "youtubeId": "03JIMowCzr8",
+          "videoTitle": "The Dave Clark Five - Glad All Over (Official Lyric Video)",
+          "channel": "The Dave Clark Five",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Rag Doll",
+          "artist": "The Four Seasons",
+          "youtubeId": "X2zPhOirjhI",
+          "videoTitle": "The Four Seasons - Rag Doll (Official Audio)",
+          "channel": "RHINO",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "Dawn (Go Away)",
+          "artist": "The Four Seasons",
+          "youtubeId": "wV0rNF3_g4E",
+          "videoTitle": "The Four Seasons - Dawn (Go Away) (Official Audio)",
+          "channel": "RHINO",
+          "embeddable": true
+        }
+      ],
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by domestic (US and Canada) theatrical rentals for films released in 1964, per Wikipedia's '1964 in film' table. Rentals are the studios' share of box office, so they run lower than gross. From Russia with Love opened in the UK in 1963 and in the US in April 1964.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1964 in film",
+            "url": "https://en.wikipedia.org/wiki/1964_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Mary Poppins",
+            "date": "$31.0M in rentals",
+            "caption": "Julie Andrews and Dick Van Dyke in Disney’s musical. The original 1964 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "YfkEQDPlb8g",
+            "videoTitle": "Mary Poppins (1964) Trailer #1 | Movieclips Classic Trailers",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "My Fair Lady",
+            "date": "$30.0M in rentals",
+            "caption": "Audrey Hepburn and Rex Harrison in the Best Picture winner. Trailer from Warner Bros.’ own classics channel.",
+            "youtubeId": "C0xhzA78u4Q",
+            "videoTitle": "My Fair Lady Trailer",
+            "channel": "Warner Bros. Rewind",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Goldfinger",
+            "date": "$22.5M in rentals",
+            "caption": "Sean Connery’s third James Bond film. The original 1964 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "MA65V-oLKa8",
+            "videoTitle": "Goldfinger Official Trailer #1 - Sean Connery Movie (1964) HD",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "The Carpetbaggers",
+            "date": "$15.5M in rentals",
+            "caption": "George Peppard and Carroll Baker in the Harold Robbins drama. A 1964 TV spot, scanned from 16mm film by a collector; no official trailer was available to embed.",
+            "youtubeId": "2fDWyeMISE4",
+            "videoTitle": "The Carpetbaggers 1964 TV Spot Trailer George Peppard Alan Ladd Robert Cummings 16mm HD",
+            "channel": "gorngreen",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "From Russia with Love",
+            "date": "$9.2M in rentals",
+            "caption": "Connery’s second Bond film, a 1963 UK release that reached US theaters in April 1964. The original 1963 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "t9AeIdMQqR8",
+            "videoTitle": "From Russia With Love (1963) Official Trailer - Sean Connery James Bond Movie HD",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 TV Shows",
+        "note": "Nielsen ratings for the 1964–65 season (September 1964 to April 1965). Bewitched uses a clip from its first episode, which aired September 17, 1964. No official, embeddable 1964–65 clip was available for Bonanza or Gomer Pyle, U.S.M.C.; those cards use the closest official clips, and each caption names the season.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1964–65 United States network television schedule (Nielsen ratings)",
+            "url": "https://en.wikipedia.org/wiki/1964%E2%80%9365_United_States_network_television_schedule"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Bonanza",
+            "date": "NBC · Nielsen rating 36.3",
+            "caption": "Clip from season 2, episode “The Courtship,” which aired January 7, 1961, the closest official, embeddable clip available. No official clip from the 1964–65 season (season 6) was available to embed.",
+            "youtubeId": "Xp-AFyUfsRQ",
+            "videoTitle": "Hoss Is Getting Married! | Bonanza | The Courtship",
+            "channel": "Bonanza",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Bewitched",
+            "date": "ABC · Nielsen rating 31.0",
+            "caption": "Official clip from the first episode, “I, Darrin, Take This Witch, Samantha,” which aired September 17, 1964: Samantha tells Darrin she is a witch.",
+            "youtubeId": "M2Dddz5UyPI",
+            "videoTitle": "Darrin Is Shocked To Learn That SamanthaIs A Witch | Bewitched",
+            "channel": "Bewitched",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Gomer Pyle, U.S.M.C.",
+            "date": "CBS · Nielsen rating 30.7",
+            "caption": "MeTV’s official highlight reel of Jim Nabors as Gomer, drawn from across the 1964–69 run rather than one 1964–65 episode. No official single-episode clip from the first season was available to embed.",
+            "youtubeId": "65B8Uh1Q3Bo",
+            "videoTitle": "MeTV Presents the Best of Jim Nabors as Gomer Pyle!",
+            "channel": "MeTV",
+            "embeddable": true
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1964, not by an official ranking. Theatre comes last: two 1964 stage hits, the Tony Award winner for Best Musical and the year’s other blockbuster musical.",
+        "sources": [
+          {
+            "label": "Wikipedia: Beatlemania",
+            "url": "https://en.wikipedia.org/wiki/Beatlemania"
+          },
+          {
+            "label": "Wikipedia: Ford Mustang (first generation)",
+            "url": "https://en.wikipedia.org/wiki/Ford_Mustang_(first_generation)"
+          },
+          {
+            "label": "Wikipedia: Mod (subculture)",
+            "url": "https://en.wikipedia.org/wiki/Mod_(subculture)"
+          },
+          {
+            "label": "Wikipedia: 1960s in fashion",
+            "url": "https://en.wikipedia.org/wiki/1960s_in_fashion"
+          },
+          {
+            "label": "Wikipedia: 18th Tony Awards",
+            "url": "https://en.wikipedia.org/wiki/18th_Tony_Awards"
+          },
+          {
+            "label": "Wikipedia: Funny Girl (musical)",
+            "url": "https://en.wikipedia.org/wiki/Funny_Girl_(musical)"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by cultural reach in 1964. Beatlemania swept the US after February; the Mustang set off a buying craze from its April debut.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "Beatlemania",
+            "date": "February 7, 1964 onward",
+            "caption": "The Beatles land at New York’s Kennedy Airport to thousands of screaming fans; two days later 73 million people watch them on The Ed Sullivan Show. Official Beatles footage of the arrival.",
+            "youtubeId": "sclfhlScwkk",
+            "videoTitle": "The Beatles Arrive In New York for their First US Visit, 7th February 1964",
+            "channel": "The Beatles",
+            "embeddable": true
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "Mustang mania",
+            "date": "April 17, 1964",
+            "caption": "Ford’s Mustang debuts at the New York World’s Fair; Ford took about 22,000 orders on the first day. Ford’s own 1964 introductory film, posted by Periscope Film.",
+            "youtubeId": "nFd-DAo32zI",
+            "videoTitle": "\"THREE MONTHS IN A DAY WITH FORD\"  1964 FORD MUSTANG INTRODUCTORY & ADVERTISING FILM  XD10374",
+            "channel": "PeriscopeFilm",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1964, not by an official list.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "The mod look",
+            "date": "1964",
+            "caption": "Sharp suits, parkas and Chelsea boots for boys, short shift dresses for girls. BBC’s Tonight, first broadcast May 15, 1964, looks at what the well-dressed mod will wear, with Dave Clark.",
+            "youtubeId": "PvLeS-WVxJQ",
+            "videoTitle": "1964: DAVE CLARK and the Latest MOD FASHIONs | Tonight | Retro Fashion | BBC Archive",
+            "channel": "BBC Archive",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "The Beatle mop-top",
+            "date": "1963–64",
+            "caption": "Fringed, collar-length “Beatle cuts” and novelty Beatle wigs spread from Britain to the US in 1964. This British Pathé newsreel of a Beatle-wig factory is from late 1963.",
+            "youtubeId": "j2OGVtxdIEI",
+            "videoTitle": "Let's All Be Beatles! (1963)",
+            "channel": "British Pathé",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Two 1964 stage hits: the winner of the 1964 Tony Award for Best Musical, presented at the 18th Tony Awards on May 24, 1964, and Funny Girl, a Best Musical nominee that made Barbra Streisand a star. Luther won the 1964 Tony for Best Play.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 18th Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/18th_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: Hello, Dolly! (musical)",
+                "url": "https://en.wikipedia.org/wiki/Hello,_Dolly!_(musical)"
+              },
+              {
+                "label": "Wikipedia: Funny Girl (musical)",
+                "url": "https://en.wikipedia.org/wiki/Funny_Girl_(musical)"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "Hello, Dolly!",
+            "date": "Tony Award for Best Musical · May 24, 1964",
+            "caption": "Carol Channing and the company sing the title song on the 1964 Original Broadway Cast recording. Hello, Dolly! opened January 16, 1964 and won 10 Tonys. Audio only; no official performance film from 1964 was available.",
+            "youtubeId": "gXuBXTD7c4k",
+            "videoTitle": "Hello, Dolly!",
+            "channel": "Carol Channing - Topic",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "Funny Girl",
+            "date": "1964 Tony nominee for Best Musical · opened Broadway March 26, 1964",
+            "caption": "Barbra Streisand sings “Don’t Rain on My Parade” on the 1964 Original Broadway Cast recording (Capitol). Audio only.",
+            "youtubeId": "E5HEM_SA5wM",
+            "videoTitle": "Don't Rain On My Parade",
+            "channel": "Barbra Streisand",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1964",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of the year's ten biggest stories, as reported in Editor & Publisher, Dec 19, 1964. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings.",
+        "sources": [
+          {
+            "label": "UPI poll, Editor & Publisher, Dec 19, 1964",
+            "url": "https://archive.org/details/sim_editor-publisher_1964-12-19_97_51"
+          },
+          {
+            "label": "Wikipedia: IBM System/360, announced April 7, 1964",
+            "url": "https://en.wikipedia.org/wiki/IBM_System/360"
+          },
+          {
+            "label": "Wikipedia: Dartmouth BASIC, first run May 1, 1964",
+            "url": "https://en.wikipedia.org/wiki/Dartmouth_BASIC"
+          },
+          {
+            "label": "Wikipedia: Muhammad Ali vs. Sonny Liston",
+            "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_vs._Sonny_Liston"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Johnson wins in a landslide",
+            "date": "November 3, 1964",
+            "caption": "Lyndon B. Johnson beats Barry Goldwater with 61% of the popular vote and 486 electoral votes. AP Archive film shows Johnson and Hubert Humphrey celebrating at the LBJ Ranch in Texas days after the election.",
+            "youtubeId": "fEWyUYIKeC4",
+            "videoTitle": "CAN372 NEW US PRESIDENT JOHNSON CELEBRATING HIS WIN IN TEXAS",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "rank": 2,
+            "title": "Khrushchev ousted in the Kremlin",
+            "date": "October 15, 1964",
+            "caption": "Soviet leader Nikita Khrushchev is removed from power and replaced by Leonid Brezhnev and Alexei Kosygin. British Movietone newsreel footage, re-posted as a “Today in History” item.",
+            "youtubeId": "Po7jge6RXfU",
+            "videoTitle": "Khrushchev Removed From Office  - 1964 | Today In History | 15 Oct 18",
+            "channel": "British Movietone",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "rank": 3,
+            "title": "Civil Rights Act becomes law",
+            "date": "July 2, 1964",
+            "caption": "President Johnson addresses the nation and signs the Civil Rights Act in the East Room of the White House, broadcast live. Excerpt from CBS footage held by the LBJ Library.",
+            "youtubeId": "YXIaFLPjYgU",
+            "videoTitle": "Excerpt: Signing of Civil Rights Act",
+            "channel": "TheLBJLibrary",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "category": "Invention 1",
+            "title": "IBM announces the System/360",
+            "date": "April 7, 1964",
+            "caption": "IBM unveils a single, compatible family of mainframe computers, the design that shaped business computing for decades. This is IBM’s own 1964 announcement film, posted by the Computer History Archives Project. There is no official “invention of the year” ranking for 1964; this is chosen as the year’s most consequential computing milestone.",
+            "youtubeId": "V4kyTg9Cw8g",
+            "videoTitle": "Computer History: IBM System/360 Mainframe 1964 ORIGINAL ANNOUNCEMENT, Transistors, Data Processing",
+            "channel": "Computer History Archives Project  (\"CHAP\")",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "rank": 4
+          },
+          {
+            "category": "Invention 2",
+            "title": "BASIC runs for the first time at Dartmouth",
+            "date": "May 1, 1964",
+            "caption": "John Kemeny and Thomas Kurtz’s simple programming language, BASIC, and Dartmouth’s time-sharing system go live, opening computing to students. Dartmouth’s own short film was made for the 50th anniversary in 2014, not in 1964. There is no official invention ranking for 1964.",
+            "youtubeId": "gxo9LVIgOiI",
+            "videoTitle": "BASIC at 50",
+            "channel": "Dartmouth",
+            "embeddable": true,
+            "rank": 5
+          },
+          {
+            "category": "Sports",
+            "title": "Cassius Clay beats Sonny Liston",
+            "date": "February 25, 1964",
+            "caption": "22-year-old Cassius Clay (soon to be Muhammad Ali) takes the heavyweight title when Liston fails to answer the bell for round seven in Miami Beach. AP Archive film of the new champion telling reporters how he won.",
+            "youtubeId": "j_PPFXWCprE",
+            "videoTitle": "New Heavyweight Champ Cassius Clay Tells How He Defeated Sonny Liston (B)",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "rank": 6
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1964",
+        "note": "1964 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1964,
+          "baseLabel": "1964 annual average",
+          "baseValue": 31.0,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 6, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1964 annual average 31.0, October 2026 337.511, a 10.887× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": null,
+            "icon": "car",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "BEA's average-spend series starts in 1967; no 1964 dollar figure found.",
+            "source": "U.S. Bureau of Economic Analysis, NIPA Underlying Detail Table 7.2.5S (via True Driving Cost) begins in 1967. The DOE Transportation Energy Data Book, Edition 30, Table 10.11, gives 1964 only in 2009 dollars ($19,178).",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "sourceUrl2": "https://doi.org/10.2172/1020812",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "missing": true
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": 18900,
+            "displayThen": "$18,900",
+            "note": null,
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data; also FRED series MSPNHSUSA.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA"
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from 47.7¢ per ½ gal, in stores",
+            "icon": "milk",
+            "priceThen": 0.954,
+            "displayThen": "95.4¢",
+            "note": null,
+            "source": "USDA ERS, Marketing and Transportation Situation, February 1966, Table 11 (annual 1964): fresh milk sold in stores, 47.7¢ per half-gallon. Gallon equivalent is 2 × 47.7¢ = 95.4¢.",
+            "sourceUrl": "https://downloads.usda.library.cornell.edu/usda-esmis/files/sq87bt605/1r66j439s/gf06g5824/MTS-02-28-1966.pdf",
+            "sourceUrl2": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/br86b7052/fn107201r/MTS-02-28-1965.pdf",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "leaded regular",
+            "icon": "gas",
+            "priceThen": 0.304,
+            "displayThen": "30.4¢",
+            "note": null,
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RLUCUUS, annual 1964, leaded regular including taxes.",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.04",
+            "sourceUrl2": "https://www.eia.gov/totalenergy/data/monthly/",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 0.207,
+            "displayThen": "20.7¢",
+            "note": null,
+            "source": "BLS via Historical Statistics of the United States, Colonial Times to 1970, series E 188 (white pan bread, per pound). USDA MTS, February 1966, Table 11 also lists 20.7¢/lb for 1964.",
+            "sourceUrl": "https://www2.census.gov/prod2/statcomp/documents/CT1970p1-06.pdf",
+            "sourceUrl2": "https://downloads.usda.library.cornell.edu/usda-esmis/files/sq87bt605/1r66j439s/gf06g5824/MTS-02-28-1966.pdf",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "frying, per lb",
+            "icon": "chicken",
+            "priceThen": 0.378,
+            "displayThen": "37.8¢",
+            "note": null,
+            "source": "USDA ERS, Marketing and Transportation Situation, February 1966, Table 11 (annual 1964): frying chickens, ready-to-cook, 37.8¢ per pound.",
+            "sourceUrl": "https://downloads.usda.library.cornell.edu/usda-esmis/files/sq87bt605/1r66j439s/gf06g5824/MTS-02-28-1966.pdf",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "NATO lists 1963 ($0.86) and 1967 ($1.22), not 1964.",
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: the table has no 1964 entry.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/",
+            "missing": true
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way jet coach fare, incl. tax",
+            "icon": "plane",
+            "priceThen": 152.36,
+            "displayThen": "$152",
+            "note": "United's coach fare for its new three-class service from Aug. 1964, per TIME; includes tax.",
+            "source": "TIME, “Aviation: Lots of Class,” July 3, 1964: on New York–Los Angeles, under United’s planned three-class service, “coach will cost $152.36” one way including taxes.",
+            "sourceUrl": "https://time.com/archive/6811589/aviation-lots-of-class/"
+          },
+          {
+            "id": "levis",
+            "name": "Pair of Levi's",
+            "unit": null,
+            "icon": "jeans",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 1964 catalog or ad price found.",
+            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1964 price).",
+            "sourceUrl": "http://tinyurl.com/y44sl552",
+            "missing": true
+          }
+        ]
+      }
+    },
     "1969": {
       "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1969",
       "songs": [

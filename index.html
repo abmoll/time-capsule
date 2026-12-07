@@ -940,7 +940,7 @@
 
     <footer>
       A time capsule, one year at a time. More years coming.
-      Each tab lists its notes and sources at the bottom. Fads and fashion are ranked separately by our assessment of influence, not by an official list; the theatre entries are award-winning or very popular 1969 stage hits. Prices use official 1969 averages, adjusted with the CPI-U; each card cites its source.
+      Each tab lists its notes and sources at the bottom. Fads and fashion are ranked separately by our assessment of influence, not by an official list; the theatre entries are award-winning or very popular stage hits of each year. Prices use official averages for each year, adjusted with the CPI-U; each card cites its source, and “Not found” means no reliable figure was found.
       Videos play in YouTube’s own player; nothing is copied or hosted here.
       Every video has a Watch on YouTube link, used instead of the player if embedding is turned off.
     </footer>
@@ -1245,13 +1245,15 @@
     }
 
     function priceCard(item, cpi) {
-      const missing = item.missing || item.price1969 == null;
+      const thenValue = item.priceThen != null ? item.priceThen : item.price1969;
+      const thenDisplay = item.displayThen != null ? item.displayThen : item.display1969;
+      const missing = item.missing || thenValue == null;
       const multiplier = cpi.latestValue / cpi.baseValue;
-      const adjusted = missing ? null : item.price1969 * multiplier;
+      const adjusted = missing ? null : thenValue * multiplier;
       const icon = PRICE_ICONS[item.icon] || PRICE_ICONS.ticket;
       const then = missing
         ? `<p class="price-then missing">Not found</p>`
-        : `<p class="price-then">${escapeHtml(item.display1969)}</p>`;
+        : `<p class="price-then">${escapeHtml(thenDisplay)}</p>`;
       const now = missing
         ? ""
         : `<p class="price-now">in ${escapeHtml(cpi.adjustedIn)} <strong>${formatAdjusted(adjusted)}</strong></p>`;
