@@ -1,9 +1,734 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25). Headlines: UPI editors' poll top 3, plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (domestic rentals, top 5). TV: Nielsen season ratings for the season that began that fall. Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1962 30.2, 1964 31.0, 1969 36.7; October 2026 337.511); \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years); for 1933, before Billboard charts, Wikipedia's 'Top popular recordings 1933' compiled from Joel Whitburn's Pop Memories (24 recordings). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP members' survey for 2002), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1962 and 1964, domestic gross for 1979 and 2002, from Box Office Mojo for 2002). TV: Nielsen season ratings for the season that began that fall; for 1933, radio (Crossley ratings) stands in for TV. Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 2002 179.9; October 2026 337.511); \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
+    "1933": {
+      "source": "https://en.wikipedia.org/wiki/1933_in_music#Top_popular_recordings_1933",
+      "songs": [
+        {
+          "rank": 1,
+          "title": "Night and Day",
+          "artist": "Leo Reisman & His Orchestra (vocal: Fred Astaire)",
+          "youtubeId": "CBWQqzkHjn4",
+          "videoTitle": "1933 HITS ARCHIVE: Night And Day - Leo Reisman (Fred Astaire, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "The Last Round-Up",
+          "artist": "George Olsen & His Music (vocal: Joe Morrison)",
+          "youtubeId": "A828KJT31h4",
+          "videoTitle": "1933 HITS ARCHIVE: The Last Round-Up - George Olsen (Joe Morrison, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "Stormy Weather",
+          "artist": "Leo Reisman & His Orchestra (vocal: Harold Arlen)",
+          "youtubeId": "RmSqzQt05A8",
+          "videoTitle": "1933 HITS ARCHIVE: Stormy Weather - Leo Reisman (Harold Arlen, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Love Is the Sweetest Thing",
+          "artist": "Ray Noble & His New Mayfair Orchestra (vocal: Al Bowlly)",
+          "youtubeId": "KBI6rAOIwUo",
+          "videoTitle": "1933 HITS ARCHIVE: Love Is The Sweetest Thing - Ray Noble (Al Bowlly, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "You’re Getting to Be a Habit with Me",
+          "artist": "Guy Lombardo & His Royal Canadians with Bing Crosby",
+          "youtubeId": "8Demzgvmtz8",
+          "videoTitle": "1933 HITS ARCHIVE: You’re Getting To Be A Habit With Me - Bing Crosby & Guy Lombardo’s Orchestra",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Willow Weep for Me",
+          "artist": "Paul Whiteman & His Orchestra (vocal: Irene Taylor)",
+          "youtubeId": "sYtmBUpfEHE",
+          "videoTitle": "1932 HITS ARCHIVE: Willow Weep For Me - Paul Whiteman (Irene Taylor, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "Stormy Weather",
+          "artist": "Ethel Waters",
+          "youtubeId": "mUkqLnaH5DQ",
+          "videoTitle": "1933 HITS ARCHIVE: Stormy Weather - Ethel Waters",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "The Old Spinning Wheel",
+          "artist": "Ray Noble & His New Mayfair Orchestra (vocal: Al Bowlly)",
+          "youtubeId": "q1LaqzAZrVk",
+          "videoTitle": "1933 Ray Noble - The Old Spinning Wheel (Al Bowlly, vocal)",
+          "channel": "The Shellac Station",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "Lazybones",
+          "artist": "Ted Lewis & His Band",
+          "youtubeId": "dvrOKKQDTu4",
+          "videoTitle": "1933 HITS ARCHIVE: Lazybones - Ted Lewis (Ted Lewis, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Shadow Waltz",
+          "artist": "Bing Crosby",
+          "youtubeId": "VcOa64gJApg",
+          "videoTitle": "1933 HITS ARCHIVE: Shadow Waltz - Bing Crosby",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "Forty-Second Street",
+          "artist": "Don Bestor & His Orchestra",
+          "youtubeId": "AUCP5NCKdIs",
+          "videoTitle": "1933 HITS ARCHIVE: Forty-Second Street - Don Bestor (Dudley Mecum, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "Did You Ever See a Dream Walking?",
+          "artist": "Eddy Duchin & His Orchestra",
+          "youtubeId": "NX8fVoEV0iQ",
+          "videoTitle": "1933 HITS ARCHIVE: Did You Ever See A Dream Walking? - Eddy Duchin (Lew Sherwood, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "The Last Round-Up",
+          "artist": "Guy Lombardo & His Royal Canadians",
+          "youtubeId": "1u90m3s5O9M",
+          "videoTitle": "1933 HITS ARCHIVE: The Last Round-Up - Guy Lombardo (Carmen Lombardo & trio, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "Sophisticated Lady",
+          "artist": "Duke Ellington & His Famous Orchestra",
+          "youtubeId": "-Y__G3Pa5Fw",
+          "videoTitle": "1933 HITS ARCHIVE: Sophisticated Lady - Duke Ellington (Brunswick version)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "Thanks",
+          "artist": "Bing Crosby",
+          "youtubeId": "v3Sv2D07-Ds",
+          "videoTitle": "1933 HITS ARCHIVE: Thanks - Bing Crosby",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Young and Healthy",
+          "artist": "Bing Crosby with Guy Lombardo & His Royal Canadians",
+          "youtubeId": "hgKzpYFgA5c",
+          "videoTitle": "1933 HITS ARCHIVE: Young And Healthy - Bing Crosby & Guy Lombardo’s Orchestra",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "Stormy Weather (Keeps Rainin’ All the Time)",
+          "artist": "Guy Lombardo & His Royal Canadians",
+          "youtubeId": "4sD-_4Lp5ro",
+          "videoTitle": "1933 HITS ARCHIVE: Stormy Weather - Guy Lombardo (Carmen Lombardo, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "Night and Day",
+          "artist": "Eddy Duchin & His Orchestra",
+          "youtubeId": "gy2RNtEtfV4",
+          "videoTitle": "1933 HITS ARCHIVE: Night And Day - Eddy Duchin (Lew Sherwood, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "Just an Echo in the Valley",
+          "artist": "Bing Crosby",
+          "youtubeId": "zP1ouv2SAiQ",
+          "videoTitle": "1933 HITS ARCHIVE: Just An Echo In The Valley - Bing Crosby",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "Stormy Weather (Keeps Rainin’ All the Time)",
+          "artist": "Duke Ellington & His Famous Orchestra",
+          "youtubeId": "2NDSVpNLVbk",
+          "videoTitle": "1933 HITS ARCHIVE: Stormy Weather - Duke Ellington (instrumental)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "The Last Round-Up",
+          "artist": "Don Bestor & His Orchestra",
+          "youtubeId": "s_oRw3w_T8I",
+          "videoTitle": "1933 HITS ARCHIVE: The Last Round-Up - Don Bestor (Neil Buckley & the band, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Who’s Afraid of the Big Bad Wolf?",
+          "artist": "Don Bestor & His Orchestra",
+          "youtubeId": "K28WFaT0z5E",
+          "videoTitle": "1933 HITS ARCHIVE: Who’s Afraid Of The Big Bad Wolf? - Don Bestor (Florence Case/Charles Yontz, voc)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Annie Doesn’t Live Here Anymore",
+          "artist": "Guy Lombardo & His Royal Canadians",
+          "youtubeId": "wnVd_meoHvE",
+          "videoTitle": "1933 HITS ARCHIVE: Annie Doesn’t Live Here Anymore - Guy Lombardo (Lombardo Trio, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Did You Ever See a Dream Walking?",
+          "artist": "Guy Lombardo & His Royal Canadians",
+          "youtubeId": "U5oOi7LfrBg",
+          "videoTitle": "1933 HITS ARCHIVE: Did You Ever See A Dream Walking? - Guy Lombardo (Carmen Lombardo, vocal)",
+          "channel": "The78Prof",
+          "embeddable": true
+        }
+      ],
+      "songsMeta": {
+        "heading": "Top 24 Songs",
+        "note": "There were no Billboard charts in 1933, so this list is not a Billboard year-end ranking. It is Wikipedia’s “Top popular recordings 1933” (from the ‘1933 in music’ article), compiled from Joel Whitburn’s Pop Memories 1890–1954, record-sales figures from the Discography of American Historical Recordings, and other sources. Wikipedia says its numbering is approximate, and it lists 24 recordings, so this is a Top 24, not a Top 25. Each rank is a specific recording (artist and vocalist), so a song can appear more than once. The top five are shown as full cards; 6–24 follow in a tighter list. Every clip is a period 78 rpm record transfer.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1933 in music — Top popular recordings 1933",
+            "url": "https://en.wikipedia.org/wiki/1933_in_music#Top_popular_recordings_1933"
+          },
+          {
+            "label": "Wikipedia: Joel Whitburn (author of Pop Memories 1890–1954, the main source it cites)",
+            "url": "https://en.wikipedia.org/wiki/Joel_Whitburn"
+          }
+        ]
+      },
+      "tabLabels": {
+        "movies": "Movies & Radio"
+      },
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by domestic (US and Canada) theatrical rentals for films released in 1933, per Wikipedia's '1933 in film' table. Rentals are the studios' share of box office, so they run lower than gross (the same measure used for 1962 and 1964). The Bowery has no trailer we could embed, so its card uses a scene from the film.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1933 in film",
+            "url": "https://en.wikipedia.org/wiki/1933_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Roman Scandals",
+            "date": "$2.44M in rentals",
+            "caption": "Eddie Cantor in the Goldwyn musical comedy set in ancient Rome. The original 1933 trailer, posted by a fan channel.",
+            "youtubeId": "XJea9mFlHbw",
+            "videoTitle": "Roman Scandals (1933) Trailer",
+            "channel": "Smeagol",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "I’m No Angel",
+            "date": "$2.25M in rentals",
+            "caption": "Mae West and Cary Grant in the Paramount comedy. The original 1933 theatrical trailer, posted by a fan channel.",
+            "youtubeId": "kReUNNq7IcY",
+            "videoTitle": "I'm No Angel (1933) - Theatrical Trailer",
+            "channel": "Allusion to Shadow",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Gold Diggers of 1933",
+            "date": "$2.20M in rentals",
+            "caption": "Warner Bros.’ Depression-era musical with Busby Berkeley numbers, including “We’re in the Money.” The original trailer, posted by HD Retro Trailers.",
+            "youtubeId": "n7LcBOOqgZo",
+            "videoTitle": "Gold Diggers of 1933 (1933) Original Trailer [FHD]",
+            "channel": "HD Retro Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "She Done Him Wrong",
+            "date": "$2.20M in rentals",
+            "caption": "Mae West’s breakthrough, with Cary Grant. A 24-second clip of the 1933 trailer, posted by a fan channel.",
+            "youtubeId": "2XYOlrhiSkY",
+            "videoTitle": "She Done Him Wrong (1933) Trailer",
+            "channel": "CaryGantVideos",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "The Bowery",
+            "date": "$2.00M in rentals",
+            "caption": "Wallace Beery, George Raft and Fay Wray in Raoul Walsh’s 1890s New York comedy-drama. A scene from the film, not a trailer, posted by Screen Clips.",
+            "youtubeId": "x4GEgLtGjPw",
+            "videoTitle": "Beery saves Fay Wray's Virtue - The Bowery (1933)",
+            "channel": "Screen Clips",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 Radio Shows",
+        "noteLabel": "Radio",
+        "note": "Television did not exist as a mass medium in 1933 (there were no regular broadcasts to the public), so radio takes TV’s place here. Ranked by average Crossley rating for the 1933–34 season (September 1933 to June 1934), from Jim Ramsburg’s Network Radio Ratings, 1932–1953: Eddie Cantor 53.7, Maxwell House Show Boat 44.6, Rudy Vallee 39.8. No 1933–34 Cantor broadcast was available to embed, so his card uses the show’s December 20, 1931 broadcast (the same program and star). The Show Boat clip is from June 15, 1933, the season before. The Vallee clip is from November 30, 1933.",
+        "sources": [
+          {
+            "label": "Gold Time Radio: The 1933–34 season (Crossley ratings, from Jim Ramsburg’s Network Radio Ratings, 1932–1953)",
+            "url": "https://www.worldradiohistory.com/GOLDTIME-RADIO/the-1933-34-season.html"
+          },
+          {
+            "label": "Wikipedia: Maxwell House Show Boat",
+            "url": "https://en.wikipedia.org/wiki/Maxwell_House_Show_Boat"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Eddie Cantor’s Chase & Sanborn Hour",
+            "date": "NBC · Crossley rating 53.7",
+            "caption": "Comedian Eddie Cantor’s Sunday-night variety hour, the most-listened-to program of the 1933–34 season. The clip is from the show’s December 20, 1931 broadcast (no 1933–34 episode was available to embed); the card plays the first 150 seconds.",
+            "youtubeId": "6dOgR66IZjI",
+            "videoTitle": "Eddie Cantor – Chase & Sanborn Hour Part 1 (Dec 20, 1931) | Opening & Early Comedy",
+            "channel": "House Of Old Time Radio",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 2,
+            "title": "Maxwell House Show Boat",
+            "date": "NBC · Crossley rating 44.6",
+            "caption": "Thursday-night variety show set on a Mississippi showboat. In this June 15, 1933 broadcast, from the preceding season, Annette Hanshaw sings “Can’t Help Lovin’ That Man.”",
+            "youtubeId": "t24FnjaONXU",
+            "videoTitle": "Annette Hanshaw - Can't Help Lovin' That Man (U.S. NBC radio, \"Maxwell House Show Boat\", 1933)",
+            "channel": "RobinsRareRecordings",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Rudy Vallee’s Fleischmann’s Yeast Hour",
+            "date": "NBC · Crossley rating 39.8",
+            "caption": "Rudy Vallee’s Thursday-night variety hour. An excerpt of the November 30, 1933 broadcast (episode 215), posted by Radio Journeys; the recording has some pops and crackle. The card plays the first 150 seconds.",
+            "youtubeId": "vV9-VWKyjkQ",
+            "videoTitle": "1933-11-30 NBC Fleischmann's Yeast Hour 215 (Brief Excerpt)",
+            "channel": "Radio Journeys",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1933, not by an official ranking. The Tony Awards did not exist until 1947, so theatre picks are two of the year’s big Broadway openings. Theatre clips are 1933 recordings of songs from the shows, so they are audio only.",
+        "sources": [
+          {
+            "label": "Wikipedia: Sally Rand",
+            "url": "https://en.wikipedia.org/wiki/Sally_Rand"
+          },
+          {
+            "label": "Wikipedia: Dance marathon",
+            "url": "https://en.wikipedia.org/wiki/Dance_marathon"
+          },
+          {
+            "label": "Wikipedia: 1930s in Western fashion",
+            "url": "https://en.wikipedia.org/wiki/1930s_in_Western_fashion"
+          },
+          {
+            "label": "Wikipedia: As Thousands Cheer",
+            "url": "https://en.wikipedia.org/wiki/As_Thousands_Cheer"
+          },
+          {
+            "label": "Wikipedia: Roberta (musical)",
+            "url": "https://en.wikipedia.org/wiki/Roberta_(musical)"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by cultural reach in 1933. Sally Rand’s fan dance made her the star of the Chicago World’s Fair (A Century of Progress), and dance marathons, an endurance craze that boomed in the Depression, were still drawing crowds.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "Sally Rand’s fan dance",
+            "date": "1933",
+            "caption": "Sally Rand, whose fan dance became the sensation of the 1933 Chicago World’s Fair. A ChiTownView history of her and the fair.",
+            "youtubeId": "GLeHZPGeyHc",
+            "videoTitle": "Sally Rand Star Of Chicago's Century Of Progress 1933",
+            "channel": "ImagistStudios  Presents ChiTownView",
+            "embeddable": true
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "Dance marathons",
+            "date": "1931 clip",
+            "caption": "Couples danced for days, even months, for cash prizes. This film is from 1931, two years before 1933; no sound clip dated 1933 was available to embed. From the collection “The Panic Is On.”",
+            "youtubeId": "5yaY-Qk9nIs",
+            "videoTitle": "Dance Marathon 1931",
+            "channel": "shanachietube",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1933, not by an official list.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "Paris evening gowns",
+            "date": "1933",
+            "caption": "The early 1930s favored a neoclassical look: sleek, bias-cut gowns that skimmed the body. British Pathé shows “the latest Paris fashions of 1933” modeled at a nightclub (the newsreel also shows a cabaret dance act).",
+            "youtubeId": "mP7PGH2f_VU",
+            "videoTitle": "Paris Says (1933)",
+            "channel": "British Pathé",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "Hollywood glamour gowns",
+            "date": "1933",
+            "caption": "Jean Harlow, one of the decade’s Hollywood fashion icons, as the glamorous Kitty Packard in Dinner at Eight (1933). A fan-posted 25-second film clip.",
+            "youtubeId": "d8K-um6z7gM",
+            "videoTitle": "Jean Harlow Lashes Out in Dinner at Eight (1933)",
+            "channel": "To Old Hollywood and Beyond!",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Two of the biggest Broadway openings of fall 1933. There were no Tony Awards yet.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: As Thousands Cheer",
+                "url": "https://en.wikipedia.org/wiki/As_Thousands_Cheer"
+              },
+              {
+                "label": "Wikipedia: Roberta (musical)",
+                "url": "https://en.wikipedia.org/wiki/Roberta_(musical)"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "As Thousands Cheer",
+            "date": "Opened September 30, 1933",
+            "caption": "Irving Berlin’s newspaper-themed revue ran 400 performances in the Depression. Ethel Waters, who introduced “Heat Wave” in the show, sings it on her 1933 record. Audio only.",
+            "youtubeId": "bEmi29r69ow",
+            "videoTitle": "1933 HITS ARCHIVE: Heat Wave - Ethel Waters",
+            "channel": "The78Prof",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "Roberta",
+            "date": "Opened November 18, 1933",
+            "caption": "Jerome Kern’s musical, which introduced “Smoke Gets in Your Eyes.” Tamara, who sang it in the show, performs it with Leo Reisman’s orchestra on a 1933 record. Audio only.",
+            "youtubeId": "FywS6859qc4",
+            "videoTitle": "Leo Reisman: Smoke Gets In Your Eyes, Vocal: TAMARA, 1933",
+            "channel": "Peter Mintun",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1933",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press managing editors’ poll of 1933’s ten biggest stories, as listed in Gordon R. Lewis’s 1937 Marquette University thesis; TIME (Jan. 8, 1934) reported that the AP, UP and INS polls all agreed on these three. (The Editor & Publisher/UPI polls used in other years did not carry a 1933 list we could find.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings. Newsreels from 1933 are often silent, so every clip was checked for sound; the Invention clips are modern explainers because no 1933 sound footage was embeddable.",
+        "sources": [
+          {
+            "label": "AP managing editors’ poll, in Gordon R. Lewis, “What Makes Big News Stories” (Marquette, 1937)",
+            "url": "https://epublications.marquette.edu/cgi/viewcontent.cgi?article=2553&context=bachelor_essays"
+          },
+          {
+            "label": "TIME, “The Press: Ten Biggest,” Jan. 8, 1934",
+            "url": "https://time.com/archive/6752304/the-press-ten-biggest/"
+          },
+          {
+            "label": "Wikipedia: National Industrial Recovery Act of 1933",
+            "url": "https://en.wikipedia.org/wiki/National_Industrial_Recovery_Act_of_1933"
+          },
+          {
+            "label": "Wikipedia: Edwin Howard Armstrong (FM patents, Dec. 26, 1933)",
+            "url": "https://en.wikipedia.org/wiki/Edwin_Howard_Armstrong"
+          },
+          {
+            "label": "Wikipedia: Drive-in theater (opened June 6, 1933)",
+            "url": "https://en.wikipedia.org/wiki/Drive-in"
+          },
+          {
+            "label": "Wikipedia: 1933 Major League Baseball All-Star Game",
+            "url": "https://en.wikipedia.org/wiki/1933_Major_League_Baseball_All-Star_Game"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Roosevelt’s recovery program: the New Deal and the NRA",
+            "date": "1933 (NIRA signed June 16, 1933)",
+            "caption": "President Roosevelt’s first-year recovery program, including the National Industrial Recovery Act, signed June 16, 1933, which created the National Recovery Administration. A short 1933 newsreel about the Depression and the NRA, posted by FamilyTime.",
+            "youtubeId": "187iq3IK580",
+            "videoTitle": "The Depression and the N.R.A. (1933) - Historic Newsreels",
+            "channel": "FamilyTime",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "rank": 2,
+            "title": "Hitler becomes Chancellor of Germany",
+            "date": "January 30, 1933",
+            "caption": "President Hindenburg appoints Adolf Hitler Chancellor, the start of Nazi rule. British Movietone newsreel footage of Hitler being cheered by crowds in Berlin, re-posted by British Movietone in 2025 as a “Movietone Moment.”",
+            "youtubeId": "DhgYG42awCA",
+            "videoTitle": "Hitler Chancellor- 1933 | Movietone Moment | 31 January 2025",
+            "channel": "British Movietone",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "rank": 3,
+            "title": "Prohibition is repealed",
+            "date": "December 5, 1933",
+            "caption": "Utah becomes the 36th state to ratify the 21st Amendment at 5:32 p.m. Eastern time, ending national Prohibition. AP Archive’s “Today in History” film of 1933 repeal footage, posted in 2017.",
+            "youtubeId": "GG17GkfNaR8",
+            "videoTitle": "Prohibition Repealed - 1933 | Today In History | 5 Dec 17",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "category": "Invention 1",
+            "title": "Armstrong’s FM radio",
+            "date": "December 26, 1933",
+            "caption": "Edwin Armstrong is granted five U.S. patents covering wide-band FM, a static-free way to broadcast radio. No embeddable 1933 footage had sound, so this is a 2024 IEEE REACH explainer on his work; the card plays the first 150 seconds. There is no official “invention of the year” ranking for 1933.",
+            "youtubeId": "baleEx5OlQ4",
+            "videoTitle": "Edwin H.  Armstrong, Radio Pioneer - FM Radio and the Later Years",
+            "channel": "IEEE REACH",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "rank": 4
+          },
+          {
+            "category": "Invention 2",
+            "title": "The first drive-in theater",
+            "date": "June 6, 1933",
+            "caption": "Richard Hollingshead opens the world’s first drive-in movie theater in Camden County, New Jersey, so families can watch from their cars. A 2024 explainer by Wes Verde, not 1933 footage (the only 1933 clip we found had no sound); the card plays the first 150 seconds. There is no official invention ranking for 1933.",
+            "youtubeId": "9W3fkmXOtOw",
+            "videoTitle": "Jersey Roots of the Drive In Theater",
+            "channel": "Wes Verde",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "rank": 5
+          },
+          {
+            "category": "Sports",
+            "title": "The first Major League Baseball All-Star Game",
+            "date": "July 6, 1933",
+            "caption": "At Chicago’s Comiskey Park, the American League beats the National League 4–2 in the first “Midsummer Classic,” and Babe Ruth hits the first All-Star home run. MLB’s own 1933 newsreel footage.",
+            "youtubeId": "e7mBTy_FjzM",
+            "videoTitle": "Midsummer Classics (1933)",
+            "channel": "MLB",
+            "embeddable": true,
+            "rank": 6
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1933",
+        "note": "1933 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1933,
+          "baseLabel": "1933 annual average",
+          "baseValue": 13.0,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 6, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1933 annual average 13.0, October 2026 337.511, a 25.962× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": null,
+            "icon": "car",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "BEA's average-spend series starts in 1967; no 1933 dollar figure found.",
+            "source": "No reliable 1933 average new-car price was found. The U.S. Bureau of Economic Analysis series (NIPA Underlying Detail Table 7.2.5S, via True Driving Cost) begins in 1967.",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "missing": true
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "Census series begins in 1963.",
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data from 1963; also FRED series MSPNHSUSA. No 1933 figure found.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "missing": true
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from 10.4¢ per qt, delivered",
+            "icon": "milk",
+            "priceThen": 0.416,
+            "displayThen": "41.6¢",
+            "note": null,
+            "source": "U.S. Bureau of Labor Statistics, Bulletin No. 635, Retail Prices of Food, 1923–36 (Oct. 1937), Table 7 (51 cities, annual 1933): milk, fresh, delivered, 10.4¢ per quart. Gallon equivalent is 4 × 10.4¢ = 41.6¢.",
+            "sourceUrl": "https://fraser.stlouisfed.org/title/retail-prices-food-3963/retail-prices-food-1923-1936-494370",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "regular leaded",
+            "icon": "gas",
+            "priceThen": 0.18,
+            "displayThen": "18¢",
+            "note": "Published to the nearest cent.",
+            "source": "U.S. Energy Information Administration (Annual Energy Review Table 5.4; Monthly Energy Review Table 9.4), via DOE Vehicle Technologies Fact #741: 1933 price of regular leaded gasoline including federal and state taxes, $0.18 per gallon.",
+            "sourceUrl": "https://web.archive.org/web/20120927190913/https://www1.eere.energy.gov/vehiclesandfuels/facts/2012_fotw741.html",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 0.071,
+            "displayThen": "7.1¢",
+            "note": null,
+            "source": "U.S. Bureau of Labor Statistics, Bulletin No. 635, Retail Prices of Food, 1923–36 (Oct. 1937), Table 7 (51 cities, annual 1933): bread, white, 7.1¢ per pound.",
+            "sourceUrl": "https://fraser.stlouisfed.org/title/retail-prices-food-3963/retail-prices-food-1923-1936-494370",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "roasting, per lb",
+            "icon": "chicken",
+            "priceThen": 0.218,
+            "displayThen": "21.8¢",
+            "note": null,
+            "source": "U.S. Bureau of Labor Statistics, Bulletin No. 635, Retail Prices of Food, 1923–36 (Oct. 1937), Table 7 (51 cities, annual 1933): roasting chickens, 21.8¢ per pound.",
+            "sourceUrl": "https://fraser.stlouisfed.org/title/retail-prices-food-3963/retail-prices-food-1923-1936-494370",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "NATO’s series begins in 1948 ($0.36).",
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: the table starts in 1948, with no 1933 entry.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/",
+            "missing": true
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way coach fare",
+            "icon": "plane",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 1933 coast-to-coast fare found.",
+            "source": "No 1933 one-way New York–Los Angeles airline fare was found in an accessible source.",
+            "missing": true
+          },
+          {
+            "id": "levis",
+            "name": "Pair of Levi's",
+            "unit": null,
+            "icon": "jeans",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 1933 catalog or ad price found.",
+            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1933 price).",
+            "sourceUrl": "http://tinyurl.com/y44sl552",
+            "missing": true
+          }
+        ]
+      }
+    },
     "1962": {
       "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1962",
       "songs": [
@@ -2163,6 +2888,1458 @@
             "display1969": null,
             "note": "No dated 1969 catalog or ad price found.",
             "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1969 price). Catalogs checked: 1969 Sears Fall/Winter (Internet Archive, incomplete scan), 1969 Sears Christmas Wish Book, 1969 JCPenney Summer Catalog.",
+            "sourceUrl": "http://tinyurl.com/y44sl552",
+            "missing": true
+          }
+        ]
+      }
+    },
+    "1979": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1979",
+      "songs": [
+        {
+          "rank": 1,
+          "title": "My Sharona",
+          "artist": "The Knack",
+          "youtubeId": "bbr60I0u2Ng",
+          "videoTitle": "The Knack - My Sharona",
+          "channel": "TheKnackVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "Bad Girls",
+          "artist": "Donna Summer",
+          "youtubeId": "MBq-poosnHQ",
+          "videoTitle": "Bad Girls",
+          "channel": "Donna Summer",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "Le Freak",
+          "artist": "Chic",
+          "youtubeId": "aXgSHL7efKg",
+          "videoTitle": "CHIC - Le Freak (Official Music Video)",
+          "channel": "RHINO",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Da Ya Think I'm Sexy?",
+          "artist": "Rod Stewart",
+          "youtubeId": "Hphwfq1wLJs",
+          "videoTitle": "Rod Stewart - Da Ya Think I'm Sexy? (Official HD Remastered Video)",
+          "channel": "Rod Stewart",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "Reunited",
+          "artist": "Peaches & Herb",
+          "youtubeId": "8QSNI6yysN0",
+          "videoTitle": "Reunited (Single Version)",
+          "channel": "Peaches & Herb - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "I Will Survive",
+          "artist": "Gloria Gaynor",
+          "youtubeId": "6dYWe1c3OyU",
+          "videoTitle": "Gloria Gaynor - I Will Survive",
+          "channel": "Gloria Gaynor",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "Hot Stuff",
+          "artist": "Donna Summer",
+          "youtubeId": "QrVDSESGTfk",
+          "videoTitle": "1979 HITS ARCHIVE: Hot Stuff - Donna Summer (a #1 record--stereo 45 single version)",
+          "channel": "AnotherProf",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "Y.M.C.A.",
+          "artist": "Village People",
+          "youtubeId": "CS9OO0S5w2k",
+          "videoTitle": "Village People - YMCA (OFFICIAL Music Video 1978)",
+          "channel": "Village People",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "Ring My Bell",
+          "artist": "Anita Ward",
+          "youtubeId": "r1UkZLT20TI",
+          "videoTitle": "Ring My Bell",
+          "channel": "Anita Ward - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Sad Eyes",
+          "artist": "Robert John",
+          "youtubeId": "ZVMmKwo20r4",
+          "videoTitle": "1979 HITS ARCHIVE: Sad Eyes - Robert John (a #1 record--stereo 45 single version)",
+          "channel": "AnotherProf",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "Too Much Heaven",
+          "artist": "Bee Gees",
+          "youtubeId": "i6iBAuwBODA",
+          "videoTitle": "Bee Gees - Too Much Heaven",
+          "channel": "beegees",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "MacArthur Park",
+          "artist": "Donna Summer",
+          "youtubeId": "7_2W2ZB_NJk",
+          "videoTitle": "1978 HITS ARCHIVE: MacArthur Park - Donna Summer (a #1 record--stereo 45 single version)",
+          "channel": "AnotherProf",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "When You're in Love with a Beautiful Woman",
+          "artist": "Dr. Hook",
+          "youtubeId": "bD0CSd6BM6w",
+          "videoTitle": "Dr. Hook - When You're In Love With A Beautiful Woman (1979)• TopPop",
+          "channel": "TopPop",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "Makin' It",
+          "artist": "David Naughton",
+          "youtubeId": "oKVfrlBGb-o",
+          "videoTitle": "1979 HITS ARCHIVE: Makin’ It - David Naughton (stereo 45 single version)",
+          "channel": "AnotherProf",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "Fire",
+          "artist": "The Pointer Sisters",
+          "youtubeId": "yZEiiI7FAcY",
+          "videoTitle": "Fire",
+          "channel": "The Pointer Sisters",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Tragedy",
+          "artist": "Bee Gees",
+          "youtubeId": "I248-SyRDnU",
+          "videoTitle": "Bee Gees - Tragedy (Official Music Video)",
+          "channel": "beegees",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "A Little More Love",
+          "artist": "Olivia Newton-John",
+          "youtubeId": "ZzPru7yrEUQ",
+          "videoTitle": "Olivia Newton-John - A Little More Love (Official)",
+          "channel": "Olivia Newton-John",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "Heart of Glass",
+          "artist": "Blondie",
+          "youtubeId": "WGU_4-5RaxU",
+          "videoTitle": "Blondie - Heart Of Glass",
+          "channel": "BlondieMusicOfficial",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "What a Fool Believes",
+          "artist": "The Doobie Brothers",
+          "youtubeId": "qKYQNtF11eg",
+          "videoTitle": "The Doobie Brothers - What A Fool Believes (Official Music Video) [HD]",
+          "channel": "The Doobie Brothers",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "Good Times",
+          "artist": "Chic",
+          "youtubeId": "c3Hqy88oLIg",
+          "videoTitle": "Good Times",
+          "channel": "Nile Rodgers & CHIC",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "You Don't Bring Me Flowers",
+          "artist": "Neil Diamond & Barbra Streisand",
+          "youtubeId": "EfQin9qNEgk",
+          "videoTitle": "You Don't Bring Me Flowers",
+          "channel": "Barbra Streisand",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Knock on Wood",
+          "artist": "Amii Stewart",
+          "youtubeId": "XKuJUxGntRI",
+          "videoTitle": "Amii Stewart - Knock On Wood (Official HD Video)",
+          "channel": "Amii Stewart (Official)",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Stumblin' In",
+          "artist": "Suzi Quatro & Chris Norman",
+          "youtubeId": "0AbvnTgGH8s",
+          "videoTitle": "Chris Norman, Suzi Quatro - Stumblin' in (Official Video)",
+          "channel": "Smokie",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Lead Me On",
+          "artist": "Maxine Nightingale",
+          "youtubeId": "SDwJka-e1Jo",
+          "videoTitle": "Lead Me On",
+          "channel": "Maxine Nightingale - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "Shake Your Body (Down to the Ground)",
+          "artist": "The Jacksons",
+          "youtubeId": "MiL3qGoAHL0",
+          "videoTitle": "The Jacksons - Shake Your Body (Down to the Ground) (7\" Version - Official Audio)",
+          "channel": "The Jacksons",
+          "embeddable": true
+        }
+      ],
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by domestic (US and Canada) box-office gross for films released in 1979, per Wikipedia's '1979 in film' table (original grosses). For this year Wikipedia lists gross, not the studios' rentals used for 1962 and 1964, so the dollar figures are not directly comparable. Every clip is the film's 1979 trailer.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1979 in film",
+            "url": "https://en.wikipedia.org/wiki/1979_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Kramer vs. Kramer",
+            "date": "$106.3M domestic gross",
+            "caption": "Dustin Hoffman and Meryl Streep in the custody-battle drama that won Best Picture. The original 1979 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "KZfIl9isKLU",
+            "videoTitle": "Kramer vs. Kramer (1979) Trailer #1 | Movieclips Classic Trailers",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "The Amityville Horror",
+            "date": "$86.4M domestic gross",
+            "caption": "James Brolin and Margot Kidder in the haunted-house thriller. The original 1979 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "6CC5IjKBtFY",
+            "videoTitle": "The Amityville Horror Official Trailer #1 - Rod Steiger Movie (1979) HD",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Rocky II",
+            "date": "$85.2M domestic gross",
+            "caption": "Sylvester Stallone returns for the rematch with Apollo Creed. The 1979 trailer, from the studio’s official MGM channel.",
+            "youtubeId": "A2P9ATb9Qx8",
+            "videoTitle": "Rocky II (1979) Trailer | MGM Studios",
+            "channel": "Amazon MGM Studios",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "Apocalypse Now",
+            "date": "$83.5M domestic gross",
+            "caption": "Francis Ford Coppola’s Vietnam War epic with Martin Sheen, Marlon Brando and Robert Duvall. The original 1979 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "FTjG-Aux_yQ",
+            "videoTitle": "Apocalypse Now (1979) Official Trailer - Martin Sheen, Robert Duvall Drama Movie HD",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "Star Trek: The Motion Picture",
+            "date": "$82.3M domestic gross",
+            "caption": "The original crew reunites on the big screen. The original 1979 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "wbvxV2OJQKk",
+            "videoTitle": "Star Trek: The Motion Picture (1979) Trailer #1 | Movieclips Classic Trailers",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 TV Shows",
+        "note": "Nielsen ratings for the 1979–80 season (September 1979 to April 1980). Three’s Company uses a clip from season 4, first aired November 13, 1979. The 60 Minutes clip is its 1979 Khomeini interview. That’s Incredible! premiered March 3, 1980, and no official clip was available to embed, so its card uses a fan-uploaded copy of its opening.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1979–80 United States network television schedule (Nielsen ratings)",
+            "url": "https://en.wikipedia.org/wiki/1979%E2%80%9380_United_States_network_television_schedule"
+          },
+          {
+            "label": "Wikipedia: List of Three’s Company episodes",
+            "url": "https://en.wikipedia.org/wiki/List_of_Three%27s_Company_episodes"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "60 Minutes",
+            "date": "CBS · Nielsen rating 28.4",
+            "caption": "Mike Wallace interviews Iran’s Ayatollah Khomeini about two weeks into the hostage crisis (November 1979). From 60 Minutes’ own archive channel; the card plays the first 150 seconds.",
+            "youtubeId": "dwyWI_jKQaw",
+            "videoTitle": "Iran’s Ayatollah Khomeini (1979) | 60 Minutes Archive",
+            "channel": "60 Minutes",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 2,
+            "title": "Three’s Company",
+            "date": "ABC · Nielsen rating 26.3",
+            "caption": "Official clip from season 4, episode 9, “Chrissy’s Hospitality,” which aired November 13, 1979: Mr. Furley overhears Jack and Chrissy putting up a shower curtain.",
+            "youtubeId": "c9WfZYMmRus",
+            "videoTitle": "Three's Company Clip: Furley Overhears Jack and Chrissy",
+            "channel": "DLT Entertainment LTD",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "That’s Incredible!",
+            "date": "ABC · Nielsen rating 25.8",
+            "caption": "The show’s opening sequence, from an unofficial fan upload; the exact episode date is unknown. That’s Incredible! premiered March 3, 1980, in the 1979–80 season, and no official clip was available to embed.",
+            "youtubeId": "zFXtb9jBaBM",
+            "videoTitle": "That's Incredible!",
+            "channel": "JustinInAtlanta",
+            "embeddable": true
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1979, not by an official ranking. Theatre comes last: the Tony Award winner for Best Musical of 1979 and the year’s other big new Broadway musical, a hit that opened that fall.",
+        "sources": [
+          {
+            "label": "Wikipedia: Disco",
+            "url": "https://en.wikipedia.org/wiki/Disco"
+          },
+          {
+            "label": "Wikipedia: Disco Demolition Night",
+            "url": "https://en.wikipedia.org/wiki/Disco_Demolition_Night"
+          },
+          {
+            "label": "Wikipedia: Roller disco",
+            "url": "https://en.wikipedia.org/wiki/Roller_disco"
+          },
+          {
+            "label": "Wikipedia: Gloria Vanderbilt",
+            "url": "https://en.wikipedia.org/wiki/Gloria_Vanderbilt"
+          },
+          {
+            "label": "Wikipedia: Calvin Klein (fashion house)",
+            "url": "https://en.wikipedia.org/wiki/Calvin_Klein_(fashion_house)"
+          },
+          {
+            "label": "Wikipedia: 33rd Tony Awards",
+            "url": "https://en.wikipedia.org/wiki/33rd_Tony_Awards"
+          },
+          {
+            "label": "Wikipedia: 34th Tony Awards",
+            "url": "https://en.wikipedia.org/wiki/34th_Tony_Awards"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by cultural reach in 1979. Disco peaked, with an estimated 15,000–20,000 disco clubs in the U.S., and then met a backlash at Disco Demolition Night on July 12, 1979. Roller disco was the year’s hot spin-off.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "Disco dancing",
+            "date": "1979",
+            "caption": "The first episode of Dance Fever, the syndicated disco-dance show, which aired January 13, 1979 with guests including Peaches & Herb. From the show’s official channel; the card plays the first 150 seconds.",
+            "youtubeId": "vLpJCq5CX4A",
+            "videoTitle": "Dance Fever – The Very First Episode (January 13, 1979)",
+            "channel": "Dance Fever",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "Roller disco",
+            "date": "1979",
+            "caption": "A San Diego TV report from 1979: roller skating had overtaken skateboarding in popularity, and the Mission Beach boardwalk was the place to be. From CBS 8 San Diego’s archive, reposted in 2019.",
+            "youtubeId": "82_qCdJiN80",
+            "videoTitle": "Roller skating v skateboarding 1979",
+            "channel": "CBS 8 San Diego",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1979, not by an official list.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "Disco style",
+            "date": "1979",
+            "caption": "GBH’s 1979 series Dancing Disco: a Mademoiselle fashion editor talks disco fashion, stressing that anything goes on the dance floor.",
+            "youtubeId": "e8JqZAfBA1Q",
+            "videoTitle": "Dancing Disco – Line Dancing and Disco Fashion, 1979",
+            "channel": "GBH",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "Designer jeans",
+            "date": "1979",
+            "caption": "Designer-label jeans, led by Gloria Vanderbilt and Calvin Klein, took off in the late 1970s. Calvin Klein explains why he launched Calvin Klein Jeans, in 1979 footage from the Videofashion Vault.",
+            "youtubeId": "fBJNUQGUYOI",
+            "videoTitle": "Calvin Klein Jeans (1979) - From the Videofashion Vault | Videofashion",
+            "channel": "Videofashion",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Two 1979 Broadway hits: Sweeney Todd, which won the 1979 Tony Award for Best Musical at the 33rd Tony Awards on June 3, 1979 (8 Tonys; opened March 1, 1979), and Evita, which opened on Broadway in September 1979 and won seven Tonys in 1980, including Best Musical. The Elephant Man won the 1979 Tony for Best Play.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 33rd Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/33rd_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: Sweeney Todd: The Demon Barber of Fleet Street",
+                "url": "https://en.wikipedia.org/wiki/Sweeney_Todd:_The_Demon_Barber_of_Fleet_Street"
+              },
+              {
+                "label": "Wikipedia: Evita (musical)",
+                "url": "https://en.wikipedia.org/wiki/Evita_(musical)"
+              },
+              {
+                "label": "Wikipedia: 34th Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/34th_Tony_Awards"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "Sweeney Todd: The Demon Barber of Fleet Street",
+            "date": "Tony Award for Best Musical · June 3, 1979",
+            "caption": "Len Cariou and the company open the show with “The Ballad of Sweeney Todd” on the 1979 Original Broadway Cast recording (Masterworks Broadway). Angela Lansbury co-starred. Audio only.",
+            "youtubeId": "TjC3v--uiak",
+            "videoTitle": "Prelude: The Ballad of Sweeney Todd: \"Attend the Tale of Sweeney Todd\"",
+            "channel": "Len Cariou - Topic",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "Evita",
+            "date": "Opened Broadway September 1979 · 1980 Tony for Best Musical",
+            "caption": "Patti LuPone as Eva Perón sings “Don’t Cry for Me Argentina” on the 1979 Original Broadway Cast recording. Evita opened in September 1979 and won its Best Musical Tony in 1980, so the award falls in the following year. Audio only.",
+            "youtubeId": "BOzzAjN4d94",
+            "videoTitle": "On The Balcony Of The Casa Rosada / Don't Cry For Me Argentina (Original Cast Recording/1979)",
+            "channel": "Bob Gunton - Topic",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1979",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of the year's biggest stories (Iran, Three Mile Island, Energy), as reported in Editor & Publisher, Dec 29, 1979. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings.",
+        "sources": [
+          {
+            "label": "UPI poll, Editor & Publisher, Dec 29, 1979",
+            "url": "https://archive.org/details/sim_editor-publisher_1979-12-29_112_52"
+          },
+          {
+            "label": "Wikipedia: Iran hostage crisis",
+            "url": "https://en.wikipedia.org/wiki/Iran_hostage_crisis"
+          },
+          {
+            "label": "Wikipedia: Three Mile Island accident",
+            "url": "https://en.wikipedia.org/wiki/Three_Mile_Island_accident"
+          },
+          {
+            "label": "Wikipedia: Walkman",
+            "url": "https://en.wikipedia.org/wiki/Walkman"
+          },
+          {
+            "label": "Wikipedia: VisiCalc",
+            "url": "https://en.wikipedia.org/wiki/VisiCalc"
+          },
+          {
+            "label": "Wikipedia: 1979 NCAA Division I men’s basketball tournament",
+            "url": "https://en.wikipedia.org/wiki/1979_NCAA_Division_I_men%27s_basketball_tournament"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Iranian militants seize the U.S. Embassy in Tehran",
+            "date": "November 4, 1979",
+            "caption": "Students storm the American embassy and take dozens of Americans hostage, starting a crisis that lasts 444 days and tops the UPI editors’ poll for 1979. NBC News footage of the takeover, posted by NBC News in 2014 as a “Flashback.”",
+            "youtubeId": "wOAQvpmlxVc",
+            "videoTitle": "Iranians Storm U.S. Embassy In Tehran | Flashback | NBC News",
+            "channel": "NBC News",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "rank": 2,
+            "title": "Three Mile Island nuclear accident",
+            "date": "March 28, 1979",
+            "caption": "A pump failure and stuck valve at Unit 2 of the Three Mile Island plant near Harrisburg, Pennsylvania, cause a partial meltdown, the worst commercial nuclear accident in U.S. history. The original CBS Evening News report, reposted by CBS News in 2019.",
+            "youtubeId": "Ev6IJOlROto",
+            "videoTitle": "March 28, 1979​: ​​​Three Mile Island nuclear power plant accident",
+            "channel": "CBS News",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "rank": 3,
+            "title": "Gas lines and the energy crisis",
+            "date": "Spring–summer 1979",
+            "caption": "After the Iranian revolution cut oil supplies, gasoline shortages, long lines and rationing spread across the U.S. “Energy” was No. 3 in the UPI poll. WBZ-TV Boston footage from May 23, 1979, on Massachusetts’ plan to ease the shortage, reposted by CBS Boston in 2018.",
+            "youtubeId": "oDC2Ty5qfU8",
+            "videoTitle": "WBZ Archives: Combatting The 1979 Gasoline Shortage",
+            "channel": "CBS Boston",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "category": "News"
+          },
+          {
+            "category": "Invention 1",
+            "title": "Sony launches the Walkman",
+            "date": "July 1, 1979",
+            "caption": "Sony’s TPS-L2 goes on sale in Japan, starting the personal portable music player (sold as the “Soundabout” in the U.S. from 1980). A Japanese TV commercial from 1979, posted by the fan channel Nippon Retro. There is no official “invention of the year” ranking for 1979.",
+            "youtubeId": "lrrTv_BzAAQ",
+            "videoTitle": "Nippon Retro | Iconic Sony Walkman in 1979 TV ad",
+            "channel": "Nippon Retro",
+            "embeddable": true,
+            "rank": 4
+          },
+          {
+            "category": "Invention 2",
+            "title": "VisiCalc, the first spreadsheet for personal computers",
+            "date": "October 1979",
+            "caption": "Dan Bricklin and Bob Frankston’s VisiCalc for the Apple II goes on sale (publicly announced in June 1979) and turns the personal computer into a business tool. No 1979 footage was available to embed: this is a 2015 interview with its creators, posted by BI Excel. There is no official invention ranking for 1979.",
+            "youtubeId": "2a5ex5QlocQ",
+            "videoTitle": "Before Excel there was VisiCalc: An interview with its creators",
+            "channel": "BI Excel",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "rank": 5
+          },
+          {
+            "category": "Sports",
+            "title": "Magic Johnson’s Michigan State beats Larry Bird’s Indiana State",
+            "date": "March 26, 1979",
+            "caption": "Michigan State wins the NCAA title game 75–64 in Salt Lake City, the first meeting of Magic Johnson and Larry Bird and the start of a rivalry that helped lift the NBA. Highlights of the 1979 game, posted by the NCAA’s March Madness channel in 2021.",
+            "youtubeId": "uZDbhkX2t9A",
+            "videoTitle": "Magic vs. Bird: Their legendary 1979 NCAA title game battle",
+            "channel": "March Madness",
+            "embeddable": true,
+            "rank": 6
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1979",
+        "note": "1979 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1979,
+          "baseLabel": "1979 annual average",
+          "baseValue": 72.6,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 6, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1979 annual average 72.6, October 2026 337.511, a 4.649× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": "avg. new-car spend",
+            "icon": "car",
+            "priceThen": 6848,
+            "displayThen": "$6,848",
+            "note": "What buyers actually spent, not quality-adjusted.",
+            "source": "U.S. Bureau of Economic Analysis, NIPA Underlying Detail Table 7.2.5S, as compiled by True Driving Cost (updated September 26, 2026): 1979 average new-car spend $6,848.",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time"
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": 62900,
+            "displayThen": "$62,900",
+            "note": null,
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data (1979 median $62,900; the average was $71,800); also FRED series MSPNHSUSA.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA"
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from 98.9¢ per ½ gal, in stores",
+            "icon": "milk",
+            "priceThen": 1.978,
+            "displayThen": "$1.98",
+            "note": null,
+            "source": "Statistical Abstract of the United States 1980, Table 1235 (from USDA ESCS, Developments in Marketing Spreads for Food Products in 1979, AER No. 449): milk sold in stores, 98.9¢ per half-gallon in 1979. Gallon equivalent is 2 × 98.9¢ = $1.978.",
+            "sourceUrl": "https://archive.org/details/sim_statistical-abstract-of-the-united-states_1980_section-1-33",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "leaded regular",
+            "icon": "gas",
+            "priceThen": 0.857,
+            "displayThen": "85.7¢",
+            "note": null,
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RLUCUUS, annual 1979, leaded regular including taxes.",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.04",
+            "sourceUrl2": "https://www.eia.gov/totalenergy/data/monthly/",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 0.423,
+            "displayThen": "42.3¢",
+            "note": null,
+            "source": "Statistical Abstract of the United States 1980, Table 1235 (from USDA ESCS, AER No. 449): white bread, retail price 42.3¢ per pound in 1979.",
+            "sourceUrl": "https://archive.org/details/sim_statistical-abstract-of-the-united-states_1980_section-1-33",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "broilers, retail, per lb",
+            "icon": "chicken",
+            "priceThen": 0.68,
+            "displayThen": "68.0¢",
+            "note": "USDA's retail price for broilers, per pound.",
+            "source": "Statistical Abstract of the United States 1980, Table 1235 (from USDA ESCS, AER No. 449): broilers, retail price 68.0¢ per pound in 1979.",
+            "sourceUrl": "https://archive.org/details/sim_statistical-abstract-of-the-united-states_1980_section-1-33",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": 2.47,
+            "displayThen": "$2.47",
+            "note": null,
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: 1979, $2.47.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/"
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way jet coach fare",
+            "icon": "plane",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "Fares varied widely after 1978 deregulation; no single dated 1979 coach fare found.",
+            "source": "Airlines were deregulated in October 1978 and sold many different fares in 1979 (for example a $99.99 coast-to-coast fare approved in January 1979, per a New York Times headline; the New York Times archive could not be opened). No single, dated standard coach fare for 1979 was found in an accessible source.",
+            "missing": true
+          },
+          {
+            "id": "levis",
+            "name": "Pair of Levi's",
+            "unit": null,
+            "icon": "jeans",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 1979 catalog or ad price found.",
+            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1979 price). Checked: the 1979 Sears Fall/Winter catalog scan on the Internet Archive (incomplete; no Levi’s text).",
+            "sourceUrl": "http://tinyurl.com/y44sl552",
+            "missing": true
+          }
+        ]
+      }
+    },
+    "2002": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2002",
+      "songs": [
+        {
+          "rank": 1,
+          "title": "How You Remind Me",
+          "artist": "Nickelback",
+          "youtubeId": "1cQh1ccqu8M",
+          "videoTitle": "Nickelback - How You Remind Me",
+          "channel": "Nickelback",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "Foolish",
+          "artist": "Ashanti",
+          "youtubeId": "gUPrnu3BEU8",
+          "videoTitle": "Ashanti - Foolish",
+          "channel": "ashanti",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "Hot in Herre",
+          "artist": "Nelly",
+          "youtubeId": "GeZZr_p6vB8",
+          "videoTitle": "Nelly - Hot In Herre (Official Music Video)",
+          "channel": "Nelly",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Dilemma",
+          "artist": "Nelly featuring Kelly Rowland",
+          "youtubeId": "8WYHDfJDPDc",
+          "videoTitle": "Nelly - Dilemma (Official Music Video) ft. Kelly Rowland",
+          "channel": "Nelly",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "Wherever You Will Go",
+          "artist": "The Calling",
+          "youtubeId": "iAP9AF6DCu4",
+          "videoTitle": "The Calling - Wherever You Will Go (Official Video)",
+          "channel": "The Calling",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "A Thousand Miles",
+          "artist": "Vanessa Carlton",
+          "youtubeId": "Cwkej79U3ek",
+          "videoTitle": "Vanessa Carlton - A Thousand Miles",
+          "channel": "Vanessa Carlton",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "In the End",
+          "artist": "Linkin Park",
+          "youtubeId": "eVTXPUF4Oz4",
+          "videoTitle": "In The End [Official HD Music Video] - Linkin Park",
+          "channel": "Linkin Park",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "What’s Luv?",
+          "artist": "Fat Joe featuring Ashanti",
+          "youtubeId": "VpvyG2NrS1Y",
+          "videoTitle": "Fat Joe - What's Luv? ft. Ashanti",
+          "channel": "Fat Joe",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "U Got It Bad",
+          "artist": "Usher",
+          "youtubeId": "o3IWTfcks4k",
+          "videoTitle": "Usher - U Got It Bad (Official Video)",
+          "channel": "Usher",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Blurry",
+          "artist": "Puddle of Mudd",
+          "youtubeId": "xJJsoquu70o",
+          "videoTitle": "Puddle Of Mudd - Blurry (Official Music Video)",
+          "channel": "Puddle Of Mudd TV",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "Complicated",
+          "artist": "Avril Lavigne",
+          "youtubeId": "5NPBIwQyPWE",
+          "videoTitle": "Avril Lavigne - Complicated (Official Video)",
+          "channel": "Avril Lavigne",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "Always on Time",
+          "artist": "Ja Rule featuring Ashanti",
+          "youtubeId": "0tcDXJfAFVw",
+          "videoTitle": "Ja Rule - Always On Time ft. Ashanti",
+          "channel": "Ja Rule",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "Ain’t It Funny (Murder Remix)",
+          "artist": "Jennifer Lopez featuring Ja Rule",
+          "youtubeId": "tr-H8dR0HLo",
+          "videoTitle": "Jennifer Lopez - Ain't It Funny ft. Ja Rule, Caddillac Tah",
+          "channel": "Jennifer Lopez",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "The Middle",
+          "artist": "Jimmy Eat World",
+          "youtubeId": "oKsxPW6i3pM",
+          "videoTitle": "Jimmy Eat World - The Middle (4K Official Music Video)",
+          "channel": "Jimmy Eat World",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "I Need a Girl (Part One)",
+          "artist": "P. Diddy featuring Usher and Loon",
+          "youtubeId": "zXYb1OMhwBA",
+          "videoTitle": "P. Diddy [feat. Usher & Loon] - I Need A Girl Part 1 (Official Music Video)",
+          "channel": "Bad Boy Entertainment",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "U Don’t Have to Call",
+          "artist": "Usher",
+          "youtubeId": "3AszPTJXIgM",
+          "videoTitle": "Usher - U Don't Have To Call (Official Video)",
+          "channel": "Usher",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "Family Affair",
+          "artist": "Mary J. Blige",
+          "youtubeId": "znlFu_lemsU",
+          "videoTitle": "Mary J. Blige - Family Affair (Official Music Video)",
+          "channel": "Mary J Blige",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "I Need a Girl (Part Two)",
+          "artist": "P. Diddy featuring Ginuwine, Loon and Mario Winans",
+          "youtubeId": "zGUttrXgzLI",
+          "videoTitle": "P. Diddy - I Need a Girl Part 2 (Official Music Video)",
+          "channel": "Bad Boy Entertainment",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "Gangsta Lovin’",
+          "artist": "Eve featuring Alicia Keys",
+          "youtubeId": "aNI8XFEAyI0",
+          "videoTitle": "Eve - Gangsta Lovin' (Official Music Video) ft. Alicia Keys",
+          "channel": "The Real Eve",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "My Sacrifice",
+          "artist": "Creed",
+          "youtubeId": "O-fyNgHdmLI",
+          "videoTitle": "Creed - My Sacrifice (Official HD Music Video)",
+          "channel": "Creed",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "Without Me",
+          "artist": "Eminem",
+          "youtubeId": "YVkUvmDQ3HY",
+          "videoTitle": "Eminem - Without Me (Official Music Video)",
+          "channel": "EminemMusic",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Hero",
+          "artist": "Enrique Iglesias",
+          "youtubeId": "koJlIGDImiU",
+          "videoTitle": "Enrique Iglesias - Hero",
+          "channel": "Enrique Iglesias",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "All You Wanted",
+          "artist": "Michelle Branch",
+          "youtubeId": "Cbo2n2MzxxE",
+          "videoTitle": "Michelle Branch - All You Wanted (Official Music Video) | Warner Records",
+          "channel": "Warner Records",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Get the Party Started",
+          "artist": "Pink",
+          "youtubeId": "mW1dbiD_zDk",
+          "videoTitle": "P!nk - Get The Party Started (Official Video)",
+          "channel": "P!NK",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "Hero",
+          "artist": "Chad Kroeger featuring Josey Scott",
+          "youtubeId": "sUjXbH-2LGw",
+          "videoTitle": "HERO - Chad Kroeger feat. Josey Scott [Official Video]",
+          "channel": "Josey Scott",
+          "embeddable": true
+        }
+      ],
+      "songsMeta": {
+        "heading": "Top 25 Songs",
+        "note": "Billboard Year-End Hot 100 singles for 2002, as listed on Wikipedia. The top five are shown as full cards; 6–25 follow in a tighter list. Every clip is the song’s official music video, posted by the artist or label on YouTube, and all were uploaded years after 2002 (most in 2009–2010). Exceptions to note: the two P. Diddy “I Need a Girl” videos are on the Bad Boy Entertainment channel (2016); the Fat Joe video is on Fat Joe’s channel (2012); and “Hero” by Chad Kroeger and Josey Scott is the official video as posted on Josey Scott’s own channel in 2024, not a label channel."
+      },
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by total domestic (US and Canada) box-office gross for films released in 2002, per Box Office Mojo (the same gross measure as 1979; 1962 and 1964 use studio rentals, so dollar figures are not directly comparable). Wikipedia’s ‘2002 in film’ ranks by worldwide gross, which would put The Two Towers first, so we used domestic gross. The Two Towers opened Dec. 18 and Harry Potter Nov. 15, so much of their gross came in 2003.",
+        "sources": [
+          {
+            "label": "Box Office Mojo: Domestic Box Office For 2002 (total gross of films released in 2002)",
+            "url": "https://www.boxofficemojo.com/year/2002/"
+          },
+          {
+            "label": "Wikipedia: 2002 in film",
+            "url": "https://en.wikipedia.org/wiki/2002_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Spider-Man",
+            "date": "$403.7M domestic gross",
+            "caption": "Tobey Maguire in Sam Raimi’s Marvel adventure, the first film to earn $100 million in one weekend (May 3–5). The 2002 trailer, from Sony Pictures’ official channel.",
+            "youtubeId": "t06RUxPbp_c",
+            "videoTitle": "SPIDER-MAN [2002] – Official Trailer (HD)",
+            "channel": "Sony Pictures Entertainment",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "The Lord of the Rings: The Two Towers",
+            "date": "$339.8M domestic gross",
+            "caption": "Peter Jackson’s second Rings film, which opened December 18, 2002. The original theatrical trailer, from Warner Bros.’ Rewind channel.",
+            "youtubeId": "Y4neBR0h39c",
+            "videoTitle": "Lord of the Rings: The Two Towers - Original Theatrical Trailer",
+            "channel": "Warner Bros. Rewind",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Star Wars: Episode II – Attack of the Clones",
+            "date": "$302.2M domestic gross",
+            "caption": "George Lucas’s prequel, which opened May 16, 2002. Trailer from the official Star Wars channel.",
+            "youtubeId": "gYbW1F_c9eM",
+            "videoTitle": "Star Wars Episode II: Attack of the Clones - Trailer",
+            "channel": "Star Wars",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "Harry Potter and the Chamber of Secrets",
+            "date": "$262.0M domestic gross",
+            "caption": "Daniel Radcliffe’s second year at Hogwarts, released November 15, 2002. Official trailer, as reposted by the Harry Potter channel in 2024; the last few seconds are silent.",
+            "youtubeId": "nE11U5iBnH0",
+            "videoTitle": "Harry Potter and the Chamber of Secrets | Official Trailer",
+            "channel": "Harry Potter",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "My Big Fat Greek Wedding",
+            "date": "$241.4M domestic gross",
+            "caption": "Nia Vardalos and John Corbett in the romantic comedy that opened April 19, 2002. The original trailer, from Warner Bros.’ Rewind channel.",
+            "youtubeId": "dZmrMJmAfF0",
+            "videoTitle": "My Big Fat Greek Wedding Trailer",
+            "channel": "Warner Bros. Rewind",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 TV Shows",
+        "note": "Nielsen ratings for the 2002–03 season (September 2002 to May 2003), ranked by average household rating, per Wikipedia’s list of top-rated programs. Joe Millionaire was a limited run (it began in January 2003); by total viewers, E! Online reported CSI first (26.2 million), Joe Millionaire second (22.9 million) and Friends fourth (21.8 million), behind American Idol’s Wednesday edition. No official 2002–03 clip was available to embed for CSI or Joe Millionaire: the CSI card is a fan-uploaded scene from season 3 (episode 22, “Play With Fire”), and the Joe Millionaire card is a fan upload of Fox’s January 27, 2003 “final four” recap. The Friends card is a season 9 compilation from the show’s official channel, posted in 2023.",
+        "sources": [
+          {
+            "label": "Wikipedia: Top-rated United States television programs of 2002–03 (Nielsen ratings)",
+            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_2002%E2%80%9303"
+          },
+          {
+            "label": "E! Online: “TV Season Wraps; ‘CSI’ Rules” (viewers), May 2003",
+            "url": "https://web.archive.org/web/20030524172729/http://www.eonline.com/News/Items/0,1,11855,00.html"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "CSI: Crime Scene Investigation",
+            "date": "CBS · Nielsen rating 16.3",
+            "caption": "A scene from season 3, episode 22, “Play With Fire” (aired May 8, 2003), in which Greg Sanders’ lab explodes. A fan upload (2018) of the CBS broadcast; no official clip was available.",
+            "youtubeId": "62NHyTICwQk",
+            "videoTitle": "CSI S3E22 Play With Fire - Greg Sanders (Eric Szmanda)'s lab explodes (UNCONSCIOUS)",
+            "channel": "COMPLETESERIES",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Friends",
+            "date": "NBC · Nielsen rating 13.9",
+            "caption": "Funny moments from season 9, which aired in 2002–03, from the show’s official channel; the card plays the first 150 seconds of a nine-minute compilation.",
+            "youtubeId": "uBQYSP599Gw",
+            "videoTitle": "Funny Moments from Season 9 | Friends",
+            "channel": "Friends",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 3,
+            "title": "Joe Millionaire",
+            "date": "Fox · Nielsen rating 13.3",
+            "caption": "Fox’s January 27, 2003 “final four” recap of the dating show, which premiered January 6, 2003. A fan upload of the broadcast, posted in 2021; no official clip was available.",
+            "youtubeId": "ZfazwEwZbTo",
+            "videoTitle": "2003 Joe Millionaire: Final Four Recap - Aired January 27, 2003",
+            "channel": "90s and 2000s Commercials",
+            "embeddable": true
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 2002, not by an official ranking. Theatre comes last: the Tony Award winner for Best Musical of 2002 and the year’s other big new Broadway musical, a hit that opened that August and won the following year’s Tonys. The Fad and Fashion clips are 2002 broadcasts or ads, mostly fan uploads; the Theatre clips are cast-album recordings, so they are audio only.",
+        "sources": [
+          {
+            "label": "Wikipedia: American Idol (season 1)",
+            "url": "https://en.wikipedia.org/wiki/American_Idol_season_1"
+          },
+          {
+            "label": "Wikipedia: Yu-Gi-Oh! Trading Card Game",
+            "url": "https://en.wikipedia.org/wiki/Yu-Gi-Oh!_Trading_Card_Game"
+          },
+          {
+            "label": "Wikipedia: 2000s in fashion",
+            "url": "https://en.wikipedia.org/wiki/2000s_in_fashion"
+          },
+          {
+            "label": "Wikipedia: Yves Saint Laurent (designer)",
+            "url": "https://en.wikipedia.org/wiki/Yves_Saint_Laurent_(designer)"
+          },
+          {
+            "label": "Wikipedia: 56th Tony Awards",
+            "url": "https://en.wikipedia.org/wiki/56th_Tony_Awards"
+          },
+          {
+            "label": "Wikipedia: Hairspray (musical)",
+            "url": "https://en.wikipedia.org/wiki/Hairspray_(musical)"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by cultural reach in 2002. American Idol premiered June 11, 2002 and sent reality TV soaring (reality shows held half of the 2002–03 top ten), and the Yu-Gi-Oh! trading card game reached North America in March 2002.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "American Idol and the reality-TV boom",
+            "date": "June 11, 2002",
+            "caption": "American Idol premiered June 11, 2002; Kelly Clarkson won the first season. Her “A Moment Like This” from the season 1 finale, posted in HD by the fan channel The KC Vault.",
+            "youtubeId": "o1OHRk82DgI",
+            "videoTitle": "Kelly Clarkson – A Moment Like This (American Idol Season 1 Finale 2002) [HD]",
+            "channel": "The KC Vault",
+            "embeddable": true
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "Yu-Gi-Oh! trading cards",
+            "date": "March 2002",
+            "caption": "Konami’s Yu-Gi-Oh! card game launched in North America in March 2002. A 20-second 2002 Kids’ WB Yu-Gi-Oh! commercial, ripped from VHS by the fan channel SurroundedbyNargles.",
+            "youtubeId": "kTcKNRDiOTM",
+            "videoTitle": "KidsWB Yugioh Blue Eyes Ultimate Dragon Arc Commercial 2002 VHS Vault rip",
+            "channel": "SurroundedbyNargles",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 2002, not by an official list.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "Low-rise jeans",
+            "date": "2002",
+            "caption": "Low-rise denim was one of the defining looks of the early 2000s. A 2002 Levi’s low-rise jeans TV commercial (“Car Thief”), posted in 2026 by the fan channel The Old VCR.",
+            "youtubeId": "NovtnxOVK_k",
+            "videoTitle": "Levis Low Rise Jeans Car Thief Commercial (2002)",
+            "channel": "The Old VCR",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "Yves Saint Laurent says farewell",
+            "date": "January 2002",
+            "caption": "Yves Saint Laurent retired in 2002, closing his couture house. The clip is AP Archive’s December 27, 2002 “A roundup of fashion in 2002,” posted in 2015.",
+            "youtubeId": "7hZQJ0n1CEo",
+            "videoTitle": "A roundup of fashion in 2002",
+            "channel": "AP Archive",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Two 2002 Broadway hits: Thoroughly Modern Millie, which won the 2002 Tony Award for Best Musical at the 56th Tony Awards on June 2, 2002 (6 Tonys; Topdog/Underdog won Best Play), and Hairspray, which opened on Broadway on August 15, 2002 and won eight Tonys in 2003, including Best Musical.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 56th Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/56th_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: Thoroughly Modern Millie (musical)",
+                "url": "https://en.wikipedia.org/wiki/Thoroughly_Modern_Millie_(musical)"
+              },
+              {
+                "label": "Wikipedia: Hairspray (musical)",
+                "url": "https://en.wikipedia.org/wiki/Hairspray_(musical)"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "Thoroughly Modern Millie",
+            "date": "Tony Award for Best Musical · June 2, 2002",
+            "caption": "Sutton Foster sings the title song on the Original Broadway Cast recording. Audio only.",
+            "youtubeId": "eLxiHIDQhu4",
+            "videoTitle": "Thoroughly Modern Millie",
+            "channel": "Sutton Foster",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "Hairspray",
+            "date": "Opened Broadway August 15, 2002 · 2003 Tony for Best Musical",
+            "caption": "Marissa Jaret Winokur sings “Good Morning Baltimore” on the Original Broadway Cast recording. Hairspray opened in August 2002 and won its Best Musical Tony in 2003, so the award falls in the following year. Audio only.",
+            "youtubeId": "BVVPVyj5Wr8",
+            "videoTitle": "Good Morning Baltimore",
+            "channel": "Marissa Jaert Winokur - Topic",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 2002",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press’ annual survey of its American newspaper and broadcast members as published Dec. 29, 2002: the ultimatums to Iraq, the Washington-area sniper shootings and the Catholic Church sex-abuse scandal. (Other years use the UPI editors’ poll; AP’s poll is the one we found for 2002.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth AP rankings. Most news clips were posted online years later (AP Archive in 2015, ABC News in 2009, CNN in 2013); the Roomba and Xbox Live clips are 2002 promos reposted by fans or media sites.",
+        "sources": [
+          {
+            "label": "AP survey of its members: “Showdown with Iraq tops AP’s big stories for ’02,” Deseret News/AP, Dec. 29, 2002",
+            "url": "https://www.deseret.com/2002/12/29/19696317/showdown-with-iraq-tops-ap-s-big-stories-for-02/"
+          },
+          {
+            "label": "Wikipedia: Roomba (introduced September 2002)",
+            "url": "https://en.wikipedia.org/wiki/Roomba"
+          },
+          {
+            "label": "Wikipedia: Xbox network (Xbox Live launched Nov. 15, 2002)",
+            "url": "https://en.wikipedia.org/wiki/Xbox_network"
+          },
+          {
+            "label": "Wikipedia: Super Bowl XXXVI",
+            "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXXVI"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Ultimatums to Iraq",
+            "date": "2002 (“axis of evil” speech Jan. 29)",
+            "caption": "In his January 29, 2002 State of the Union address, President Bush calls Iraq, Iran and North Korea an “axis of evil.” Over the year, pressure on Saddam Hussein builds: Congress authorizes force and the U.N. Security Council demands full arms inspections. CNN’s clip of the speech.",
+            "youtubeId": "N3Z3RpRYL8o",
+            "videoTitle": "2002: Bush defines enemies",
+            "channel": "CNN",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "rank": 2,
+            "title": "The Washington-area sniper shootings",
+            "date": "October 2002",
+            "caption": "For three weeks in October, random sniper attacks terrorize Washington, D.C., and its Maryland and Virginia suburbs, killing 13 people. Two suspects, John Allen Muhammad and Lee Boyd Malvo, are arrested October 24. ABC News report from that day.",
+            "youtubeId": "s4wofmm8P1g",
+            "videoTitle": "Oct. 24, 2002: D.C. Sniper Suspects Arrested",
+            "channel": "ABC News",
+            "embeddable": true,
+            "category": "News"
+          },
+          {
+            "rank": 3,
+            "title": "Cardinal Law resigns over the abuse scandal",
+            "date": "December 13, 2002",
+            "caption": "The Catholic Church sex-abuse scandal surfaced in Boston early in the year; on December 13, 2002, the Pope accepts Cardinal Bernard Law’s resignation as Archbishop of Boston. AP Archive’s Vatican report from that day, posted in 2015; the card plays the first 150 seconds.",
+            "youtubeId": "HUgxJ36tIz0",
+            "videoTitle": "Press release on Cardinal Law's resignation as Archbishop of Boston",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "category": "News"
+          },
+          {
+            "category": "Invention 1",
+            "title": "iRobot launches the Roomba",
+            "date": "September 2002",
+            "caption": "iRobot’s Roomba Intelligent FloorVac, an autonomous robot vacuum cleaner, is introduced in September 2002. This is a 2002 promo video as posted in 2025 by the fan channel Laundry Videos & More. There is no official “invention of the year” ranking for 2002.",
+            "youtubeId": "wIeQUMDxHF4",
+            "videoTitle": "2002 iRobot Roomba Intelligent FloorVac Promo Video",
+            "channel": "Laundry Videos & More",
+            "embeddable": true,
+            "rank": 4
+          },
+          {
+            "category": "Invention 2",
+            "title": "Xbox Live brings consoles online",
+            "date": "November 15, 2002",
+            "caption": "Microsoft launches Xbox Live, its online multiplayer service for the original Xbox. This is the Xbox Live ad from the 2002 “Xbox: The Difference” promo DVD, as posted in 2016 by Pure Xbox; the card plays the first 150 seconds. There is no official invention ranking for 2002.",
+            "youtubeId": "DuMiDrkX3xc",
+            "videoTitle": "Xbox Live: Play More Online Advert (2002) - Xbox: The Difference",
+            "channel": "Pure Xbox",
+            "embeddable": true,
+            "start": 0,
+            "end": 150,
+            "rank": 5
+          },
+          {
+            "category": "Sports",
+            "title": "Patriots win Super Bowl XXXVI",
+            "date": "February 3, 2002",
+            "caption": "The New England Patriots beat the St. Louis Rams 20–17 on Adam Vinatieri’s 48-yard field goal as time expires. NFL highlights.",
+            "youtubeId": "-ehXQ1Z7lGU",
+            "videoTitle": "Super Bowl XXXVI: Rams vs. Patriots highlights",
+            "channel": "NFL",
+            "embeddable": true,
+            "rank": 6
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "2002",
+        "note": "2002 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 2002,
+          "baseLabel": "2002 annual average",
+          "baseValue": 179.9,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 6, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 2002 annual average 179.9, October 2026 337.511, a 1.876× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": "avg. new-car spend",
+            "icon": "car",
+            "priceThen": 21866,
+            "displayThen": "$21,866",
+            "note": "What buyers actually spent on a car, not quality-adjusted.",
+            "source": "U.S. Bureau of Economic Analysis, NIPA Underlying Detail Table 7.2.5S, as compiled by True Driving Cost (updated September 26, 2026): 2002 average new-car spend $21,866 (cars only; BEA’s separate light-truck average for 2002 was $26,140).",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time"
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": 187600,
+            "displayThen": "$187,600",
+            "note": null,
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data (2002 median $187,600); also FRED series MSPNHSUSA.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA"
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "whole, per gal, in stores",
+            "icon": "milk",
+            "priceThen": 2.757,
+            "displayThen": "$2.76",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000709112 (milk, fresh, whole, fortified, per gallon): mean of the twelve 2002 monthly prices, $2.757.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000709112",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "unleaded regular",
+            "icon": "gas",
+            "priceThen": 1.358,
+            "displayThen": "$1.36",
+            "note": null,
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RUUCUUS, annual 2002, unleaded regular including taxes: $1.358.",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/?tbl=T09.04",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 1.016,
+            "displayThen": "$1.02",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000702111 (bread, white, pan, per pound): mean of the twelve 2002 monthly prices, $1.016.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000702111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "fresh, whole, per lb",
+            "icon": "chicken",
+            "priceThen": 1.074,
+            "displayThen": "$1.07",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000706111 (chicken, fresh, whole, per pound): mean of the twelve 2002 monthly prices, $1.074.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000706111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": 5.8,
+            "displayThen": "$5.80",
+            "note": null,
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: 2002, $5.80.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/"
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "avg. one-way fare, Q4 2002",
+            "icon": "plane",
+            "priceThen": 283,
+            "displayThen": "$283",
+            "note": "Average of all fare-paying passengers, Oct–Dec 2002; not a coach fare or a full-year figure.",
+            "source": "U.S. Department of Transportation, Domestic Airline Fares Consumer Report, Fourth Quarter 2002, Table 1: Los Angeles metropolitan area–New York City metropolitan area, average one-way fare $283 (about 8,637 passengers a day).",
+            "sourceUrl": "https://www.transportation.gov/sites/dot.gov/files/2023-03/Domestic_Airline_Fares_Report_2002q4.pdf"
+          },
+          {
+            "id": "levis",
+            "name": "Pair of Levi's",
+            "unit": null,
+            "icon": "jeans",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 2002 catalog or ad price found.",
+            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 2002 price). Retail listings for 2002-dated vintage pairs are resale prices, not 2002 prices.",
             "sourceUrl": "http://tinyurl.com/y44sl552",
             "missing": true
           }

@@ -1085,11 +1085,13 @@
     // Normalise every section to { heading, ranked, note, sources, items }
     function sectionFor(entry, tab) {
       if (tab === "songs") {
+        const sm = entry.songsMeta || {};
+        const songCount = (entry.songs || []).length;
         return {
-          heading: "Top 25 Songs",
+          heading: sm.heading || "Top 25 Songs",
           ranked: true,
-          note: "Billboard Year-End Hot 100 singles. The top five are shown as full cards; 6–25 follow in a tighter list.",
-          sources: entry.source ? [{ label: `Wikipedia: Billboard Year-End Hot 100 singles of ${state.year}`, url: entry.source }] : [],
+          note: sm.note || `Billboard Year-End Hot 100 singles. The top five are shown as full cards; 6–${songCount} follow in a tighter list.`,
+          sources: sm.sources || (entry.source ? [{ label: `Wikipedia: Billboard Year-End Hot 100 singles of ${state.year}`, url: entry.source }] : []),
           items: (entry.songs || []).map((s) => ({ ...s, sub: s.artist })),
         };
       }
@@ -1105,7 +1107,7 @@
         if (t.id === "movies") return !!(entry.movies || entry.tv);
         return !!entry[t.id];
       }).map((t) =>
-        `<button class="tab" type="button" role="tab" id="tab-${t.id}" aria-selected="${t.id === state.tab}" data-tab="${t.id}">${t.label}</button>`
+        `<button class="tab" type="button" role="tab" id="tab-${t.id}" aria-selected="${t.id === state.tab}" data-tab="${t.id}">${escapeHtml((entry.tabLabels && entry.tabLabels[t.id]) || t.label)}</button>`
       ).join("");
     }
 
@@ -1167,9 +1169,9 @@
       return parts;
     }
 
-    const QUEUE_BUTTONS = `<div class="queue-actions">
+    const queueButtons = (n) => `<div class="queue-actions">
       <button type="button" class="queue-btn" id="playAllBtn">Play All</button>
-      <button type="button" class="queue-btn queue-btn-alt" id="countdownBtn">Countdown from 25</button>
+      <button type="button" class="queue-btn queue-btn-alt" id="countdownBtn">Countdown from ${n}</button>
     </div>`;
 
     function cardHtml(item, key, { ranked, isSong, compact } = {}) {
@@ -1321,14 +1323,14 @@
         else if (tv && !movies) html += cardsFor(tv, "tv");
         const movieNotes = [];
         if (movies) movieNotes.push({ label: "Movies", note: movies.note, sources: movies.sources });
-        if (tv) movieNotes.push({ label: "TV", note: tv.note, sources: tv.sources });
+        if (tv) movieNotes.push({ label: tv.noteLabel || "TV", note: tv.note, sources: tv.sources });
         html += notesBlock(movieNotes);
         list.innerHTML = html;
         return;
       }
       let sec = sectionFor(entry, state.tab);
       if (!sec) { state.tab = "songs"; renderTabs(); sec = sectionFor(entry, "songs"); }
-      head.innerHTML = sectionHeading(sec, "h2", state.tab === "songs" ? QUEUE_BUTTONS : "");
+      head.innerHTML = sectionHeading(sec, "h2", state.tab === "songs" ? queueButtons((entry.songs || []).length || 25) : "");
       const notes = [{ note: sec.note, sources: sec.sources }, ...groupNoteParts(sec)];
       list.innerHTML = cardsFor(sec, state.tab, { isSong: state.tab === "songs", featuredCount: state.tab === "songs" ? 5 : 0 })
         + notesBlock(notes);
