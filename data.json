@@ -1,6 +1,6 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years); for 1933, before Billboard charts, Wikipedia's 'Top popular recordings 1933' compiled from Joel Whitburn's Pop Memories (24 recordings). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP members' survey for 2002), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1962 and 1964, domestic gross for 1979 and 2002, from Box Office Mojo for 2002). TV: Nielsen season ratings for the season that began that fall; for 1933, radio (Crossley ratings) stands in for TV. Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 2002 179.9; October 2026 337.511); \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years); for 1933, before Billboard charts, Wikipedia's 'Top popular recordings 1933' compiled from Joel Whitburn's Pop Memories (24 recordings). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP members' survey for 2002), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1962 and 1964, domestic gross for 1979 and 2002, from Box Office Mojo for 2002). TV: Nielsen season ratings for the season that began that fall; for 1933, radio (Crossley ratings) stands in for TV. Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 2002 179.9; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States). \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
@@ -715,16 +715,16 @@
             "missing": true
           },
           {
-            "id": "levis",
-            "name": "Pair of Levi's",
-            "unit": null,
-            "icon": "jeans",
-            "priceThen": null,
-            "displayThen": null,
-            "note": "No dated 1933 catalog or ad price found.",
-            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1933 price).",
-            "sourceUrl": "http://tinyurl.com/y44sl552",
-            "missing": true
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "full-time employees, Commerce/BEA",
+            "icon": "wage",
+            "priceThen": 1048,
+            "displayThen": "$1,048",
+            "note": "About $20.15 a week, or $0.50 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The Social Security Administration’s National Average Wage Index begins in 1951, so this card uses a different official series: average annual earnings of full-time employees.",
+            "source": "U.S. Bureau of the Census, Historical Statistics of the United States, Colonial Times to 1970, Bicentennial Edition, Chapter D, Series D 722 (average annual earnings of full-time employees, compiled from the Office of Business Economics / Bureau of Economic Analysis): 1933, $1,048.",
+            "sourceUrl": "https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p1-chD.pdf",
+            "sourceUrl2": "https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html"
           }
         ]
       }
@@ -1428,16 +1428,20 @@
             "missing": true
           },
           {
-            "id": "levis",
-            "name": "Pair of Levi's",
-            "unit": null,
-            "icon": "jeans",
-            "priceThen": null,
-            "displayThen": null,
-            "note": "No dated 1962 catalog or ad price found.",
-            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1962 price).",
-            "sourceUrl": "http://tinyurl.com/y44sl552",
-            "missing": true
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "note": "About $82.53 a week, or $2.06 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 1962, $4,291.40. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "priceThen": 4291.4,
+            "displayThen": "$4,291"
           }
         ]
       }
@@ -2139,16 +2143,20 @@
             "sourceUrl": "https://time.com/archive/6811589/aviation-lots-of-class/"
           },
           {
-            "id": "levis",
-            "name": "Pair of Levi's",
-            "unit": null,
-            "icon": "jeans",
-            "priceThen": null,
-            "displayThen": null,
-            "note": "No dated 1964 catalog or ad price found.",
-            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1964 price).",
-            "sourceUrl": "http://tinyurl.com/y44sl552",
-            "missing": true
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "note": "About $88.01 a week, or $2.20 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 1964, $4,576.32. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "priceThen": 4576.32,
+            "displayThen": "$4,576"
           }
         ]
       }
@@ -2880,16 +2888,20 @@
             "sourceUrl2": "https://archive.org/details/sim_congressional-record-proceedings-and-debates_december-5-1969-december-11-1969_115"
           },
           {
-            "id": "levis",
-            "name": "Pair of Levi's",
-            "unit": null,
-            "icon": "jeans",
-            "price1969": null,
-            "display1969": null,
-            "note": "No dated 1969 catalog or ad price found.",
-            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1969 price). Catalogs checked: 1969 Sears Fall/Winter (Internet Archive, incomplete scan), 1969 Sears Christmas Wish Book, 1969 JCPenney Summer Catalog.",
-            "sourceUrl": "http://tinyurl.com/y44sl552",
-            "missing": true
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "note": "About $113.34 a week, or $2.83 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 1969, $5,893.76. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "price1969": 5893.76,
+            "display1969": "$5,894"
           }
         ]
       }
@@ -3610,16 +3622,20 @@
             "missing": true
           },
           {
-            "id": "levis",
-            "name": "Pair of Levi's",
-            "unit": null,
-            "icon": "jeans",
-            "priceThen": null,
-            "displayThen": null,
-            "note": "No dated 1979 catalog or ad price found.",
-            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 1979 price). Checked: the 1979 Sears Fall/Winter catalog scan on the Internet Archive (incomplete; no Levi’s text).",
-            "sourceUrl": "http://tinyurl.com/y44sl552",
-            "missing": true
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "note": "About $220.76 a week, or $5.52 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 1979, $11,479.46. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "priceThen": 11479.46,
+            "displayThen": "$11,479"
           }
         ]
       }
@@ -4332,16 +4348,20 @@
             "sourceUrl": "https://www.transportation.gov/sites/dot.gov/files/2023-03/Domestic_Airline_Fares_Report_2002q4.pdf"
           },
           {
-            "id": "levis",
-            "name": "Pair of Levi's",
-            "unit": null,
-            "icon": "jeans",
-            "priceThen": null,
-            "displayThen": null,
-            "note": "No dated 2002 catalog or ad price found.",
-            "source": "Levi Strauss & Co., History of the Levi’s 501 Jeans (no 2002 price). Retail listings for 2002-dated vintage pairs are resale prices, not 2002 prices.",
-            "sourceUrl": "http://tinyurl.com/y44sl552",
-            "missing": true
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "note": "About $639.46 a week, or $15.99 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 2002, $33,252.09. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "priceThen": 33252.09,
+            "displayThen": "$33,252"
           }
         ]
       }
