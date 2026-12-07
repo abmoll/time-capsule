@@ -1,6 +1,6 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years); for 1933 and 1943, before Billboard year-end charts, Wikipedia's 'Top popular recordings' lists compiled from Joel Whitburn's Pop Memories (24 recordings for 1933; 25 for 1943, scored from Billboard's weekly Best Selling Retail Records chart). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP year-end poll in the Britannica Book of the Year for 1943, AP survey of news executives for 1992 and AP members' survey for 2002), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1943, 1962 and 1964, domestic gross for 1979 and 2002; for 1985, 1992 and 2002, from Box Office Mojo). TV: Nielsen season ratings for the season that began that fall; for 1933 and 1943, radio stands in for TV (Crossley ratings for 1933, C.E. Hooper ratings for the 1943–44 season). Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1943 17.3, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 1985 107.6, 1992 140.3, 2002 179.9; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933 and 1943, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States, Series D 722). \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years; for 1957, Billboard's year-end top 50 singles, ranked by retail sales); for 1933 and 1943, before Billboard year-end charts, Wikipedia's 'Top popular recordings' lists compiled from Joel Whitburn's Pop Memories (24 recordings for 1933; 25 for 1943, scored from Billboard's weekly Best Selling Retail Records chart). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP year-end poll in the Britannica Book of the Year for 1943, AP survey of news executives for 1992, AP members' survey for 2002, the wire-service top-ten lists reported in Editor & Publisher for 1957 (only the top two agreed) and AP's poll of editors and news directors for 2012), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1943, 1957, 1962 and 1964, domestic gross for 1979 and 2002; for 1985, 1992, 2002 and 2012, from Box Office Mojo). TV: Nielsen season ratings for the season that began that fall; for 1933 and 1943, radio stands in for TV (Crossley ratings for 1933, C.E. Hooper ratings for the 1943–44 season). Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1943 17.3, 1957 28.1, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 1985 107.6, 1992 140.3, 2002 179.9, 2012 229.594; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933 and 1943, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States, Series D 722). \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
@@ -1488,6 +1488,739 @@
             "source": "U.S. Bureau of the Census, Historical Statistics of the United States, Colonial Times to 1970, Bicentennial Edition, Chapter D, Series D 722 (average annual earnings of full-time employees, compiled from the Office of Business Economics / Bureau of Economic Analysis): 1943, $1,951.",
             "sourceUrl": "https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p1-chD.pdf",
             "sourceUrl2": "https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html"
+          }
+        ]
+      }
+    },
+    "1957": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1957",
+      "songsMeta": {
+        "heading": "Top 25 Songs",
+        "note": "Billboard’s year-end top 50 singles of 1957, ranked by retail sales (The Billboard, December 23, 1957), as listed on Wikipedia. “Young Love” appears twice: Tab Hunter’s version at No. 4 and Sonny James’s at No. 8. The top five are shown as full cards; 6–25 follow in a tighter list. These are the original 45 rpm recordings, so every clip is audio only (record-label artwork or a still image on screen). Most are on the artists’ official channels or YouTube’s auto-generated artist “Topic” channels; four (“Singing the Blues,” Sonny James’s “Young Love,” “Searchin’” and “Gone”) are period record transfers from The45Prof, a fan archive channel. “Singing the Blues” was released in 1956 and was still on the 1957 year-end list.",
+        "sources": [
+          {
+            "label": "Wikipedia: Billboard year-end top 50 singles of 1957",
+            "url": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1957"
+          }
+        ]
+      },
+      "songs": [
+        {
+          "rank": 1,
+          "title": "All Shook Up",
+          "artist": "Elvis Presley",
+          "youtubeId": "23zLefwiii4",
+          "videoTitle": "Elvis Presley - All Shook Up (Official Audio)",
+          "channel": "Elvis Presley",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "Love Letters in the Sand",
+          "artist": "Pat Boone",
+          "youtubeId": "gRDLTF0djHg",
+          "videoTitle": "Love Letters In The Sand",
+          "channel": "Pat Boone",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "Little Darlin'",
+          "artist": "The Diamonds",
+          "youtubeId": "1NLzkEQDdzE",
+          "videoTitle": "Little Darlin'",
+          "channel": "The Diamonds - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Young Love",
+          "artist": "Tab Hunter",
+          "youtubeId": "FGFxEJX8wl4",
+          "videoTitle": "Young Love",
+          "channel": "Tab Hunter - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "So Rare",
+          "artist": "Jimmy Dorsey",
+          "youtubeId": "aRgi9SK8e78",
+          "videoTitle": "So Rare",
+          "channel": "Dorsey Jimmie - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Don't Forbid Me",
+          "artist": "Pat Boone",
+          "youtubeId": "Uk_UoYeZGt4",
+          "videoTitle": "Don't Forbid Me",
+          "channel": "Pat Boone",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "Singing the Blues",
+          "artist": "Guy Mitchell",
+          "youtubeId": "eGgTdJeCzLE",
+          "videoTitle": "1956 HITS ARCHIVE: Singing The Blues - Guy Mitchell (a #1 record)",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "Young Love",
+          "artist": "Sonny James",
+          "youtubeId": "0upDhH0O8pQ",
+          "videoTitle": "1957 HITS ARCHIVE: Young Love - Sonny James (a #1 'pop' & C&W record)",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "Too Much",
+          "artist": "Elvis Presley",
+          "youtubeId": "GPc8XNtlDk4",
+          "videoTitle": "Elvis Presley - Too Much (Official Audio)",
+          "channel": "Elvis Presley",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Round and Round",
+          "artist": "Perry Como",
+          "youtubeId": "p390Aog0Ffc",
+          "videoTitle": "Round and Round",
+          "channel": "Perry Como",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "Bye Bye Love",
+          "artist": "The Everly Brothers",
+          "youtubeId": "OTkuNm_ZxU0",
+          "videoTitle": "Bye Bye Love",
+          "channel": "The Everly Brothers",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "Tammy",
+          "artist": "Debbie Reynolds",
+          "youtubeId": "AnAAHwZfxAM",
+          "videoTitle": "Tammy",
+          "channel": "Debbie Reynolds - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "Party Doll",
+          "artist": "Buddy Knox",
+          "youtubeId": "ebxNUVuS0Es",
+          "videoTitle": "Party Doll",
+          "channel": "Buddy Knox - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "(Let Me Be Your) Teddy Bear",
+          "artist": "Elvis Presley",
+          "youtubeId": "NkDbk-egHH4",
+          "videoTitle": "Elvis Presley - (Let Me Be Your) Teddy Bear (Official Audio)",
+          "channel": "Elvis Presley",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "Day-O (The Banana Boat Song)",
+          "artist": "Harry Belafonte",
+          "youtubeId": "N982sQcjsZI",
+          "videoTitle": "Day-O (The Banana Boat Song)",
+          "channel": "Harry Belafonte",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Jailhouse Rock",
+          "artist": "Elvis Presley",
+          "youtubeId": "PpsUOOfb-vE",
+          "videoTitle": "Elvis Presley - Jailhouse Rock (Official Audio)",
+          "channel": "Elvis Presley",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "A White Sport Coat (and a Pink Carnation)",
+          "artist": "Marty Robbins",
+          "youtubeId": "EDAYCOH2fwE",
+          "videoTitle": "A White Sport Coat (And a Pink Carnation)",
+          "channel": "Marty Robbins - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "Come Go with Me",
+          "artist": "The Del-Vikings",
+          "youtubeId": "eFuUkQM8iBg",
+          "videoTitle": "Come Go with Me",
+          "channel": "The Del-Vikings - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "Wake Up Little Susie",
+          "artist": "The Everly Brothers",
+          "youtubeId": "w1AcbP0_SYs",
+          "videoTitle": "Wake Up Little Susie",
+          "channel": "The Everly Brothers",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "You Send Me",
+          "artist": "Sam Cooke",
+          "youtubeId": "dGQtL1l5i0Q",
+          "videoTitle": "You Send Me",
+          "channel": "Sam Cooke",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "Searchin'",
+          "artist": "The Coasters",
+          "youtubeId": "ptIIu9c9x3c",
+          "videoTitle": "1957 HITS ARCHIVE: Searchin’ - Coasters",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "School Days",
+          "artist": "Chuck Berry",
+          "youtubeId": "GRSYFXhAl1A",
+          "videoTitle": "School Day (Ring Ring Goes The Bell)",
+          "channel": "Chuck Berry",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Gone",
+          "artist": "Ferlin Husky",
+          "youtubeId": "SODY49318Yc",
+          "videoTitle": "1957 HITS ARCHIVE: Gone - Ferlin Husky (1957 hit version)",
+          "channel": "The45Prof",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Diana",
+          "artist": "Paul Anka",
+          "youtubeId": "YkaM_K7x4Xw",
+          "videoTitle": "Diana",
+          "channel": "Paul Anka",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "A Teenager's Romance",
+          "artist": "Ricky Nelson",
+          "youtubeId": "Fa6YiJ24QUo",
+          "videoTitle": "A Teenagers Romance",
+          "channel": "Rick Nelson - Topic",
+          "embeddable": true
+        }
+      ],
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by domestic (US and Canada) theatrical rentals for films released in 1957, per Wikipedia’s “1957 in film” table. Rentals are the studios’ share of box office, so they run lower than gross. Search for Paradise was a Cinerama travelogue, not a fiction film. None of the five trailers is on a studio’s official channel: the Bridge on the River Kwai trailer is from Movieclips’ classic-trailers channel, and the others are fan or trailer-channel uploads.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1957 in film",
+            "url": "https://en.wikipedia.org/wiki/1957_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Bridge on the River Kwai",
+            "date": "$15.0M in rentals",
+            "caption": "David Lean’s World War II epic, with Alec Guinness and William Holden, won seven Oscars including Best Picture. The 1957 trailer, from Movieclips’ classic-trailers channel.",
+            "youtubeId": "PDVjulgOjrE",
+            "videoTitle": "The Bridge on the River Kwai (1957) Trailer #1 | Movieclips Classic Trailers",
+            "channel": "Rotten Tomatoes Classic Trailers",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Peyton Place",
+            "date": "$11.0M in rentals",
+            "caption": "The film of Grace Metalious’s scandalous best-seller, with Lana Turner. The 1957 trailer, posted by the trailer channel TrailerHome.",
+            "youtubeId": "SpvHuNghD0k",
+            "videoTitle": "Peyton Place (1957) Trailer | Lana Turner | Lee Philips",
+            "channel": "TrailerHome",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Sayonara",
+            "date": "$10.5M in rentals",
+            "caption": "Marlon Brando as an American airman in love with a Japanese performer, in postwar Japan. A 59-second 1957 promo trailer, posted by the fan channel The Duke Mitchell Film Club.",
+            "youtubeId": "2pAd36Iuz8Y",
+            "videoTitle": "Sayonara (1957) Promo Trailer",
+            "channel": "The Duke Mitchell Film Club",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "Search for Paradise",
+            "date": "$6.5M in rentals",
+            "caption": "A Cinerama travelogue shot across Asia, from Kashmir to Ceylon. The trailer, posted by the home-video label Flicker Alley.",
+            "youtubeId": "7HMIewqaUwc",
+            "videoTitle": "Cinerama's Search for Paradise (1957) - Trailer [HD]",
+            "channel": "Flicker Alley Clips",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "Old Yeller",
+            "date": "$5.9M in rentals",
+            "caption": "Disney’s story of a boy and his dog in 1860s Texas. A home-video trailer, posted by the fan channel Movie Trailer World.",
+            "youtubeId": "ctter6jvD4Y",
+            "videoTitle": "Old Yeller (1957) - Home Video Trailer",
+            "channel": "Movie Trailer World",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 TV Shows",
+        "note": "Nielsen ratings for the 1957–58 season, per Wikipedia’s list of top-rated programs. The Danny Thomas Show clip is the full episode “Lose Me in Las Vegas” (season 5, episode 1, aired October 7, 1957), posted by the distributor FilmRise; the card plays the first 150 seconds. The Gunsmoke clip is the conclusion of “Buffalo Man” (season 3, episode 18, aired January 11, 1958, in that season), a fan upload. The Tales of Wells Fargo clip is from season 1, episode 10, “Sam Bass” (aired June 10, 1957), from Universal’s official westerns channel.",
+        "sources": [
+          {
+            "label": "Wikipedia: Top-rated United States television programs of 1957–58",
+            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1957%E2%80%9358"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Gunsmoke",
+            "date": "CBS · Nielsen rating 43.1",
+            "caption": "The conclusion of “Buffalo Man” (season 3, episode 18), which aired January 11, 1958 during the 1957–58 season. A fan upload of the broadcast (ContactBen).",
+            "youtubeId": "UB4mFxg4gi0",
+            "videoTitle": "GUNSMOKE: \"Buffalo Man\" episode conclusion — As broadcast in 1958",
+            "channel": "ContactBen",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "The Danny Thomas Show",
+            "date": "CBS · Nielsen rating 35.3",
+            "caption": "The full episode “Lose Me in Las Vegas” (season 5, episode 1), aired October 7, 1957, posted by the distributor FilmRise; the card plays the first 150 seconds.",
+            "youtubeId": "nPWBgNiMVzc",
+            "videoTitle": "The Danny Thomas Show - Season 5, Episode 1 - Lose Me in Las Vegas - Full Episode",
+            "channel": "FilmRise Television",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 3,
+            "title": "Tales of Wells Fargo",
+            "date": "NBC · Nielsen rating 35.2",
+            "caption": "A scene from season 1, episode 10, “Sam Bass” (aired June 10, 1957), with Dale Robertson as special agent Jim Hardie. From Universal’s official westerns channel.",
+            "youtubeId": "boINNw_OF2A",
+            "videoTitle": "Texas Rangers Ambush a Group of Outlaws at a Bank | Tales of Wells Fargo S1 E10",
+            "channel": "Universal Westerns",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1957",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. Editor & Publisher (December 28, 1957) reported that every wire service’s top-ten list for 1957 put the Soviet Sputnik launchings first and the Little Rock school-integration crisis second; from third place on, the lists of the Associated Press, United Press and International News Service disagreed, and none published a single agreed ranking. For No. 3 we chose the Senate labor-management (McClellan) racket hearings: they were on all three U.S. wire-service lists and were No. 3 on ABC’s and Mutual’s network lists in Radio-Television Annual 1958 (those network lists say they are “not necessarily in order of importance”). Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports, each chosen from a cited source, not as fourth through sixth news rankings.",
+        "sources": [
+          {
+            "label": "Editor & Publisher, December 28, 1957: “Sputniks Cop No. 1 Position In ‘Top Ten’” (archive.org)",
+            "url": "https://archive.org/details/sim_editor-publisher_1957-12-28_90_53"
+          },
+          {
+            "label": "Radio-Television Annual 1958: “Top News Selections of Major Networks”",
+            "url": "https://www.worldradiohistory.com/hd2/IDX-Business/Annuals/Archive-Radio-Annual-IDX/50s/1958/RA-1958-All-OCR-Page-0083.pdf"
+          },
+          {
+            "label": "Wikipedia: Sputnik 1",
+            "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+          },
+          {
+            "label": "Wikipedia: Little Rock Nine",
+            "url": "https://en.wikipedia.org/wiki/Little_Rock_Nine"
+          },
+          {
+            "label": "Wikipedia: Fortran",
+            "url": "https://en.wikipedia.org/wiki/Fortran"
+          },
+          {
+            "label": "Wikipedia: Russell Kirsch",
+            "url": "https://en.wikipedia.org/wiki/Russell_Kirsch"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Soviet Union launches Sputnik",
+            "date": "October 4, 1957",
+            "caption": "The Soviet Union puts Sputnik 1, the first artificial satellite, into orbit, opening the Space Age; Sputnik 2, carrying the dog Laika, followed on November 3. A 46-second 1957 Universal Newsreel item about Sputnik, posted by the International Astronautical Federation.",
+            "category": "News",
+            "youtubeId": "oWR70ngPYbc",
+            "videoTitle": "1957: Sputnik I (Universal News)",
+            "channel": "International Astronautical Federation",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Little Rock school integration crisis",
+            "date": "September 1957",
+            "caption": "Arkansas Governor Orval Faubus called out the National Guard to keep nine Black students out of Little Rock’s Central High School; President Eisenhower sent federal troops, and the nine entered on September 25. A 1957 British Movietone newsreel, “Trouble in Little Rock.”",
+            "category": "News",
+            "youtubeId": "Mh4HdtTlnjg",
+            "videoTitle": "TROUBLE IN LITTLE ROCK",
+            "channel": "British Movietone",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Senate labor-management racket hearings",
+            "date": "1957",
+            "caption": "The Senate’s McClellan committee investigated corruption in labor unions, with Senator John F. Kennedy on the committee and his brother Robert as chief counsel; Teamsters leader Jimmy Hoffa was a star witness. A 62-second clip of Kennedy questioning Hoffa in 1957, posted by the stock-footage seller My Footage.",
+            "category": "News",
+            "youtubeId": "Ls6n2NjDOhc",
+            "videoTitle": "1957 John F. Kennedy Questions Jimmy Hoffa",
+            "channel": "My Footage",
+            "embeddable": true
+          },
+          {
+            "category": "Invention 1",
+            "title": "IBM delivers the first FORTRAN compiler",
+            "date": "April 1957",
+            "caption": "IBM’s FORTRAN (“formula translation”), the first widely used high-level programming language, had its first compiler delivered in April 1957, letting scientists and engineers write programs in something close to algebra. This is a later video essay, “The Untold Story of FORTRAN,” from the channel CodeSource (2025), not 1957 footage. There is no official “invention of the year” ranking for 1957.",
+            "rank": 4,
+            "youtubeId": "5yhuyl-O3wE",
+            "videoTitle": "The Untold Story of FORTRAN",
+            "channel": "CodeSource",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "category": "Invention 2",
+            "title": "The first digital image is scanned",
+            "date": "1957",
+            "caption": "At the National Bureau of Standards, Russell Kirsch built the first digital image scanner and scanned the first digital photograph: a picture of his three-month-old son, Walden. This is a later video about Kirsch from the channel The Grand Gallery (2026), not 1957 footage. There is no official invention ranking for 1957.",
+            "rank": 5,
+            "youtubeId": "pIe1O8Y6A2c",
+            "videoTitle": "Russell Kirsch - First Digital Photo",
+            "channel": "The Grand Gallery",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "category": "Sports",
+            "title": "Milwaukee Braves win the World Series",
+            "date": "October 10, 1957",
+            "caption": "The Milwaukee Braves beat the New York Yankees four games to three to win their second World Series title. MLB’s highlights of the series.",
+            "rank": 6,
+            "youtubeId": "8S_fsa5PgOw",
+            "videoTitle": "Braves defeat Yankees to win 1957 World Series",
+            "channel": "MLB",
+            "embeddable": true
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1957, not by an official ranking. Theatre comes last: two Broadway musicals that opened in 1957. The Music Man won the Tony Award for Best Musical at the 12th Tony Awards on April 13, 1958, so its award falls in the following year; West Side Story was nominated. The Bandstand and Edsel clips are fan uploads of 1957 broadcasts and ads; the fashion clips are 1957 newsreels; the Theatre clips are original-cast recordings, so they are audio only.",
+        "sources": [
+          {
+            "label": "Wikipedia: American Bandstand",
+            "url": "https://en.wikipedia.org/wiki/American_Bandstand"
+          },
+          {
+            "label": "Wikipedia: Edsel",
+            "url": "https://en.wikipedia.org/wiki/Edsel"
+          },
+          {
+            "label": "Wikipedia: 1950s in Western fashion",
+            "url": "https://en.wikipedia.org/wiki/1950s_in_Western_fashion"
+          },
+          {
+            "label": "Wikipedia: West Side Story",
+            "url": "https://en.wikipedia.org/wiki/West_Side_Story"
+          },
+          {
+            "label": "Wikipedia: The Music Man",
+            "url": "https://en.wikipedia.org/wiki/The_Music_Man"
+          },
+          {
+            "label": "Wikipedia: 12th Tony Awards",
+            "url": "https://en.wikipedia.org/wiki/12th_Tony_Awards"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by cultural reach in 1957. American Bandstand went national on ABC on August 5, 1957, with Dick Clark as host, and made teenage dance crazes a daily TV staple.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "American Bandstand goes national",
+            "date": "August 5, 1957",
+            "caption": "Dick Clark’s Philadelphia dance show went national on ABC on August 5, 1957. A clip from the December 18, 1957 episode, one of the few surviving Bandstand episodes from the late 1950s, posted by the fan channel American Bandstand Again.",
+            "youtubeId": "s00L_tyuhBg",
+            "videoTitle": "American Bandstand     Clip from December 18 1957",
+            "channel": "American Bandstand Again",
+            "embeddable": true
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "The Edsel arrives",
+            "date": "September 4, 1957",
+            "caption": "Ford introduced its new Edsel line amid huge publicity on “E Day,” September 4, 1957, but buyers stayed away and the car became a byword for a flop. A 1957 Edsel TV commercial, posted by the fan channel karisma50.",
+            "youtubeId": "ULuXAIpAZuU",
+            "videoTitle": "The Edsel Commercial (1957)",
+            "channel": "karisma50",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1957, not by an official list. By 1957 the loose, waistless “sack” (or “bag”) dress had been launched by several designers, recalling the 1920s.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "The sack dress",
+            "date": "1957",
+            "caption": "Loose, waistless “sack” dresses, recalling the 1920s, were the big new silhouette of 1957. A Gaumont British newsreel from Paris, August 29, 1957, “Introducing the ‘waistless’ dress,” from the Reuters historical collection.",
+            "youtubeId": "O8JUQ21p89U",
+            "videoTitle": "1957 FRANCE: FASHION:  1920's \" waistless dresses \" style  influence modern fashions",
+            "channel": "Reuters Connect",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "Autumn styles of 1957",
+            "date": "1957",
+            "caption": "A British Movietone newsreel, “Autumn Wear – 1957,” shows the season’s clothes. It is a general look at 1957 fashion rather than one named trend.",
+            "youtubeId": "wxg6udzil-M",
+            "videoTitle": "Autumn Wear - 1957 | The Archivist Presents | #315",
+            "channel": "British Movietone",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Two Broadway musicals that opened in 1957: West Side Story (Winter Garden Theatre, September 26, 1957) and The Music Man (Majestic Theatre, December 19, 1957). The Music Man won the Tony Award for Best Musical at the 12th Tony Awards on April 13, 1958; West Side Story was among the nominees.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 12th Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/12th_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: The Music Man",
+                "url": "https://en.wikipedia.org/wiki/The_Music_Man"
+              },
+              {
+                "label": "Wikipedia: West Side Story",
+                "url": "https://en.wikipedia.org/wiki/West_Side_Story"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "The Music Man",
+            "date": "Opened Broadway December 19, 1957 · 1958 Tony for Best Musical",
+            "caption": "Robert Preston and the company sing “Seventy-Six Trombones” on the Original Broadway Cast recording. The Music Man opened in December 1957 and won its Best Musical Tony in April 1958, so the award falls in the following year. Posted by The45Prof. Audio only.",
+            "youtubeId": "b1-SFGqSvvg",
+            "videoTitle": "1958 “The Music Man” Original Cast: Seventy Six Trombones (Robert Preston & Ensemble)",
+            "channel": "The45Prof",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "West Side Story",
+            "date": "Opened Broadway September 26, 1957",
+            "caption": "The “Tonight” quintet from the Original Broadway Cast recording of Leonard Bernstein, Stephen Sondheim and Arthur Laurents’s musical. Audio only.",
+            "youtubeId": "x-oyVRuPRlY",
+            "videoTitle": "West Side Story (Original Broadway Cast) : Act I: Tonight (Quintet and Chorus)",
+            "channel": "West Side Story Ensemble - Topic",
+            "embeddable": true
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1957",
+        "note": "1957 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1957,
+          "baseLabel": "1957 annual average",
+          "baseValue": 28.1,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 7, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1957 annual average 28.1, October 2026 337.511, a 12.011× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": null,
+            "icon": "car",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "BEA's average-spend series starts in 1967; no 1957 dollar figure found.",
+            "source": "No reliable 1957 average new-car price was found. The U.S. Bureau of Economic Analysis series (NIPA Underlying Detail Table 7.2.5S, via True Driving Cost) begins in 1967.",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "missing": true
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "Census series begins in 1963.",
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data from 1963; also FRED series MSPNHSUSA. No 1957 figure found.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "missing": true
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from 45.9¢ per ½ gal, in stores",
+            "icon": "milk",
+            "priceThen": 0.918,
+            "displayThen": "91.8¢",
+            "note": null,
+            "source": "USDA ERS, Marketing and Transportation Situation, MTS-156, February 1965, Table 8 (“Milk, fresh,” 1954–64): sold in retail stores, 45.9¢ per half-gallon in 1957. Gallon equivalent is 2 × 45.9¢ = 91.8¢.",
+            "sourceUrl": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/br86b7052/fn107201r/MTS-02-28-1965.pdf",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "leaded regular",
+            "icon": "gas",
+            "priceThen": 0.31,
+            "displayThen": "31¢",
+            "note": "Published to the nearest cent.",
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RLUCUUS, annual 1957, leaded regular including taxes, $0.31.",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.04",
+            "sourceUrl2": "https://www.eia.gov/totalenergy/data/monthly/",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 0.188,
+            "displayThen": "18.8¢",
+            "note": null,
+            "source": "U.S. Bureau of Labor Statistics, Bulletin No. 1254, Retail Prices of Food, 1957–58, Table 8 (average retail prices in the United States): bread, annual average 1957, 18.8¢ per pound.",
+            "sourceUrl": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_1254_1959.pdf",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "frying, ready-to-cook, per lb",
+            "icon": "chicken",
+            "priceThen": 0.469,
+            "displayThen": "46.9¢",
+            "note": null,
+            "source": "U.S. Bureau of Labor Statistics, Bulletin No. 1254, Retail Prices of Food, 1957–58, Table 8: poultry, frying chickens, ready-to-cook, annual average 1957, 46.9¢ per pound.",
+            "sourceUrl": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_1254_1959.pdf",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "NATO lists 1954 ($0.49) and 1958 ($0.68), not 1957.",
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: the table has no 1957 entry.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/",
+            "missing": true
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way coach fare",
+            "icon": "plane",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 1957 coach fare found.",
+            "source": "No 1957 one-way New York–Los Angeles coach fare was found in an accessible source.",
+            "missing": true
+          },
+          {
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "priceThen": 3641.72,
+            "displayThen": "$3,642",
+            "note": "About $70.03 a week, or $1.75 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 1957, $3,641.72. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html"
           }
         ]
       }
@@ -6585,6 +7318,743 @@
             "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
             "priceThen": 33252.09,
             "displayThen": "$33,252"
+          }
+        ]
+      }
+    },
+    "2012": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2012",
+      "songsMeta": {
+        "heading": "Top 25 Songs",
+        "note": "Billboard Year-End Hot 100 singles for 2012, as listed on Wikipedia. The top five are shown as full cards; 6–25 follow in a tighter list. Every clip is posted by the artist or the label (Fueled By Ramen for fun., LMFAOVEVO for LMFAO). Most are the song’s official music video. “Set Fire to the Rain” is the studio recording on Adele’s official channel, not a music video. “The Motto” is the explicit official video, which credits Tyga as well as Lil Wayne, and “Payphone” and “Starships” are also the explicit versions. Some songs were released before 2012 but were among the year’s biggest: “Somebody That I Used to Know” (2011), “We Found Love” (2011), “Set Fire to the Rain” (2011) and “Sexy and I Know It” (2011).",
+        "sources": [
+          {
+            "label": "Wikipedia: Billboard Year-End Hot 100 singles of 2012",
+            "url": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2012"
+          }
+        ]
+      },
+      "songs": [
+        {
+          "rank": 1,
+          "title": "Somebody That I Used to Know",
+          "artist": "Gotye featuring Kimbra",
+          "youtubeId": "8UVNT4wvIGY",
+          "videoTitle": "Gotye - Somebody That I Used To Know (feat. Kimbra) [Official Music Video]",
+          "channel": "Gotye",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "Call Me Maybe",
+          "artist": "Carly Rae Jepsen",
+          "youtubeId": "fWNaR-rxAic",
+          "videoTitle": "Carly Rae Jepsen - Call Me Maybe",
+          "channel": "Carly Rae Jepsen",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "We Are Young",
+          "artist": "Fun featuring Janelle Monáe",
+          "youtubeId": "Sv6dMFF_yts",
+          "videoTitle": "Fun.: We Are Young ft. Janelle Monáe [OFFICIAL VIDEO]",
+          "channel": "Fueled By Ramen",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Payphone",
+          "artist": "Maroon 5 featuring Wiz Khalifa",
+          "youtubeId": "KRaWnd3LJfs",
+          "videoTitle": "Maroon 5 - Payphone ft. Wiz Khalifa (Explicit) (Official Music Video)",
+          "channel": "Maroon 5",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "Lights",
+          "artist": "Ellie Goulding",
+          "youtubeId": "0NKUpo_xKyQ",
+          "videoTitle": "Ellie Goulding - Lights (Official Video)",
+          "channel": "Ellie Goulding",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Glad You Came",
+          "artist": "The Wanted",
+          "youtubeId": "BiEEJds8JFE",
+          "videoTitle": "The Wanted - Glad You Came (Official)",
+          "channel": "The Wanted",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "Stronger (What Doesn't Kill You)",
+          "artist": "Kelly Clarkson",
+          "youtubeId": "Xn676-fLq7I",
+          "videoTitle": "Kelly Clarkson - Stronger (What Doesn't Kill You) [Official Video]",
+          "channel": "Kelly Clarkson",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "We Found Love",
+          "artist": "Rihanna featuring Calvin Harris",
+          "youtubeId": "tg00YEETFzg",
+          "videoTitle": "Rihanna - We Found Love ft. Calvin Harris",
+          "channel": "Rihanna",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "Starships",
+          "artist": "Nicki Minaj",
+          "youtubeId": "SeIJmciN8mo",
+          "videoTitle": "Nicki Minaj - Starships (Explicit) (Official Video)",
+          "channel": "Nicki Minaj",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "What Makes You Beautiful",
+          "artist": "One Direction",
+          "youtubeId": "QJO3ROT-A4E",
+          "videoTitle": "One Direction - What Makes You Beautiful (Official Video)",
+          "channel": "One Direction",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "Wild Ones",
+          "artist": "Flo Rida featuring Sia",
+          "youtubeId": "bpOR_HuHRNs",
+          "videoTitle": "Flo Rida - Wild Ones (feat Sia) [Official Video]",
+          "channel": "Flo Rida",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "Set Fire to the Rain",
+          "artist": "Adele",
+          "youtubeId": "uJdu4Lfy8aI",
+          "videoTitle": "Set Fire to the Rain",
+          "channel": "Adele",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "Sexy and I Know It",
+          "artist": "LMFAO",
+          "youtubeId": "wyx6JDQCslE",
+          "videoTitle": "LMFAO - Sexy and I Know It",
+          "channel": "LMFAOVEVO",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "Some Nights",
+          "artist": "Fun",
+          "youtubeId": "qQkBeOisNM0",
+          "videoTitle": "Fun.: Some Nights [OFFICIAL VIDEO]",
+          "channel": "Fueled By Ramen",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "Wide Awake",
+          "artist": "Katy Perry",
+          "youtubeId": "k0BWlvnBmIE",
+          "videoTitle": "Katy Perry - Wide Awake (Official Video)",
+          "channel": "Katy Perry",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Good Feeling",
+          "artist": "Flo Rida",
+          "youtubeId": "3OnnDqH6Wj8",
+          "videoTitle": "Flo Rida - Good Feeling [Official Video]",
+          "channel": "Flo Rida",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "Whistle",
+          "artist": "Flo Rida",
+          "youtubeId": "cSnkWzZ7ZAA",
+          "videoTitle": "Flo Rida - Whistle [Official Video]",
+          "channel": "Flo Rida",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "One More Night",
+          "artist": "Maroon 5",
+          "youtubeId": "fwK7ggA3-bU",
+          "videoTitle": "Maroon 5 - One More Night (Official Music Video)",
+          "channel": "Maroon 5",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "Drive By",
+          "artist": "Train",
+          "youtubeId": "oxqnFJ3lp5k",
+          "videoTitle": "Train - Drive By (Official Video)",
+          "channel": "Train",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "The Motto",
+          "artist": "Drake featuring Lil Wayne",
+          "youtubeId": "BYDKK95cpfM",
+          "videoTitle": "Drake - The Motto (Explicit) ft. Lil Wayne, Tyga",
+          "channel": "Drake",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "Where Have You Been",
+          "artist": "Rihanna",
+          "youtubeId": "HBxt_v0WF6Y",
+          "videoTitle": "Rihanna - Where Have You Been",
+          "channel": "Rihanna",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Everybody Talks",
+          "artist": "Neon Trees",
+          "youtubeId": "X5G9tIe84lE",
+          "videoTitle": "Neon Trees - Everybody Talks",
+          "channel": "Neon Trees",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Take Care",
+          "artist": "Drake featuring Rihanna",
+          "youtubeId": "-zzP29emgpg",
+          "videoTitle": "Drake - Take Care ft. Rihanna",
+          "channel": "Drake",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Titanium",
+          "artist": "David Guetta featuring Sia",
+          "youtubeId": "JRfuAukYTKg",
+          "videoTitle": "David Guetta - Titanium ft. Sia (Official Video)",
+          "channel": "David Guetta",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "I Won't Give Up",
+          "artist": "Jason Mraz",
+          "youtubeId": "O1-4u9W-bns",
+          "videoTitle": "Jason Mraz - I Won't Give Up (Official Video) [4K]",
+          "channel": "Jason Mraz",
+          "embeddable": true
+        }
+      ],
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by total domestic (US and Canada) gross for films released in 2012, from Box Office Mojo’s 2012 page. Figures are total gross: Skyfall (opened November 9, 2012), The Hobbit (December 14, 2012) and Breaking Dawn – Part 2 (November 16, 2012) earned part of their gross in 2013. Counting only money earned in calendar 2012, The Twilight Saga: Breaking Dawn – Part 2 ($286.4M) is fifth and The Hobbit ($228.5M) is eighth.",
+        "sources": [
+          {
+            "label": "Box Office Mojo: 2012 domestic box office",
+            "url": "https://www.boxofficemojo.com/year/2012/"
+          },
+          {
+            "label": "Wikipedia: 2012 in film",
+            "url": "https://en.wikipedia.org/wiki/2012_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Avengers",
+            "date": "$623.4M domestic gross",
+            "caption": "Marvel’s superhero team-up, with Robert Downey Jr., Chris Evans and Scarlett Johansson. The official trailer, from Marvel Entertainment.",
+            "youtubeId": "eOrNdBpGMv8",
+            "videoTitle": "Marvel's The Avengers- Trailer (OFFICIAL)",
+            "channel": "Marvel Entertainment",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "The Dark Knight Rises",
+            "date": "$448.1M domestic gross",
+            "caption": "Christian Bale’s Batman returns to face Bane in Christopher Nolan’s finale. The official trailer, from Warner Bros.",
+            "youtubeId": "g8evyE9TuYk",
+            "videoTitle": "The Dark Knight Rises - Official Trailer #3 [HD]",
+            "channel": "Warner Bros.",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "The Hunger Games",
+            "date": "$408.0M domestic gross",
+            "caption": "Jennifer Lawrence as Katniss Everdeen in the film of Suzanne Collins’s novel. The official theatrical trailer, from Lionsgate.",
+            "youtubeId": "mfmrPu43DF8",
+            "videoTitle": "The Hunger Games (2012 Movie) - Official Theatrical Trailer - Jennifer Lawrence & Liam Hemsworth",
+            "channel": "Lionsgate Movies",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "Skyfall",
+            "date": "$304.4M domestic gross",
+            "caption": "Daniel Craig’s third James Bond film, released for the series’ 50th anniversary; opened November 9, 2012. The official trailer, from Sony Pictures.",
+            "youtubeId": "6kw1UVovByw",
+            "videoTitle": "SKYFALL - Official Trailer",
+            "channel": "Sony Pictures Entertainment",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "The Hobbit: An Unexpected Journey",
+            "date": "$303.0M domestic gross",
+            "caption": "Peter Jackson’s first Hobbit film, with Martin Freeman as Bilbo; opened December 14, 2012, so most of its gross came in 2013 ($228.5M in 2012 itself). The official trailer, from Warner Bros.",
+            "youtubeId": "SDnYMbYB-nU",
+            "videoTitle": "The Hobbit: An Unexpected Journey - Official Trailer 2 [HD]",
+            "channel": "Warner Bros.",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": true,
+        "heading": "Top 3 TV Shows",
+        "note": "Nielsen ratings for the 2012–13 season, per Wikipedia’s list of top-rated programs. No. 2, Sunday Night Football, is NBC’s live NFL broadcast rather than a scripted show; it is included because Nielsen ranks it among the season’s top programs. The NCIS card is a 60-second promo for season 10 (2012–13), posted by the promo channel televisionpromos. The Sunday Night Football card is NBC’s 2012 show open, a fan upload. The Big Bang Theory card is a season 6 compilation from the show’s official channel.",
+        "sources": [
+          {
+            "label": "Wikipedia: Top-rated United States television programs of 2012–13",
+            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_2012%E2%80%9313"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "NCIS",
+            "date": "CBS · Nielsen rating 13.5",
+            "caption": "A 60-second CBS promo for season 10 of NCIS (2012–13), posted by the promo channel televisionpromos; no official episode clip was available to embed.",
+            "youtubeId": "7xtG4dlu4lM",
+            "videoTitle": "NCIS Season 10 Promo (HD)",
+            "channel": "televisionpromos",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Sunday Night Football",
+            "date": "NBC · Nielsen rating 12.4",
+            "caption": "NBC’s 2012 Sunday Night Football show open, with Faith Hill singing the theme. A fan upload of the 2012 broadcast; it is a live sports broadcast, not a scripted show.",
+            "youtubeId": "Ppy0_x5smVg",
+            "videoTitle": "(2012) - NBC Sunday Night Football Show Open",
+            "channel": "Cow Missing",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "The Big Bang Theory",
+            "date": "CBS · Nielsen rating 11.6",
+            "caption": "Funny moments from season 6, which aired in 2012–13, from the show’s official channel; the card plays the first 150 seconds.",
+            "youtubeId": "Hcgd9g_2iH0",
+            "videoTitle": "Funny Moments from Season 6 | The Big Bang Theory",
+            "channel": "The Big Bang Theory",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 2012",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press’ annual poll of U.S. editors and news directors. AP re-ran the poll December 17–19, 2012, after the Newtown shootings: mass shootings edged the U.S. election for No. 1, and Superstorm Sandy was third. (In the first round, which closed December 13, the election was first and Sandy second.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports, each chosen from a cited source, not as fourth through sixth poll rankings.",
+        "sources": [
+          {
+            "label": "AP via CBS News, December 21, 2012: “Mass shootings edge U.S. election as AP’s top 2012 news story”",
+            "url": "https://www.cbsnews.com/news/mass-shootings-edge-us-election-as-aps-top-2012-news-story/"
+          },
+          {
+            "label": "Wikipedia: Sandy Hook Elementary School shooting",
+            "url": "https://en.wikipedia.org/wiki/Sandy_Hook_Elementary_School_shooting"
+          },
+          {
+            "label": "Wikipedia: Curiosity (rover)",
+            "url": "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+          },
+          {
+            "label": "Wikipedia: SpaceX Dragon",
+            "url": "https://en.wikipedia.org/wiki/SpaceX_Dragon"
+          },
+          {
+            "label": "Wikipedia: Super Bowl XLVI",
+            "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVI"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Mass shootings, including Sandy Hook",
+            "date": "December 14, 2012",
+            "caption": "On December 14, 2012, a gunman killed 20 children and six staff at Sandy Hook Elementary School in Newtown, Connecticut. It was one of several mass shootings that year, including the July attack at a movie theater in Aurora, Colorado. CNN’s report from December 2012.",
+            "category": "News",
+            "youtubeId": "Xju_SSoxWLc",
+            "videoTitle": "Tragedy strikes at elementary school",
+            "channel": "CNN",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 2,
+            "title": "Obama is reelected",
+            "date": "November 6, 2012",
+            "caption": "President Barack Obama wins a second term over Mitt Romney. C-SPAN’s video of his election-night victory speech in Chicago; the card plays the first 150 seconds.",
+            "category": "News",
+            "youtubeId": "IeCY-jKpoZ0",
+            "videoTitle": "President Obama 2012 Victory Speech (C-SPAN)",
+            "channel": "C-SPAN",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "rank": 3,
+            "title": "Superstorm Sandy",
+            "date": "October 29, 2012",
+            "caption": "Sandy slammed into the New Jersey and New York coast, flooding Lower Manhattan and destroying homes along the shore. ABC News report on the damage at Seaside Heights, New Jersey.",
+            "category": "News",
+            "youtubeId": "_rf-4fgUOUE",
+            "videoTitle": "Superstorm, Hurricane Sandy 2012: Superstorm Sandy Wipes Out Seaside Heights, New Jersey",
+            "channel": "ABC News",
+            "embeddable": true
+          },
+          {
+            "category": "Invention 1",
+            "title": "Curiosity lands on Mars",
+            "date": "August 6, 2012",
+            "caption": "NASA’s car-sized Curiosity rover landed in Gale crater on Mars after a “sky crane” descent. NASA Jet Propulsion Laboratory’s “Curiosity Has Landed” video from landing night (August 5 in California, August 6 UTC). There is no official “invention of the year” ranking for 2012.",
+            "rank": 4,
+            "youtubeId": "N9hXqzkH7YA",
+            "videoTitle": "Curiosity Has Landed",
+            "channel": "NASA Jet Propulsion Laboratory",
+            "embeddable": true
+          },
+          {
+            "category": "Invention 2",
+            "title": "SpaceX Dragon reaches the Space Station",
+            "date": "May 25, 2012",
+            "caption": "NASA astronaut Don Pettit used the station’s robotic arm to berth a SpaceX Dragon, the first time a commercial spacecraft had reached the International Space Station. SpaceX’s mission-highlights video.",
+            "rank": 5,
+            "youtubeId": "QwDCWTqNceQ",
+            "videoTitle": "Mission Highlights: SpaceX's Dragon Makes History",
+            "channel": "SpaceX",
+            "embeddable": true
+          },
+          {
+            "category": "Sports",
+            "title": "Giants win Super Bowl XLVI",
+            "date": "February 5, 2012",
+            "caption": "The New York Giants beat the New England Patriots 21–17 in Indianapolis. NFL highlights; the card plays the first 150 seconds.",
+            "rank": 6,
+            "youtubeId": "VQ5wDbaVJ3A",
+            "videoTitle": "Super Bowl XLVI: Giants vs. Patriots highlights",
+            "channel": "NFL",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 2012, not by an official ranking. Theatre comes last: Once, which won the Tony Award for Best Musical at the 66th Tony Awards on June 10, 2012, and Newsies, which opened on Broadway on March 29, 2012 and was nominated. The fad clips are the official Gangnam Style video and Invisible Children’s Kony 2012 film (first 150 seconds); the fashion clips are 2012 style videos from The Guardian and Marie Claire; the Theatre clips are cast recordings, so they are audio only.",
+        "sources": [
+          {
+            "label": "Wikipedia: Gangnam Style",
+            "url": "https://en.wikipedia.org/wiki/Gangnam_Style"
+          },
+          {
+            "label": "Wikipedia: Kony 2012",
+            "url": "https://en.wikipedia.org/wiki/Kony_2012"
+          },
+          {
+            "label": "Wikipedia: 2010s in fashion",
+            "url": "https://en.wikipedia.org/wiki/2010s_in_fashion"
+          },
+          {
+            "label": "Wikipedia: 66th Tony Awards",
+            "url": "https://en.wikipedia.org/wiki/66th_Tony_Awards"
+          },
+          {
+            "label": "Wikipedia: Once (musical)",
+            "url": "https://en.wikipedia.org/wiki/Once_(musical)"
+          },
+          {
+            "label": "Wikipedia: Newsies (musical)",
+            "url": "https://en.wikipedia.org/wiki/Newsies_(musical)"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by cultural reach in 2012. PSY’s “Gangnam Style,” released July 15, 2012, became the first YouTube video to reach 1 billion views, on December 21, 2012. Kony 2012, released March 5, 2012, became one of the most-shared online videos of the year.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "Gangnam Style",
+            "date": "July 15, 2012",
+            "caption": "PSY’s “Gangnam Style” set off a worldwide dance craze and became the first YouTube video to pass 1 billion views (December 21, 2012). The official music video from PSY’s channel.",
+            "youtubeId": "9bZkp7q19f0",
+            "videoTitle": "PSY - GANGNAM STYLE(강남스타일) M/V",
+            "channel": "officialpsy",
+            "embeddable": true
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "Kony 2012 goes viral",
+            "date": "March 5, 2012",
+            "caption": "Invisible Children’s half-hour film about Ugandan warlord Joseph Kony spread across social media within days. The original film from Invisible Children’s channel; the card plays the first 150 seconds.",
+            "youtubeId": "Y4MnpzG5Sqc",
+            "videoTitle": "KONY 2012",
+            "channel": "Invisible Children",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 2012, not by an official list. Peplum tops and dresses, with a flared ruffle at the waist, were widely worn, and bright neon colors were popular in the early 2010s.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "Peplum tops and dresses",
+            "date": "2012",
+            "caption": "Peplum tops and dresses, with a flared ruffle that emphasizes the waist, were a signature look of the early 2010s. The Guardian’s January 2012 video “How to wear peplums.”",
+            "youtubeId": "XXUG2guZLJ0",
+            "videoTitle": "How to wear peplums",
+            "channel": "The Guardian",
+            "embeddable": true
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "Neon colors",
+            "date": "2012",
+            "caption": "Neon pink, orange and green were everywhere in early-2010s fashion. Marie Claire’s 2012 video “One for the Road: Neon Fashion.”",
+            "youtubeId": "mtvItziErOU",
+            "videoTitle": "One for the Road: Neon Fashion",
+            "channel": "Marie Claire",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Two 2012 Broadway musicals: Once, which opened on Broadway on March 18, 2012 and won the Tony Award for Best Musical at the 66th Tony Awards on June 10, 2012 (8 Tonys), and Newsies, which opened on Broadway on March 29, 2012 and was nominated for Best Musical. Clybourne Park won the 2012 Tony for Best Play.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 66th Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/66th_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: Once (musical)",
+                "url": "https://en.wikipedia.org/wiki/Once_(musical)"
+              },
+              {
+                "label": "Wikipedia: Newsies (musical)",
+                "url": "https://en.wikipedia.org/wiki/Newsies_(musical)"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "Once",
+            "date": "Opened Broadway March 18, 2012 · Tony Award for Best Musical · June 10, 2012",
+            "caption": "Steve Kazee and Cristin Milioti sing “Falling Slowly” on the Original Broadway Cast recording (OnceBroadwayVEVO). Audio only.",
+            "youtubeId": "KfeRdH4Q_sg",
+            "videoTitle": "Steve Kazee, Cristin Milioti - Falling Slowly",
+            "channel": "OnceBroadwayVEVO",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "Newsies",
+            "date": "Opened Broadway March 29, 2012",
+            "caption": "“Seize the Day” from the Newsies Broadway cast recording, posted on the Topic channel for cast member Ben Fankhauser. Audio only.",
+            "youtubeId": "lzMx88JUe7s",
+            "videoTitle": "Seize The Day",
+            "channel": "Ben Fankhauser - Topic",
+            "embeddable": true
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "2012",
+        "note": "2012 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 2012,
+          "baseLabel": "2012 annual average",
+          "baseValue": 229.594,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 7, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 2012 annual average 229.594, October 2026 337.511, a 1.470× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": "avg. new-car spend",
+            "icon": "car",
+            "priceThen": 25545,
+            "displayThen": "$25,545",
+            "note": "What buyers actually spent on a car, not quality-adjusted.",
+            "source": "U.S. Bureau of Economic Analysis, NIPA Underlying Detail Table 7.2.5S, as compiled by True Driving Cost (updated September 26, 2026): 2012 average new-car spend $25,545 (cars only; BEA’s separate light-truck figure was higher).",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time"
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": 245200,
+            "displayThen": "$245,200",
+            "note": null,
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data (2012 median $245,200); also FRED series MSPNHSUSA.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA"
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "whole, per gal, in stores",
+            "icon": "milk",
+            "priceThen": 3.4925,
+            "displayThen": "$3.49",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000709112 (milk, fresh, whole, fortified, per gallon): mean of the twelve 2012 monthly prices, $3.4925.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000709112",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "unleaded regular",
+            "icon": "gas",
+            "priceThen": 3.644,
+            "displayThen": "$3.64",
+            "note": null,
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RUUCUUS, annual 2012, unleaded regular including taxes, $3.644.",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.04",
+            "sourceUrl2": "https://www.eia.gov/totalenergy/data/monthly/",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 1.4177,
+            "displayThen": "$1.42",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000702111 (bread, white, pan, per pound): mean of the twelve 2012 monthly prices, $1.4177.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000702111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "fresh, whole, per lb",
+            "icon": "chicken",
+            "priceThen": 1.4222,
+            "displayThen": "$1.42",
+            "note": "Average of the 12 monthly prices.",
+            "source": "U.S. Bureau of Labor Statistics, Average Price Data, series APU0000706111 (chicken, fresh, whole, per pound): mean of the twelve 2012 monthly prices, $1.4222.",
+            "sourceUrl": "https://fred.stlouisfed.org/series/APU0000706111",
+            "sourceUrl2": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": 7.96,
+            "displayThen": "$7.96",
+            "note": null,
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: 2012, $7.96.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/"
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "avg. one-way fare, Q4 2012",
+            "icon": "plane",
+            "priceThen": 357,
+            "displayThen": "$357",
+            "note": "Average of all fare-paying passengers, Oct–Dec 2012; not a coach fare or a full-year figure.",
+            "source": "U.S. Department of Transportation, Domestic Airline Fares Consumer Report, Fourth Quarter 2012, Table 1: Los Angeles–New York City, average one-way fare $357 (about 10,595 passengers a day).",
+            "sourceUrl": "http://web.archive.org/web/20260804212959/https://www.transportation.gov/sites/dot.gov/files/2023-03/Domestic_Airline_Fares_Report_2012q4.pdf"
+          },
+          {
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "priceThen": 44321.67,
+            "displayThen": "$44,322",
+            "note": "About $852.34 a week, or $21.31 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 2012, $44,321.67. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html"
           }
         ]
       }
