@@ -1,6 +1,6 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years; for 1957, Billboard's year-end top 50 singles, ranked by retail sales); for 1933 and 1943, before Billboard year-end charts, Wikipedia's 'Top popular recordings' lists compiled from Joel Whitburn's Pop Memories (24 recordings for 1933; 25 for 1943, scored from Billboard's weekly Best Selling Retail Records chart). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP year-end poll in the Britannica Book of the Year for 1943, AP survey of news executives for 1992, AP members' survey for 2002, the wire-service top-ten lists reported in Editor & Publisher for 1957 (only the top two agreed) and AP's poll of editors and news directors for 2012), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels, followed by one health or medicine breakthrough per year in a Health & Medicine section (dated, with a source, no clip). 1933 also adds King Kong to the movies list as an iconic film outside the rentals ranking. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1943, 1957, 1962 and 1964, domestic gross for 1979 and 2002; for 1985, 1992, 2002 and 2012, from Box Office Mojo). TV: three or four iconic shows per year, chosen from shows that premiered or broke out that year and later became famous, with no show appearing in more than one year (not ranked; 1957 also has an extra card for Gunsmoke, the top-rated show of the 1957–58 season, outside the iconic list; for 1933 and 1943, radio stands in for TV, with Crossley ratings for 1933 and C.E. Hooper ratings for the 1943–44 season shown on the cards). Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: three award-winning or very popular stage hits per year (Broadway, plus the West End for Nymph Errant in 1933 and Les Misérables in 1985). Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1943 17.3, 1957 28.1, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 1985 107.6, 1992 140.3, 2002 179.9, 2012 229.594; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933 and 1943, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States, Series D 722). \"Not found\" where no reliable figure exists. Every YouTube ID is verified with YouTube oEmbed and playableInEmbed; audio levels were checked on every clip through v19 and, in v20, on the 1933 clips only.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years; for 1957, Billboard's year-end top 50 singles, ranked by retail sales); for 1933 and 1943, before Billboard year-end charts, Wikipedia's 'Top popular recordings' lists compiled from Joel Whitburn's Pop Memories (24 recordings for 1933; 25 for 1943, scored from Billboard's weekly Best Selling Retail Records chart). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP year-end poll in the Britannica Book of the Year for 1943, AP survey of news executives for 1992, AP members' survey for 2002, the wire-service top-ten lists reported in Editor & Publisher for 1957 (only the top two agreed) and AP's poll of editors and news directors for 2012), (for 1967 no year-end poll could be found, so its three news items are our selection of the year’s most prominent stories, each cited), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels, followed by one health or medicine breakthrough per year in a Health & Medicine section (dated, with a source, no clip). 1933 also adds King Kong to the movies list as an iconic film outside the rentals ranking. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1943, 1957, 1962, 1964 and 1967, domestic gross for 1979 and 2002; for 1985, 1992, 2002 and 2012, from Box Office Mojo). TV: three or four iconic shows per year, chosen from shows that premiered or broke out that year and later became famous, with no show appearing in more than one year (not ranked; 1957 also has an extra card for Gunsmoke, the top-rated show of the 1957–58 season, outside the iconic list; for 1933 and 1943, radio stands in for TV, with Crossley ratings for 1933 and C.E. Hooper ratings for the 1943–44 season shown on the cards). Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: three award-winning or very popular stage hits per year (Broadway, plus the West End for Nymph Errant in 1933 and Les Misérables in 1985, and one off-Broadway hit, You’re a Good Man, Charlie Brown, in 1967). Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1943 17.3, 1957 28.1, 1962 30.2, 1964 31.0, 1967 33.4, 1969 36.7, 1979 72.6, 1985 107.6, 1992 140.3, 2002 179.9, 2012 229.594; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933 and 1943, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States, Series D 722). \"Not found\" where no reliable figure exists. Every YouTube ID is verified with YouTube oEmbed and playableInEmbed; audio levels were checked on every clip through v19 and, since v20, on the 1933 clips only; the 1967 clips were checked for embedding only.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
@@ -3964,6 +3964,809 @@
             "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
             "priceThen": 4576.32,
             "displayThen": "$4,576"
+          }
+        ]
+      }
+    },
+    "1967": {
+      "source": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1967",
+      "songs": [
+        {
+          "rank": 1,
+          "title": "To Sir with Love",
+          "artist": "Lulu",
+          "youtubeId": "GUhJw6pyFUc",
+          "videoTitle": "Lulu - To Sir With Love  (Official Lyric Video)",
+          "channel": "Phoenix Music International Ltd",
+          "embeddable": true
+        },
+        {
+          "rank": 2,
+          "title": "The Letter",
+          "artist": "The Box Tops",
+          "youtubeId": "pyq3PUTnpd0",
+          "videoTitle": "The Box Tops - The Letter (Audio)",
+          "channel": "The Box Tops",
+          "embeddable": true
+        },
+        {
+          "rank": 3,
+          "title": "Ode to Billie Joe",
+          "artist": "Bobbie Gentry",
+          "youtubeId": "cJZ_ViDADOE",
+          "videoTitle": "Ode To Billie Joe",
+          "channel": "Bobbie Gentry",
+          "embeddable": true
+        },
+        {
+          "rank": 4,
+          "title": "Windy",
+          "artist": "The Association",
+          "youtubeId": "Qa9mGMdwv0g",
+          "videoTitle": "Windy (Remastered Version)",
+          "channel": "The Association - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 5,
+          "title": "I’m a Believer",
+          "artist": "The Monkees",
+          "youtubeId": "4PQAqprjOuA",
+          "videoTitle": "I'm a Believer",
+          "channel": "The Monkees",
+          "embeddable": true
+        },
+        {
+          "rank": 6,
+          "title": "Light My Fire",
+          "artist": "The Doors",
+          "youtubeId": "sLiq8j29Lww",
+          "videoTitle": "Light My Fire (2017 Remaster)",
+          "channel": "The Doors",
+          "embeddable": true
+        },
+        {
+          "rank": 7,
+          "title": "Somethin’ Stupid",
+          "artist": "Frank & Nancy Sinatra",
+          "youtubeId": "fwEN2gOJdbw",
+          "videoTitle": "Frank Sinatra, Nancy Sinatra - Somethin' Stupid (Audio)",
+          "channel": "Frank Sinatra",
+          "embeddable": true
+        },
+        {
+          "rank": 8,
+          "title": "Happy Together",
+          "artist": "The Turtles",
+          "youtubeId": "h5dq4OP4Eqc",
+          "videoTitle": "Happy Together (Remastered)",
+          "channel": "The Turtles - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 9,
+          "title": "Groovin’",
+          "artist": "The Young Rascals",
+          "youtubeId": "nTvjjjAeqkw",
+          "videoTitle": "Groovin' (Single Version)",
+          "channel": "The Young Rascals - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 10,
+          "title": "Can’t Take My Eyes Off You",
+          "artist": "Frankie Valli",
+          "youtubeId": "J36z7AnhvOM",
+          "videoTitle": "Frankie Valli - Can't Take My Eyes Off You (Official Audio)",
+          "channel": "RHINO",
+          "embeddable": true
+        },
+        {
+          "rank": 11,
+          "title": "Little Bit O’ Soul",
+          "artist": "The Music Explosion",
+          "youtubeId": "JIlVQ4geq_Y",
+          "videoTitle": "Little Bit O' Soul (Remastered)",
+          "channel": "Music Explosion - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 12,
+          "title": "I Think We’re Alone Now",
+          "artist": "Tommy James and the Shondells",
+          "youtubeId": "soj0v4v4MzU",
+          "videoTitle": "I Think We're Alone Now",
+          "channel": "The Shondells - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 13,
+          "title": "Respect",
+          "artist": "Aretha Franklin",
+          "youtubeId": "A134hShx_gw",
+          "videoTitle": "Aretha Franklin - Respect (Official Lyric Video)",
+          "channel": "Aretha Franklin",
+          "embeddable": true
+        },
+        {
+          "rank": 14,
+          "title": "I Was Made to Love Her",
+          "artist": "Stevie Wonder",
+          "youtubeId": "r9MJzZn5TrU",
+          "videoTitle": "I Was Made To Love Her",
+          "channel": "Stevie Wonder",
+          "embeddable": true
+        },
+        {
+          "rank": 15,
+          "title": "Come Back When You Grow Up",
+          "artist": "Bobby Vee and the Strangers",
+          "youtubeId": "L_5CUDCNTTA",
+          "videoTitle": "Come Back When You Grow Up (Remastered)",
+          "channel": "Bobby Vee - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 16,
+          "title": "Kind of a Drag",
+          "artist": "The Buckinghams",
+          "youtubeId": "387Jb560xqA",
+          "videoTitle": "Kind of a Drag",
+          "channel": "The Buckinghams - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 17,
+          "title": "Sweet Soul Music",
+          "artist": "Arthur Conley",
+          "youtubeId": "nm8LH3bHClw",
+          "videoTitle": "Sweet Soul Music",
+          "channel": "Arthur Conley - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 18,
+          "title": "Expressway to Your Heart",
+          "artist": "The Soul Survivors",
+          "youtubeId": "dMTlQeth_WQ",
+          "videoTitle": "Expressway (To Your Heart)",
+          "channel": "The Soul Survivors",
+          "embeddable": true
+        },
+        {
+          "rank": 19,
+          "title": "Soul Man",
+          "artist": "Sam & Dave",
+          "youtubeId": "S_OX2HwWy-o",
+          "videoTitle": "Sam & Dave - Soul Man (Official Audio)",
+          "channel": "RHINO",
+          "embeddable": true
+        },
+        {
+          "rank": 20,
+          "title": "Never My Love",
+          "artist": "The Association",
+          "youtubeId": "ixfu_BA9-9s",
+          "videoTitle": "Never My Love (Remastered Version)",
+          "channel": "The Association - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 21,
+          "title": "Apples, Peaches, Pumpkin Pie",
+          "artist": "Jay & the Techniques",
+          "youtubeId": "jEPSrdA8kbY",
+          "videoTitle": "Apples, Peaches, Pumpkin Pie",
+          "channel": "Jay & The Techniques - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 22,
+          "title": "Come On Down to My Boat",
+          "artist": "Every Mother’s Son",
+          "youtubeId": "gYiYVlrHGkU",
+          "videoTitle": "Come On Down To My Boat",
+          "channel": "Every Mother's Son - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 23,
+          "title": "Incense and Peppermints",
+          "artist": "Strawberry Alarm Clock",
+          "youtubeId": "idJzMSKaHaw",
+          "videoTitle": "Incense And Peppermints",
+          "channel": "Strawberry Alarm Clock - Topic",
+          "embeddable": true
+        },
+        {
+          "rank": 24,
+          "title": "Ruby Tuesday",
+          "artist": "The Rolling Stones",
+          "youtubeId": "mAyj9q2quYc",
+          "videoTitle": "Ruby Tuesday",
+          "channel": "The Rolling Stones",
+          "embeddable": true
+        },
+        {
+          "rank": 25,
+          "title": "It Must Be Him",
+          "artist": "Vikki Carr",
+          "youtubeId": "Xx-mH4hCUR0",
+          "videoTitle": "It Must Be Him",
+          "channel": "Vikki Carr - Topic",
+          "embeddable": true
+        }
+      ],
+      "songsMeta": {
+        "heading": "Top 25 Songs",
+        "note": "Billboard’s Year-End Hot 100 singles of 1967 (Billboard, December 30, 1967), top 25, as listed on Wikipedia. The top five are shown as full cards; 6–25 follow in a tighter list. These are the original recordings, so every clip is audio only: album or single artwork, a still photo, or lyrics on screen. Most are on the artists’ own channels, record-label channels (RHINO) or YouTube’s auto-generated artist “Topic” channels. The Lulu “To Sir with Love” and Aretha Franklin “Respect” clips are lyric videos. The Lulu clip is posted by Phoenix Music International Ltd, a label channel whose official status for this recording could not be confirmed.",
+        "sources": [
+          {
+            "label": "Wikipedia: Billboard Year-End Hot 100 singles of 1967",
+            "url": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1967"
+          }
+        ]
+      },
+      "movies": {
+        "ranked": true,
+        "heading": "Top 5 Movies",
+        "note": "Ranked by domestic (US and Canada) theatrical rentals for films released in 1967, per Wikipedia's '1967 in film' table (which cites Joel Finler, The Hollywood Story, pp. 358–359). Rentals are the studios' share of box office, so they run lower than gross. Valley of the Dolls has no trailer on an official studio channel that we could find; its clip is from a channel named Movie Trailers.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1967 in film",
+            "url": "https://en.wikipedia.org/wiki/1967_in_film"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Graduate",
+            "date": "$43.1M in rentals",
+            "caption": "Dustin Hoffman as a disillusioned college graduate torn between Anne Bancroft and Katharine Ross. Studiocanal’s promo trailer for the film’s 4K UHD release, not the 1967 theatrical trailer.",
+            "youtubeId": "KVNFaxJspMQ",
+            "videoTitle": "THE GRADUATE - Official Trailer restored in 4K -  Directed by Mike Nichols & Starring Dustin Hoffman",
+            "channel": "StudiocanalUK",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Guess Who’s Coming to Dinner",
+            "date": "$25.5M in rentals",
+            "caption": "Spencer Tracy, Katharine Hepburn and Sidney Poitier. Official trailer from Sony Pictures’ home-entertainment channel (Columbia Pictures released the film).",
+            "youtubeId": "Rg1pnX3nYc8",
+            "videoTitle": "GUESS WHO'S COMING TO DINNER (1967) – Official Trailer",
+            "channel": "Sony Pics at Home",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "Bonnie and Clyde",
+            "date": "$22.0M in rentals",
+            "caption": "Warren Beatty and Faye Dunaway as the Depression-era outlaws. Trailer posted by Warner Bros. Rewind, Warner’s classic-film channel.",
+            "youtubeId": "wHduyf4ytvs",
+            "videoTitle": "Bonnie and Clyde",
+            "channel": "Warner Bros. Rewind",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "The Dirty Dozen",
+            "date": "$20.1M in rentals",
+            "caption": "Lee Marvin leads twelve convicts on a World War II suicide mission. Original theatrical trailer, posted by Warner Bros. Rewind.",
+            "youtubeId": "wjx6alZZkmI",
+            "videoTitle": "The Dirty Dozen - Original Theatrical Trailer",
+            "channel": "Warner Bros. Rewind",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "Valley of the Dolls",
+            "date": "$20.0M in rentals",
+            "caption": "Barbara Parkins, Patty Duke and Sharon Tate in the Hollywood melodrama. The trailer is posted by a channel named Movie Trailers, not an official studio channel.",
+            "youtubeId": "A29OQcCgXu4",
+            "videoTitle": "Valley of the Dolls (1967) Trailer | Barbara Parkins, Patty Duke, Paul Burke, Sharon Tate Movie",
+            "channel": "Movie Trailers",
+            "embeddable": true
+          }
+        ]
+      },
+      "tv": {
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 1967 and became famous later, listed in no ranking order. No show appears under more than one year. The Smothers Brothers clip is from the show’s own channel (the card plays the first 150 seconds of its highlights from the February 5, 1967 premiere). The Carol Burnett Show clip is the first episode, posted by Shout! Studios, a channel promoting the series’ DVD release whose official status could not be confirmed (the card plays the first 150 seconds). The Spider-Man and Ironside openings are fan uploads.",
+        "sources": [
+          {
+            "label": "Wikipedia: 1967 in American television",
+            "url": "https://en.wikipedia.org/wiki/1967_in_American_television"
+          },
+          {
+            "label": "Wikipedia: The Smothers Brothers Comedy Hour",
+            "url": "https://en.wikipedia.org/wiki/The_Smothers_Brothers_Comedy_Hour"
+          },
+          {
+            "label": "Wikipedia: The Carol Burnett Show",
+            "url": "https://en.wikipedia.org/wiki/The_Carol_Burnett_Show"
+          },
+          {
+            "label": "Wikipedia: Spider-Man (1967 TV series)",
+            "url": "https://en.wikipedia.org/wiki/Spider-Man_(1967_TV_series)"
+          },
+          {
+            "label": "Wikipedia: Ironside (1967 TV series)",
+            "url": "https://en.wikipedia.org/wiki/Ironside_(1967_TV_series)"
+          }
+        ],
+        "items": [
+          {
+            "title": "The Smothers Brothers Comedy Hour",
+            "date": "CBS · premiered February 5, 1967",
+            "caption": "The satirical variety show that pushed TV comedy into politics and clashed with network censors. Highlights from the first episode, posted by the Smothers Brothers’ own channel; the card plays the first 150 seconds.",
+            "youtubeId": "wfFrKkytx8I",
+            "videoTitle": "Highlights From The Very First Episode Of The Smothers Brothers Comedy Hour | February 5, 1967",
+            "channel": "The Smothers Brothers",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "title": "The Carol Burnett Show",
+            "date": "CBS · premiered September 11, 1967",
+            "caption": "The sketch-comedy variety show that ran 279 episodes through 1978. Season 1, episode 1 (guest Jim Nabors, who returned for every season premiere), as posted by Shout! Studios; the card plays the first 150 seconds.",
+            "youtubeId": "3h5ANpwk_HA",
+            "videoTitle": "The Carol Burnett Show: Season 1 Episode 1 - Jim Nabors | Full Episode",
+            "channel": "Shout! Studios",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "title": "Spider-Man",
+            "date": "ABC · premiered September 9, 1967",
+            "caption": "The first TV series based on the Spider-Man comics, whose theme song became a pop-culture standard. The original opening and closing, posted by a fan channel (Video LB).",
+            "youtubeId": "e27-bLAKTiM",
+            "videoTitle": "SPIDER-MAN (The Spider-Man) - Opening & Closing Theme (1967) - HD 1080p",
+            "channel": "Video LB",
+            "embeddable": true
+          },
+          {
+            "title": "Ironside",
+            "date": "NBC · premiered September 14, 1967",
+            "caption": "Raymond Burr as a wheelchair-using San Francisco chief of detectives, with Quincy Jones’s synthesizer-based theme. The opening and closing, posted by a fan channel (TeeVees Greatest).",
+            "youtubeId": "2KE-Ze-VPeE",
+            "videoTitle": "Ironside 1967 - 1975 Opening and Closing Theme",
+            "channel": "TeeVees Greatest",
+            "embeddable": true
+          }
+        ]
+      },
+      "fashion": {
+        "ranked": true,
+        "heading": "Fads, Fashion, Theatre",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1967, not by an official ranking. Theatre comes last: three stage hits, the Tony Award winner for Best Musical (Cabaret), a Best Musical nominee whose star won the Tony (I Do! I Do!), and the off-Broadway hit You’re a Good Man, Charlie Brown, which opened March 7, 1967.",
+        "sources": [
+          {
+            "label": "Wikipedia: Summer of Love",
+            "url": "https://en.wikipedia.org/wiki/Summer_of_Love"
+          },
+          {
+            "label": "Wikipedia: Paper clothing",
+            "url": "https://en.wikipedia.org/wiki/Paper_clothing"
+          },
+          {
+            "label": "Wikipedia: Miniskirt",
+            "url": "https://en.wikipedia.org/wiki/Miniskirt"
+          },
+          {
+            "label": "Wikipedia: Twiggy",
+            "url": "https://en.wikipedia.org/wiki/Twiggy"
+          },
+          {
+            "label": "Wikipedia: 21st Tony Awards",
+            "url": "https://en.wikipedia.org/wiki/21st_Tony_Awards"
+          },
+          {
+            "label": "Wikipedia: You’re a Good Man, Charlie Brown",
+            "url": "https://en.wikipedia.org/wiki/You%27re_a_Good_Man,_Charlie_Brown"
+          }
+        ],
+        "items": [
+          {
+            "group": "fads",
+            "groupHeading": "Fads",
+            "groupNote": "Ranked by cultural reach in 1967. The Summer of Love was the year’s defining youth-culture phenomenon; paper dresses were its most talked-about wearable craze.",
+            "category": "Fad",
+            "rank": 1,
+            "title": "The Summer of Love",
+            "date": "Summer 1967",
+            "caption": "As many as 100,000 young people converged on San Francisco’s Haight-Ashbury district in the summer of 1967. This is chapter 1 of PBS American Experience’s documentary Summer of Love (a 2007 film, not 1967 newsreel footage); the card plays the first 100 seconds.",
+            "youtubeId": "B2ZExRNT0GU",
+            "videoTitle": "Chapter 1 | Summer of Love | American Experience | PBS",
+            "channel": "American Experience | PBS",
+            "embeddable": true,
+            "start": 0,
+            "end": 100
+          },
+          {
+            "group": "fads",
+            "category": "Fad",
+            "rank": 2,
+            "title": "Paper dresses",
+            "date": "1966–67",
+            "caption": "A 1966 Scott Paper promotion escalated into a craze for disposable paper dresses that lasted until 1969. A British Pathé film from 1967 shows an air hostess modelling a colourful paper dress beside a VC10 airliner; the card plays the first 100 seconds.",
+            "youtubeId": "h2XkQfmjRVE",
+            "videoTitle": "BOAC Paper Dresses (1967)",
+            "channel": "British Pathé",
+            "embeddable": true,
+            "start": 0,
+            "end": 100
+          },
+          {
+            "group": "fashion",
+            "groupHeading": "Fashion",
+            "groupNote": "Ranked by how widely each look defined 1967, not by an official list. Both were well documented that year.",
+            "category": "Fashion",
+            "rank": 1,
+            "title": "The miniskirt",
+            "date": "1967",
+            "caption": "Hemlines rose through the mid-1960s and the mini became the decade’s signature look. An AP Archive newsreel dated September 8, 1967: French models visit Moscow for a mini-skirt fashion show; the card plays the first 100 seconds.",
+            "youtubeId": "PJ1Gj2tjqBU",
+            "videoTitle": "SYND 8 9 67 FRENCH MODELS TO SHOW MINISKIRTS IN MOSCOW",
+            "channel": "AP Archive",
+            "embeddable": true,
+            "start": 0,
+            "end": 100
+          },
+          {
+            "group": "fashion",
+            "category": "Fashion",
+            "rank": 2,
+            "title": "Twiggy",
+            "date": "1966–67",
+            "caption": "The 16-year-old London model whose short hair and thin frame made her one of the first international supermodels; she launched “Twiggy Dresses” in 1967. An AP Archive newsreel from London dated June 6, 1967.",
+            "youtubeId": "osWZzdojjG8",
+            "videoTitle": "Twiggy shows new fashions",
+            "channel": "AP Archive",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "groupHeading": "Theatre",
+            "groupNote": "Three 1967 stage hits: the winner of the 1967 Tony Award for Best Musical, presented at the 21st Tony Awards on March 26, 1967; I Do! I Do!, a Best Musical nominee whose star Robert Preston won the Tony for Best Actor in a Musical; and the off-Broadway hit You’re a Good Man, Charlie Brown, which was not Tony-eligible as an off-Broadway show. The Homecoming won the 1967 Tony for Best Play.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: 21st Tony Awards",
+                "url": "https://en.wikipedia.org/wiki/21st_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: Cabaret (musical)",
+                "url": "https://en.wikipedia.org/wiki/Cabaret_(musical)"
+              },
+              {
+                "label": "Wikipedia: I Do! I Do! (musical)",
+                "url": "https://en.wikipedia.org/wiki/I_Do!_I_Do!_(musical)"
+              },
+              {
+                "label": "Wikipedia: You’re a Good Man, Charlie Brown",
+                "url": "https://en.wikipedia.org/wiki/You%27re_a_Good_Man,_Charlie_Brown"
+              }
+            ],
+            "category": "Theatre",
+            "rank": 1,
+            "title": "Cabaret",
+            "date": "Tony Award for Best Musical · March 26, 1967",
+            "caption": "Joel Grey and the original Broadway company open the show with “Willkommen” at the 1967 Tony Awards, where Cabaret won eight Tonys including Best Musical. It opened on Broadway on November 20, 1966. A clip posted by a fan channel (Broadway Barfly Show Clips).",
+            "youtubeId": "494I3YvsLX0",
+            "videoTitle": "Willkommen from CABARET 🎵  (Joel Grey and cast, 1967 Tonys)",
+            "channel": "Broadway Barfly Show Clips",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 2,
+            "title": "I Do! I Do!",
+            "date": "1967 Tony nominee for Best Musical · opened Broadway December 5, 1966",
+            "caption": "Mary Martin and Robert Preston perform “Nobody’s Perfect” at the 1967 Tony Awards. Preston won the Tony for Best Actor in a Musical; the show ran 560 performances. A clip posted by a fan channel (Matt Hagmeier Curtis); the card plays the first 150 seconds.",
+            "youtubeId": "NZpEdWV5Yhc",
+            "videoTitle": "I Do! I Do! | 1967 Tony Awards",
+            "channel": "Matt Hagmeier Curtis",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "You’re a Good Man, Charlie Brown",
+            "date": "Off-Broadway hit · opened March 7, 1967",
+            "caption": "The Peanuts musical opened off-Broadway at Theatre 80 on March 7, 1967, with Gary Burghoff as Charlie Brown. The original off-Broadway cast recording, posted on the artist “Topic” channel for cast member Bob Balaban. Audio only.",
+            "youtubeId": "3Rd87Cc0Qa0",
+            "videoTitle": "You're A Good Man, Charlie Brown (Remastered)",
+            "channel": "Bob Balaban - Topic",
+            "embeddable": true
+          }
+        ]
+      },
+      "headlines": {
+        "heading": "Headlines of 1967",
+        "ranked": true,
+        "note": "Items are numbered 1–6 so the list is easy to scan. We could not find a 1967 year-end wire-service (AP or UPI) editors’ poll in a source we could open, so, unlike other years, the first three are not poll results: they are three of the year’s most prominent news events, chosen by us from the sources cited and listed in date order. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth news rankings. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
+        "sources": [
+          {
+            "label": "Wikipedia: Six-Day War, June 5–10, 1967",
+            "url": "https://en.wikipedia.org/wiki/Six-Day_War"
+          },
+          {
+            "label": "Wikipedia: 1967 Detroit riot, July 23–28, 1967",
+            "url": "https://en.wikipedia.org/wiki/1967_Detroit_riot"
+          },
+          {
+            "label": "Wikipedia: March on the Pentagon, Oct 21, 1967",
+            "url": "https://en.wikipedia.org/wiki/March_on_the_Pentagon"
+          },
+          {
+            "label": "Wikipedia: Automated teller machine (Barclays, Enfield, June 27, 1967)",
+            "url": "https://en.wikipedia.org/wiki/Automated_teller_machine"
+          },
+          {
+            "label": "Wikipedia: Concorde (prototype presented December 1967)",
+            "url": "https://en.wikipedia.org/wiki/Concorde"
+          },
+          {
+            "label": "Wikipedia: Super Bowl I, Jan 15, 1967",
+            "url": "https://en.wikipedia.org/wiki/Super_Bowl_I"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "category": "News",
+            "title": "The Six-Day War",
+            "date": "June 5–10, 1967",
+            "caption": "Israel launched a pre-emptive air attack on Egypt on June 5; Jordan, Syria and Iraq joined, and within six days Israel held the Sinai, Gaza, the West Bank, East Jerusalem and the Golan Heights. British Movietone’s “Today in History” newsreel marking the war’s start, with footage of Israel’s sweep across the Sinai.",
+            "youtubeId": "qzhQae2zNQQ",
+            "videoTitle": "The Six-Day War Begins - 1967 | Today in History | 5 June 16",
+            "channel": "British Movietone",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "category": "News",
+            "title": "The Detroit riot",
+            "date": "July 23–28, 1967",
+            "caption": "The bloodiest of the urban riots of the “long, hot summer of 1967” began on Detroit’s 12th Street; Michigan’s governor called in the National Guard and President Johnson sent in Army paratroopers. British Movietone’s newsreel, which also covers the disorder in Harlem.",
+            "youtubeId": "ksIg21SWrrM",
+            "videoTitle": "Detroit Riots - 1967 | Movietone Moment | 23 July 2021",
+            "channel": "British Movietone",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "category": "News",
+            "title": "The March on the Pentagon",
+            "date": "October 21, 1967",
+            "caption": "More than 100,000 protesters rallied at the Lincoln Memorial against the Vietnam War, and about 50,000 marched across the Potomac to the Pentagon, where they faced soldiers guarding the building. A Universal Newsreel dated October 24, 1967, re-posted by the Public Domain Archive channel; the card plays the first 60 seconds, before the reel moves to an unrelated item.",
+            "youtubeId": "6KwPzVafZ18",
+            "videoTitle": "Anti-War Demonstrators Storm Pentagon, 1967/10/24",
+            "channel": "Public Domain Archive",
+            "embeddable": true,
+            "start": 0,
+            "end": 60
+          },
+          {
+            "category": "Invention 1",
+            "title": "The first cash machine (ATM) goes into service",
+            "date": "June 27, 1967",
+            "caption": "A cash machine devised by John Shepherd-Barron was installed at Barclays Bank in Enfield, north London, and is generally considered the world’s first ATM. There is no official “invention of the year” ranking for 1967; this is chosen as the year’s most consequential everyday technology milestone. The clip is BBC London’s report for the machine’s 50th anniversary in 2017, not 1967 footage.",
+            "youtubeId": "x9mwgKMrZ1U",
+            "videoTitle": "The world's first ATM – BBC London News",
+            "channel": "BBC London",
+            "embeddable": true,
+            "rank": 4
+          },
+          {
+            "category": "Invention 2",
+            "title": "Concorde, the supersonic airliner, is unveiled",
+            "date": "December 1967",
+            "caption": "The French prototype, Concorde 001, was presented at the Sud Aviation factory in Toulouse in December 1967, ahead of its first flight in 1969. There is no official invention ranking for 1967; this is chosen as the year’s most visible aviation milestone. British Movietone / AP newsreel dated December 14, 1967, in colour.",
+            "youtubeId": "Pn0PJc-v510",
+            "videoTitle": "CONCORDE ROLL OUT  (COLOUR)",
+            "channel": "British Movietone",
+            "embeddable": true,
+            "rank": 5
+          },
+          {
+            "category": "Sports",
+            "title": "Super Bowl I: Packers beat Chiefs",
+            "date": "January 15, 1967",
+            "caption": "The first AFL–NFL World Championship Game, at the Los Angeles Memorial Coliseum: the NFL’s Green Bay Packers beat the AFL’s Kansas City Chiefs 35–10, and Bart Starr was named MVP. This clip of the telecast and NFL Films footage is a fan upload (TG Classic Sports); the NFL’s own channel blocks embedding.",
+            "youtubeId": "V4Brr3SJxXw",
+            "videoTitle": "1967 | The First Super Bowl Telecast | NFL Films | 1-15-1967",
+            "channel": "TG Classic Sports",
+            "embeddable": true,
+            "rank": 6
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "The first human heart transplant",
+            "date": "December 3, 1967",
+            "caption": "Dr. Christiaan Barnard and his team at Groote Schuur Hospital in Cape Town, South Africa, performed the world’s first human-to-human heart transplant on Louis Washkansky, using the heart of 25-year-old Denise Darvall, who had been fatally injured in a road accident. Washkansky survived 18 days and died of pneumonia on December 21, 1967.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1967: the first human heart transplant, performed in Cape Town on December 3, 1967.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: Christiaan Barnard",
+                "url": "https://en.wikipedia.org/wiki/Christiaan_Barnard"
+              },
+              {
+                "label": "Wikipedia: Louis Washkansky",
+                "url": "https://en.wikipedia.org/wiki/Louis_Washkansky"
+              },
+              {
+                "label": "HISTORY: First human heart transplant, Dec 3, 1967",
+                "url": "https://www.history.com/this-day-in-history/december-3/first-human-heart-transplant"
+              }
+            ]
+          }
+        ]
+      },
+      "prices": {
+        "heading": "What things cost",
+        "badge": "1967",
+        "note": "1967 U.S. prices, in that year's dollars and in Oct 2026 dollars (CPI-U).",
+        "cpi": {
+          "seriesId": "CUUR0000SA0",
+          "seriesName": "CPI-U, U.S. city average, all items, not seasonally adjusted",
+          "baseYear": 1967,
+          "baseLabel": "1967 annual average",
+          "baseValue": 33.4,
+          "latestYear": 2026,
+          "latestPeriod": "M10",
+          "latestLabel": "October 2026",
+          "latestValue": 337.511,
+          "adjustedIn": "Oct 2026 dollars",
+          "fetched": "December 8, 2026",
+          "source": "U.S. Bureau of Labor Statistics, CPI-U (CUUR0000SA0), Public Data API; October 2026 value also published in the CPI release (USDL-26-1685).",
+          "sourceUrl": "https://www.bls.gov/news.release/cpi.nr0.htm",
+          "apiUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+          "footnote": "Prices are adjusted with the official unadjusted CPI-U: 1967 annual average 33.4, October 2026 337.511, a 10.105× multiplier (BLS). The November 2026 CPI is due December 10, 2026."
+        },
+        "items": [
+          {
+            "id": "car",
+            "name": "New car",
+            "unit": "avg. new-car spend",
+            "icon": "car",
+            "priceThen": 3215,
+            "displayThen": "$3,215",
+            "note": "What buyers actually spent, not quality-adjusted. 1967 is the first year of the series.",
+            "source": "U.S. Bureau of Economic Analysis, NIPA Underlying Detail Table 7.2.5S, as compiled by True Driving Cost (updated September 26, 2026); the same 1967 figure appears in the AxleGeeks BEA series.",
+            "sourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time",
+            "sourceUrl2": "https://www.ihavenet.com/Auto/Cost-Of-a-Car-Since-1967.html",
+            "todayActual": 34101,
+            "todayDisplay": "$34,101",
+            "todayLabel": "Jan–July 2026 avg.",
+            "todaySourceUrl": "https://truedrivingcost.com/articles/average-new-car-price-over-time"
+          },
+          {
+            "id": "house",
+            "name": "New house",
+            "unit": "median, new homes sold",
+            "icon": "house",
+            "priceThen": 22700,
+            "displayThen": "$22,700",
+            "note": null,
+            "source": "U.S. Census Bureau, Median and Average Sales Prices of New Homes Sold in the United States, annual data (1967 median $22,700; the average was $24,600); also FRED series MSPNHSUSA.",
+            "sourceUrl": "https://www2.census.gov/programs-surveys/nrs/tables/time-series/historical-nrs/uspriceann.pdf",
+            "sourceUrl2": "https://fred.stlouisfed.org/series/MSPNHSUSA",
+            "todayActual": 417400,
+            "todayDisplay": "$417,400",
+            "todayLabel": "2025 median",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/MSPNHSUSA"
+          },
+          {
+            "id": "milk",
+            "name": "Gallon of milk",
+            "unit": "from 51.6¢ per ½ gal, in stores",
+            "icon": "milk",
+            "priceThen": 1.032,
+            "displayThen": "$1.03",
+            "note": null,
+            "derived": null,
+            "source": "USDA ERS, Marketing and Transportation Situation, February 1968 (MTS-168), Table 19 (annual 1967): fresh milk sold in stores, 51.6¢ per half-gallon. Gallon equivalent is 2 × 51.6¢ = $1.032.",
+            "sourceUrl": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/6h440w733/vx021j552/MTS-02-28-1968.pdf",
+            "todayActual": 4.101,
+            "todayDisplay": "$4.10",
+            "todayLabel": "Oct 2026, per gal",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000709112"
+          },
+          {
+            "id": "gas",
+            "name": "Gallon of gas",
+            "unit": "leaded regular",
+            "icon": "gas",
+            "priceThen": 0.332,
+            "displayThen": "33.2¢",
+            "note": null,
+            "source": "U.S. Energy Information Administration, Monthly Energy Review Table 9.4, series RLUCUUS, annual 1967, leaded regular including taxes.",
+            "sourceUrl": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.04",
+            "sourceUrl2": "https://www.eia.gov/totalenergy/data/monthly/",
+            "todayActual": 4.608,
+            "todayDisplay": "$4.61",
+            "todayLabel": "Oct 2026, unleaded regular",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU00007471A"
+          },
+          {
+            "id": "bread",
+            "name": "Loaf of bread",
+            "unit": "white, per lb",
+            "icon": "bread",
+            "priceThen": 0.222,
+            "displayThen": "22.2¢",
+            "note": null,
+            "source": "BLS via Historical Statistics of the United States, Colonial Times to 1970, series E 188 (white pan bread, per pound). USDA MTS-168 (February 1968) Table 19 also lists 22.2¢/lb for 1967.",
+            "sourceUrl": "https://www2.census.gov/prod2/statcomp/documents/CT1970p1-06.pdf",
+            "sourceUrl2": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/6h440w733/vx021j552/MTS-02-28-1968.pdf",
+            "todayActual": 1.861,
+            "todayDisplay": "$1.86",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000702111"
+          },
+          {
+            "id": "chicken",
+            "name": "Whole chicken",
+            "unit": "frying, per lb",
+            "icon": "chicken",
+            "priceThen": 0.381,
+            "displayThen": "38.1¢",
+            "note": null,
+            "source": "USDA ERS, Marketing and Transportation Situation, February 1968 (MTS-168), Table 19 (annual 1967): frying chickens, ready-to-cook, 38.1¢ per pound.",
+            "sourceUrl": "https://esmis.nal.usda.gov/sites/default/release-files/sq87bt605/6h440w733/vx021j552/MTS-02-28-1968.pdf",
+            "todayActual": 2.026,
+            "todayDisplay": "$2.03",
+            "todayLabel": "Oct 2026, per lb",
+            "todaySourceUrl": "https://fred.stlouisfed.org/series/APU0000706111"
+          },
+          {
+            "id": "tickets",
+            "name": "Movie ticket",
+            "unit": "U.S. average",
+            "icon": "ticket",
+            "priceThen": 1.22,
+            "displayThen": "$1.22",
+            "note": "NATO figure.",
+            "source": "National Association of Theatre Owners (now Cinema United), Annual Average U.S. Ticket Price, archived February 17, 2024: the table lists 1967 at $1.22.",
+            "sourceUrl": "https://web.archive.org/web/20240217075334/https://www.natoonline.org/data/ticket-price/"
+          },
+          {
+            "id": "airfare",
+            "name": "LA–NY flight",
+            "unit": "one-way jet coach fare",
+            "icon": "plane",
+            "priceThen": null,
+            "displayThen": null,
+            "note": "No dated 1967 coach fare found in an accessible source.",
+            "source": "No single, dated one-way New York–Los Angeles coach fare for 1967 was found in a source we could open (the New York Times archive could not be opened). Fares we did find: $152.36 including tax in 1964 (TIME) and $145 for most of 1969 (CAB).",
+            "missing": true
+          },
+          {
+            "id": "wage",
+            "name": "Average wage",
+            "unit": "SSA National Average Wage Index, per worker",
+            "icon": "wage",
+            "note": "About $100.26 a week, or $2.51 an hour on a 40-hour week (the annual figure ÷ 52 and ÷ 2,080). The index is an average per worker, not a scheduled weekly or hourly wage.",
+            "source": "Social Security Administration, National Average Wage Index: 1967, $5,213.44. The same series for 2025 is $72,800.33.",
+            "sourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "sourceUrl2": "https://www.ssa.gov/oact/cola/awiseries.html",
+            "todayActual": 72800.33,
+            "todayDisplay": "$72,800",
+            "todayLabel": "2025 average, SSA",
+            "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
+            "priceThen": 5213.44,
+            "displayThen": "$5,213"
           }
         ]
       }
