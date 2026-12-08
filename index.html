@@ -264,6 +264,7 @@
       box-shadow: var(--shadow);
       transition: border-color 0.2s, box-shadow 0.2s;
     }
+    .song.no-media { grid-template-columns: 72px 1fr; }
     .song.is-playing {
       border-color: rgba(227, 179, 79, 0.7);
       box-shadow: 0 0 0 1px rgba(227, 179, 79, 0.35), var(--shadow);
@@ -646,6 +647,7 @@
     .cat-badge.invention,
     .cat-badge.invention-1,
     .cat-badge.invention-2 { color: #efe8ff; background: rgba(126, 58, 180, 0.55); border: 1px solid rgba(200,160,255,0.35); }
+    .cat-badge.medicine { color: #e6fbf6; background: rgba(20, 128, 112, 0.55); border: 1px solid rgba(110,215,195,0.4); }
     .cat-badge.sports { color: #e8f6ee; background: rgba(36, 120, 72, 0.55); border: 1px solid rgba(120,200,150,0.35); }
     .cat-badge.fad { color: #fff4ea; background: rgba(180, 80, 40, 0.6); border: 1px solid rgba(230,160,110,0.4); }
     .cat-badge.fashion { color: #eaf6ff; background: rgba(40, 90, 140, 0.55); border: 1px solid rgba(140,190,230,0.35); }
@@ -895,6 +897,7 @@
         gap: 10px 12px;
         padding: 12px;
       }
+      .song.no-media { grid-template-columns: 52px 1fr; grid-template-areas: "rank meta"; }
       .rank { grid-area: rank; font-size: 48px; }
       .media { grid-area: media; }
       .meta { grid-area: meta; padding-right: 0; }
@@ -1050,6 +1053,7 @@
 
     // item: { title, youtubeId?, start?, end?, embeddable?, videoTitle?, image? }
     function mediaHtml(item, key) {
+      if (item.noMedia) return "";
       if (item.noClip) {
         const label = escapeHtml(item.searchLabel || "Search YouTube");
         const href = escapeHtml(item.searchUrl || "#");
@@ -1210,8 +1214,6 @@
       let rankCell;
       if (item.rank) {
         rankCell = `<div class="rank" aria-label="Rank ${item.rank}">${padRank(item.rank)}</div>`;
-      } else if (ranked) {
-        rankCell = `<div class="rank" aria-label="Rank ${item.rank}">${padRank(item.rank)}</div>`;
       } else {
         rankCell = `<div class="rank dot" aria-hidden="true">✦</div>`;
       }
@@ -1220,7 +1222,7 @@
         : "";
       const playing = state.playingKey === key;
       const canPlay = !!(isSong && item.youtubeId && item.embeddable !== false && !item.noClip);
-      return `<article class="song${compact ? " compact" : ""}${playing ? " is-playing" : ""}${canPlay ? " can-play" : ""}"${key ? ` data-song-key="${escapeHtml(key)}"${playing ? ' id="playing-song"' : ""}` : ""}>
+      return `<article class="song${compact ? " compact" : ""}${item.noMedia ? " no-media" : ""}${playing ? " is-playing" : ""}${canPlay ? " can-play" : ""}"${key ? ` data-song-key="${escapeHtml(key)}"${playing ? ' id="playing-song"' : ""}` : ""}>
         ${rankCell}
         ${mediaHtml(item, key)}
         <div class="meta">
@@ -1358,6 +1360,8 @@
         const movieNotes = [];
         if (movies) movieNotes.push({ label: "Movies", note: movies.note, sources: movies.sources });
         if (tv) movieNotes.push({ label: tv.noteLabel || "TV", note: tv.note, sources: tv.sources });
+        if (movies) movieNotes.push(...groupNoteParts(movies));
+        if (tv) movieNotes.push(...groupNoteParts(tv));
         html += notesBlock(movieNotes);
         list.innerHTML = html;
         return;

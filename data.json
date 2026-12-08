@@ -1,6 +1,6 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years; for 1957, Billboard's year-end top 50 singles, ranked by retail sales); for 1933 and 1943, before Billboard year-end charts, Wikipedia's 'Top popular recordings' lists compiled from Joel Whitburn's Pop Memories (24 recordings for 1933; 25 for 1943, scored from Billboard's weekly Best Selling Retail Records chart). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP year-end poll in the Britannica Book of the Year for 1943, AP survey of news executives for 1992, AP members' survey for 2002, the wire-service top-ten lists reported in Editor & Publisher for 1957 (only the top two agreed) and AP's poll of editors and news directors for 2012), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1943, 1957, 1962 and 1964, domestic gross for 1979 and 2002; for 1985, 1992, 2002 and 2012, from Box Office Mojo). TV: Nielsen season ratings for the season that began that fall; for 1933 and 1943, radio stands in for TV (Crossley ratings for 1933, C.E. Hooper ratings for the 1943–44 season). Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: award-winning or very popular stage hits of that year. Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1943 17.3, 1957 28.1, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 1985 107.6, 1992 140.3, 2002 179.9, 2012 229.594; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933 and 1943, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States, Series D 722). \"Not found\" where no reliable figure exists. Every YouTube ID verified with YouTube oEmbed, playableInEmbed and an audio-level check.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years; for 1957, Billboard's year-end top 50 singles, ranked by retail sales); for 1933 and 1943, before Billboard year-end charts, Wikipedia's 'Top popular recordings' lists compiled from Joel Whitburn's Pop Memories (24 recordings for 1933; 25 for 1943, scored from Billboard's weekly Best Selling Retail Records chart). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP year-end poll in the Britannica Book of the Year for 1943, AP survey of news executives for 1992, AP members' survey for 2002, the wire-service top-ten lists reported in Editor & Publisher for 1957 (only the top two agreed) and AP's poll of editors and news directors for 2012), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels, followed by one health or medicine breakthrough per year in a Health & Medicine section (dated, with a source, no clip). 1933 also adds King Kong to the movies list as an iconic film outside the rentals ranking. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1943, 1957, 1962 and 1964, domestic gross for 1979 and 2002; for 1985, 1992, 2002 and 2012, from Box Office Mojo). TV: three or four iconic shows per year, chosen from shows that premiered or broke out that year and later became famous, with no show appearing in more than one year (not ranked; 1957 also has an extra card for Gunsmoke, the top-rated show of the 1957–58 season, outside the iconic list; for 1933 and 1943, radio stands in for TV, with Crossley ratings for 1933 and C.E. Hooper ratings for the 1943–44 season shown on the cards). Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: three award-winning or very popular stage hits per year (Broadway, plus the West End for Nymph Errant in 1933 and Les Misérables in 1985). Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1943 17.3, 1957 28.1, 1962 30.2, 1964 31.0, 1969 36.7, 1979 72.6, 1985 107.6, 1992 140.3, 2002 179.9, 2012 229.594; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933 and 1943, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States, Series D 722). \"Not found\" where no reliable figure exists. Every YouTube ID is verified with YouTube oEmbed and playableInEmbed; audio levels were checked on every clip through v19 and, in v20, on the 1933 clips only.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
@@ -301,14 +301,36 @@
             "videoTitle": "Beery saves Fay Wray's Virtue - The Bowery (1933)",
             "channel": "Screen Clips",
             "embeddable": true
+          },
+          {
+            "group": "iconic",
+            "groupHeading": "Also from 1933",
+            "groupNote": "King Kong premiered at Radio City Music Hall in New York on March 2, 1933, per Wikipedia’s ‘1933 in film’, which calls it the year’s masterpiece. It is not among the five films in the domestic-rentals table above, so it is shown here as an iconic 1933 film outside the ranking.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: King Kong (1933 film)",
+                "url": "https://en.wikipedia.org/wiki/King_Kong_(1933_film)"
+              },
+              {
+                "label": "Wikipedia: 1933 in film",
+                "url": "https://en.wikipedia.org/wiki/1933_in_film"
+              }
+            ],
+            "title": "King Kong",
+            "date": "Premiered March 2, 1933",
+            "caption": "Fay Wray and Robert Armstrong in RKO’s giant-ape adventure, directed by Merian C. Cooper and Ernest B. Schoedsack. The trailer posted by Warner Bros. Rewind. It runs 92 seconds, the same length as the trailer Rotten Tomatoes’ classic-trailers channel labels a 1938 re-release trailer, so it may be that re-release version, not a 1933 original.",
+            "youtubeId": "I8P7RzqOU_M",
+            "videoTitle": "King Kong (1933) Trailer",
+            "channel": "Warner Bros. Rewind",
+            "embeddable": true
           }
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 Radio Shows",
+        "ranked": false,
+        "heading": "Iconic Radio Shows",
         "noteLabel": "Radio",
-        "note": "Television did not exist as a mass medium in 1933 (there were no regular broadcasts to the public), so radio takes TV’s place here. Ranked by average Crossley rating for the 1933–34 season (September 1933 to June 1934), from Jim Ramsburg’s Network Radio Ratings, 1932–1953: Eddie Cantor 53.7, Maxwell House Show Boat 44.6, Rudy Vallee 39.8. No 1933–34 Cantor broadcast was available to embed, so his card uses the show’s December 20, 1931 broadcast (the same program and star). The Show Boat clip is from June 15, 1933, the season before. The Vallee clip is from November 30, 1933.",
+        "note": "Television did not exist as a mass medium in 1933 (there were no regular broadcasts to the public), so radio takes TV’s place here. Three picks were the year’s most-listened-to network programs (average Crossley rating for the 1933–34 season, September 1933 to June 1934, from Jim Ramsburg’s Network Radio Ratings, 1932–1953: Eddie Cantor 53.7, Maxwell House Show Boat 44.6, Rudy Vallee 39.8). The fourth is The Lone Ranger, which debuted on WXYZ in Detroit on January 31, 1933, became one of radio’s best-known shows and ran until 1955. No 1933–34 Cantor broadcast was available to embed, so his card uses the show’s December 20, 1931 broadcast (the same program and star). The Show Boat clip is from June 15, 1933, the season before. The Vallee clip is from November 30, 1933. The Lone Ranger clip is not a 1933 recording: it is a later re-enactment of the first script, as the uploader describes it.",
         "sources": [
           {
             "label": "Gold Time Radio: The 1933–34 season (Crossley ratings, from Jim Ramsburg’s Network Radio Ratings, 1932–1953)",
@@ -317,13 +339,20 @@
           {
             "label": "Wikipedia: Maxwell House Show Boat",
             "url": "https://en.wikipedia.org/wiki/Maxwell_House_Show_Boat"
+          },
+          {
+            "label": "Wikipedia: 1933 in radio",
+            "url": "https://en.wikipedia.org/wiki/1933_in_radio"
+          },
+          {
+            "label": "Wikipedia: The Lone Ranger",
+            "url": "https://en.wikipedia.org/wiki/The_Lone_Ranger"
           }
         ],
         "items": [
           {
-            "rank": 1,
             "title": "Eddie Cantor’s Chase & Sanborn Hour",
-            "date": "NBC · Crossley rating 53.7",
+            "date": "NBC · 1933–34 Crossley rating 53.7 (No. 1 that season)",
             "caption": "Comedian Eddie Cantor’s Sunday-night variety hour, the most-listened-to program of the 1933–34 season. The clip is from the show’s December 20, 1931 broadcast (no 1933–34 episode was available to embed); the card plays the first 150 seconds.",
             "youtubeId": "6dOgR66IZjI",
             "videoTitle": "Eddie Cantor – Chase & Sanborn Hour Part 1 (Dec 20, 1931) | Opening & Early Comedy",
@@ -333,9 +362,8 @@
             "end": 150
           },
           {
-            "rank": 2,
             "title": "Maxwell House Show Boat",
-            "date": "NBC · Crossley rating 44.6",
+            "date": "NBC · 1933–34 Crossley rating 44.6 (No. 2)",
             "caption": "Thursday-night variety show set on a Mississippi showboat. In this June 15, 1933 broadcast, from the preceding season, Annette Hanshaw sings “Can’t Help Lovin’ That Man.”",
             "youtubeId": "t24FnjaONXU",
             "videoTitle": "Annette Hanshaw - Can't Help Lovin' That Man (U.S. NBC radio, \"Maxwell House Show Boat\", 1933)",
@@ -343,13 +371,23 @@
             "embeddable": true
           },
           {
-            "rank": 3,
             "title": "Rudy Vallee’s Fleischmann’s Yeast Hour",
-            "date": "NBC · Crossley rating 39.8",
+            "date": "NBC · 1933–34 Crossley rating 39.8 (No. 3)",
             "caption": "Rudy Vallee’s Thursday-night variety hour. An excerpt of the November 30, 1933 broadcast (episode 215), posted by Radio Journeys; the recording has some pops and crackle. The card plays the first 150 seconds.",
             "youtubeId": "vV9-VWKyjkQ",
             "videoTitle": "1933-11-30 NBC Fleischmann's Yeast Hour 215 (Brief Excerpt)",
             "channel": "Radio Journeys",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "title": "The Lone Ranger",
+            "date": "WXYZ Detroit · debuted January 31, 1933",
+            "caption": "The masked Western hero’s radio series, which ran until 1955. This clip is part 1 of 4 of a later re-enactment of the first Lone Ranger script, which the uploader (ArchiveWNED) says was broadcast in 1933; it is not a 1933 recording. The card plays the first 150 seconds.",
+            "youtubeId": "6nlB99fX7z8",
+            "videoTitle": "First Lone Ranger! 1 of 4",
+            "channel": "ArchiveWNED",
             "embeddable": true,
             "start": 0,
             "end": 150
@@ -359,7 +397,7 @@
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1933, not by an official ranking. The Tony Awards did not exist until 1947, so theatre picks are two of the year’s big Broadway openings. Theatre clips are 1933 recordings of songs from the shows, so they are audio only.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1933, not by an official ranking. The Tony Awards did not exist until 1947, so theatre picks are three of the year’s big openings (two on Broadway and one in London’s West End, Nymph Errant). Theatre clips are 1933 recordings of songs from the shows, so they are audio only.",
         "sources": [
           {
             "label": "Wikipedia: Sally Rand",
@@ -438,7 +476,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "Two of the biggest Broadway openings of fall 1933. There were no Tony Awards yet.",
+            "groupNote": "Two of the biggest Broadway openings of fall 1933, plus a West End opening: Nymph Errant, Cole Porter’s musical with Gertrude Lawrence, which opened at the Adelphi Theatre on October 6, 1933. There were no Tony Awards yet.",
             "groupSources": [
               {
                 "label": "Wikipedia: As Thousands Cheer",
@@ -447,6 +485,10 @@
               {
                 "label": "Wikipedia: Roberta (musical)",
                 "url": "https://en.wikipedia.org/wiki/Roberta_(musical)"
+              },
+              {
+                "label": "Wikipedia: Nymph Errant",
+                "url": "https://en.wikipedia.org/wiki/Nymph_Errant"
               }
             ],
             "category": "Theatre",
@@ -470,13 +512,25 @@
             "videoTitle": "Leo Reisman: Smoke Gets In Your Eyes, Vocal: TAMARA, 1933",
             "channel": "Peter Mintun",
             "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "Nymph Errant",
+            "date": "Opened West End (Adelphi Theatre, London) October 6, 1933",
+            "caption": "Gertrude Lawrence, who starred in the Cole Porter show, sings “Experiment” on an HMV record made in November 1933. Posted by a fan channel (warholsoup100). Audio only.",
+            "youtubeId": "gHOlRvcxPis",
+            "videoTitle": "Gertrude Lawrence - Experiment 1933 \"Nymph Errant\" Cole Porter Songs",
+            "channel": "warholsoup100",
+            "embeddable": true
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 1933",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press managing editors’ poll of 1933’s ten biggest stories, as listed in Gordon R. Lewis’s 1937 Marquette University thesis; TIME (Jan. 8, 1934) reported that the AP, UP and INS polls all agreed on these three. (The Editor & Publisher/UPI polls used in other years did not carry a 1933 list we could find.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings. Newsreels from 1933 are often silent, so every clip was checked for sound; the Invention clips are modern explainers because no 1933 sound footage was embeddable.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press managing editors’ poll of 1933’s ten biggest stories, as listed in Gordon R. Lewis’s 1937 Marquette University thesis; TIME (Jan. 8, 1934) reported that the AP, UP and INS polls all agreed on these three. (The Editor & Publisher/UPI polls used in other years did not carry a 1933 list we could find.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings. Newsreels from 1933 are often silent, so every clip was checked for sound; the Invention clips are modern explainers because no 1933 sound footage was embeddable. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "AP managing editors’ poll, in Gordon R. Lewis, “What Makes Big News Stories” (Marquette, 1937)",
@@ -573,6 +627,26 @@
             "channel": "MLB",
             "embeddable": true,
             "rank": 6
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "Human influenza virus isolated",
+            "date": "July 8, 1933",
+            "caption": "In London, Wilson Smith, Christopher Andrewes and Patrick Laidlaw reported isolating a human influenza virus (influenza A) and passing it to ferrets, in The Lancet. Having a lab animal that catches flu gave researchers a way to study the disease, work that led to flu vaccines.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1933: the first isolation of a human influenza virus, reported in The Lancet on July 8, 1933 (Smith, Andrewes and Laidlaw).",
+            "groupSources": [
+              {
+                "label": "The Lancet, July 8, 1933: “A virus obtained from influenza patients”",
+                "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(00)78541-2/fulltext"
+              },
+              {
+                "label": "Wikipedia: 1933 in science",
+                "url": "https://en.wikipedia.org/wiki/1933_in_science"
+              }
+            ]
           }
         ]
       },
@@ -1043,10 +1117,10 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 Radio Shows",
+        "ranked": false,
+        "heading": "Iconic Radio Shows",
         "noteLabel": "Radio",
-        "note": "Television had no regular network schedule in 1943, so radio takes TV’s place here, as it does for 1933. Ranked by C.E. Hooper ratings for the 1943–44 season (September 1943 to June 1944), from Jim Ramsburg’s Gold Time Radio list of the season’s top 50 network programs: Bob Hope 31.7, Fibber McGee & Molly 31.3, Red Skelton 29.9, all on NBC on Tuesday nights. Every clip is a full broadcast from that season posted by an old-time-radio fan channel; each card plays the first 150 seconds.",
+        "note": "Television had no regular network schedule in 1943, so radio takes TV’s place here, as it does for 1933. These are radio’s three biggest network programs of the 1943–44 season (September 1943 to June 1944), by C.E. Hooper ratings from Jim Ramsburg’s Gold Time Radio list of the season’s top 50 network programs: Bob Hope 31.7, Fibber McGee & Molly 31.3, Red Skelton 29.9, all on NBC on Tuesday nights. All three were already famous; none appears in another year here (Skelton’s later TV show is not listed under 1962). Every clip is a full broadcast from that season posted by an old-time-radio fan channel; each card plays the first 150 seconds.",
         "sources": [
           {
             "label": "Gold Time Radio: The 1943–44 season (C.E. Hooper ratings, from Jim Ramsburg’s Network Radio Ratings, 1932–1953)",
@@ -1059,9 +1133,8 @@
         ],
         "items": [
           {
-            "rank": 1,
             "title": "The Bob Hope Show (Pepsodent)",
-            "date": "NBC · Hooper rating 31.7",
+            "date": "NBC · 1943–44 Hooper rating 31.7 (No. 1)",
             "caption": "Bob Hope’s Tuesday-night comedy show, the most-listened-to program of the 1943–44 season. The September 28, 1943 broadcast, with guest Orson Welles, posted by FrankNelsonNet.",
             "youtubeId": "louWUppe97Y",
             "videoTitle": "Bob Hope radio show 9/28/43 Orson Welles",
@@ -1071,9 +1144,8 @@
             "end": 150
           },
           {
-            "rank": 2,
             "title": "Fibber McGee & Molly",
-            "date": "NBC · Hooper rating 31.3",
+            "date": "NBC · 1943–44 Hooper rating 31.3 (No. 2)",
             "caption": "Jim and Marian Jordan’s small-town comedy. The December 21, 1943 episode, “Looking for a Christmas Tree,” posted by a fan channel.",
             "youtubeId": "q3Jh8mrCJa0",
             "videoTitle": "Fibber McGee & Molly Christmas 1943",
@@ -1083,9 +1155,8 @@
             "end": 150
           },
           {
-            "rank": 3,
             "title": "The Red Skelton Show (Raleigh)",
-            "date": "NBC · Hooper rating 29.9",
+            "date": "NBC · 1943–44 Hooper rating 29.9 (No. 3)",
             "caption": "Red Skelton’s comedy show, with Ozzie Nelson and Harriet Hilliard. The May 9, 1944 broadcast, late in the same season, posted by a fan channel.",
             "youtubeId": "jkii7II8Dac",
             "videoTitle": "The Red Skelton Show: May 9th, 1944.",
@@ -1099,7 +1170,7 @@
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1943, not by an official ranking. The Tony Awards did not exist until 1947, so theatre picks are two of the year’s biggest Broadway openings. Theatre clips are 1943 recordings by the original stars, so they are audio only. Most other clips are wartime films or later explainers, as noted on each card.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1943, not by an official ranking. The Tony Awards did not exist until 1947, so theatre picks are three of the year’s biggest Broadway openings. Theatre clips are 1943 recordings by the original stars, so they are audio only. Most other clips are wartime films or later explainers, as noted on each card.",
         "sources": [
           {
             "label": "Wikipedia: Victory garden",
@@ -1190,7 +1261,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "Two of the biggest Broadway openings of 1943. There were no Tony Awards yet.",
+            "groupNote": "Three of the biggest Broadway openings of 1943; the third is Carmen Jones, which opened at the Broadway Theatre on December 2, 1943. There were no Tony Awards yet.",
             "groupSources": [
               {
                 "label": "Wikipedia: Oklahoma!",
@@ -1199,6 +1270,14 @@
               {
                 "label": "Wikipedia: One Touch of Venus",
                 "url": "https://en.wikipedia.org/wiki/One_Touch_of_Venus"
+              },
+              {
+                "label": "Wikipedia: Carmen Jones",
+                "url": "https://en.wikipedia.org/wiki/Carmen_Jones"
+              },
+              {
+                "label": "IBDB: Carmen Jones (1943)",
+                "url": "https://www.ibdb.com/broadway-production/carmen-jones-1365"
               }
             ],
             "category": "Theatre",
@@ -1222,13 +1301,25 @@
             "videoTitle": "Mary Martin, Kenny Baker - Speak Low! (1943)",
             "channel": "Tube Radio",
             "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "Carmen Jones",
+            "date": "Opened Broadway December 2, 1943",
+            "caption": "The “Finale” from the 1943 Original Broadway Cast recording (remastered) of Oscar Hammerstein II’s Broadway adaptation of Bizet’s Carmen. An automatically generated “Topic” upload (Luther Saxon - Topic, Universal Music Group). Audio only.",
+            "youtubeId": "beOwqZF3aSE",
+            "videoTitle": "Finale \"Carmen Jones\" (Carmen Jones/1943 Original Broadway Cast/Remastered)",
+            "channel": "Luther Saxon - Topic",
+            "embeddable": true
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 1943",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press’s year-end poll of 1943’s biggest stories, as listed in the Britannica Book of the Year 1944: the Allies’ blueprint for winning the war and keeping the peace (their wartime conferences), Russia turning the tide, and the air war that “invaded Germany through the roof.” (The UPI editors’ poll used in other years did not carry a 1943 list we could find.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings. Newsreels from 1943 are often silent, so every clip was checked for sound.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press’s year-end poll of 1943’s biggest stories, as listed in the Britannica Book of the Year 1944: the Allies’ blueprint for winning the war and keeping the peace (their wartime conferences), Russia turning the tide, and the air war that “invaded Germany through the roof.” (The UPI editors’ poll used in other years did not carry a 1943 list we could find.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings. Newsreels from 1943 are often silent, so every clip was checked for sound. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "Associated Press year-end poll, in Britannica Book of the Year 1944 (Internet Archive)",
@@ -1331,6 +1422,22 @@
             "videoTitle": "Count Fleet wins Triple Crown 1943",
             "channel": "Marty Perlmutter",
             "embeddable": true
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "Streptomycin discovered",
+            "date": "October 19, 1943",
+            "caption": "Albert Schatz, a PhD student in Selman Waksman’s lab at Rutgers University, first isolated streptomycin on October 19, 1943. It was the first antibiotic active against tuberculosis, a disease that had had no cure.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1943: streptomycin, the first antibiotic active against tuberculosis, was first isolated by Albert Schatz at Rutgers on October 19, 1943.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: Streptomycin",
+                "url": "https://en.wikipedia.org/wiki/Streptomycin"
+              }
+            ]
           }
         ]
       },
@@ -1795,54 +1902,104 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 1957–58 season, per Wikipedia’s list of top-rated programs. The Danny Thomas Show clip is the full episode “Lose Me in Las Vegas” (season 5, episode 1, aired October 7, 1957), posted by the distributor FilmRise; the card plays the first 150 seconds. The Gunsmoke clip is the conclusion of “Buffalo Man” (season 3, episode 18, aired January 11, 1958, in that season), a fan upload. The Tales of Wells Fargo clip is from season 1, episode 10, “Sam Bass” (aired June 10, 1957), from Universal’s official westerns channel.",
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 1957 and became famous later, listed in no ranking order. No show appears under more than one year. Below them, a separate card, “Also from 1957 · top-rated show,” adds Gunsmoke, No. 1 in Nielsen’s ratings for the 1957–58 season (43.1) and the first season it was No. 1. It is shown separately from the iconic list because it was also listed under 1969 in the earlier version; it now appears only here. The Danny Thomas Show and Tales of Wells Fargo, the other two top-rated shows of that season, are not included. The four iconic-show cards are promos, openings or clips posted by fan channels; none is an official network upload. The Gunsmoke clip is also a fan upload. The Perry Mason promo is labeled 1957 by the uploader, and the Zorro opening has remastered audio.",
         "sources": [
+          {
+            "label": "Wikipedia: 1957 in American television",
+            "url": "https://en.wikipedia.org/wiki/1957_in_American_television"
+          },
+          {
+            "label": "Wikipedia: Perry Mason (1957 TV series)",
+            "url": "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)"
+          },
+          {
+            "label": "Wikipedia: Leave It to Beaver",
+            "url": "https://en.wikipedia.org/wiki/Leave_It_to_Beaver"
+          },
+          {
+            "label": "Wikipedia: Maverick (TV series)",
+            "url": "https://en.wikipedia.org/wiki/Maverick_(TV_series)"
+          },
+          {
+            "label": "Wikipedia: Zorro (1957 TV series)",
+            "url": "https://en.wikipedia.org/wiki/Zorro_(1957_TV_series)"
+          },
           {
             "label": "Wikipedia: Top-rated United States television programs of 1957–58",
             "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1957%E2%80%9358"
+          },
+          {
+            "label": "Wikipedia: Top-rated United States television programs of 1956–57",
+            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1956%E2%80%9357"
           }
         ],
         "items": [
           {
-            "rank": 1,
+            "title": "Perry Mason",
+            "date": "CBS · premiered September 21, 1957",
+            "caption": "Raymond Burr’s defense-lawyer drama. A 24-second promo that the uploader labels 1957, posted by a fan channel (BOB FOREMAN).",
+            "youtubeId": "sQAqhEzayfk",
+            "videoTitle": "PERRY MASON PROMO 1957",
+            "channel": "BOB FOREMAN",
+            "embeddable": true
+          },
+          {
+            "title": "Leave It to Beaver",
+            "date": "CBS · premiered October 4, 1957",
+            "caption": "The Cleaver family sitcom that gave TV its picture of suburban childhood. The season 1 opening titles, posted by a fan channel (RetroAlexander).",
+            "youtubeId": "EuT-V-W4sj0",
+            "videoTitle": "Leave It To Beaver (Intro) S1 (1957)",
+            "channel": "RetroAlexander",
+            "embeddable": true
+          },
+          {
+            "title": "Maverick",
+            "date": "ABC · premiered September 22, 1957",
+            "caption": "James Garner’s gambling Western that mixed comedy into the genre. The 1957 opening, posted by a fan channel (Fabs Jimenez); it runs 16 seconds.",
+            "youtubeId": "PLAmLY1cOQY",
+            "videoTitle": "Maverick TV intro (1957)",
+            "channel": "Fabs Jimenez",
+            "embeddable": true
+          },
+          {
+            "title": "Zorro",
+            "date": "ABC · premiered October 10, 1957",
+            "caption": "Disney’s swashbuckler with Guy Williams. The season one opening, with a remastered soundtrack, posted by a fan channel (50s & 60s Classic Hits).",
+            "youtubeId": "ZX8pjdbusPg",
+            "videoTitle": "ZORRO - Walt Disney - Season One INTRO - [HQ Audio Remaster GW] (1957)",
+            "channel": "50s & 60s Classic Hits",
+            "embeddable": true
+          },
+          {
             "title": "Gunsmoke",
-            "date": "CBS · Nielsen rating 43.1",
+            "date": "CBS · No. 1 in the Nielsen ratings for the 1957–58 season · rating 43.1",
             "caption": "The conclusion of “Buffalo Man” (season 3, episode 18), which aired January 11, 1958 during the 1957–58 season. A fan upload of the broadcast (ContactBen).",
             "youtubeId": "UB4mFxg4gi0",
             "videoTitle": "GUNSMOKE: \"Buffalo Man\" episode conclusion — As broadcast in 1958",
             "channel": "ContactBen",
-            "embeddable": true
-          },
-          {
-            "rank": 2,
-            "title": "The Danny Thomas Show",
-            "date": "CBS · Nielsen rating 35.3",
-            "caption": "The full episode “Lose Me in Las Vegas” (season 5, episode 1), aired October 7, 1957, posted by the distributor FilmRise; the card plays the first 150 seconds.",
-            "youtubeId": "nPWBgNiMVzc",
-            "videoTitle": "The Danny Thomas Show - Season 5, Episode 1 - Lose Me in Las Vegas - Full Episode",
-            "channel": "FilmRise Television",
             "embeddable": true,
-            "start": 0,
-            "end": 150
-          },
-          {
-            "rank": 3,
-            "title": "Tales of Wells Fargo",
-            "date": "NBC · Nielsen rating 35.2",
-            "caption": "A scene from season 1, episode 10, “Sam Bass” (aired June 10, 1957), with Dale Robertson as special agent Jim Hardie. From Universal’s official westerns channel.",
-            "youtubeId": "boINNw_OF2A",
-            "videoTitle": "Texas Rangers Ambush a Group of Outlaws at a Bank | Tales of Wells Fargo S1 E10",
-            "channel": "Universal Westerns",
-            "embeddable": true
+            "group": "toprated",
+            "groupHeading": "Also from 1957 · top-rated show",
+            "groupNote": "Gunsmoke was No. 1 in Nielsen’s ratings for the 1957–58 season (rating 43.1), the first season it was No. 1 (it was tied for seventh in 1956–57). It is shown separately from the four iconic shows above because it was also listed under 1969 in the earlier version; it now appears only here. Its clip is from January 11, 1958, in that season.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: Top-rated United States television programs of 1957–58",
+                "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1957%E2%80%9358"
+              },
+              {
+                "label": "Wikipedia: Top-rated United States television programs of 1956–57",
+                "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1956%E2%80%9357"
+              }
+            ]
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 1957",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. Editor & Publisher (December 28, 1957) reported that every wire service’s top-ten list for 1957 put the Soviet Sputnik launchings first and the Little Rock school-integration crisis second; from third place on, the lists of the Associated Press, United Press and International News Service disagreed, and none published a single agreed ranking. For No. 3 we chose the Senate labor-management (McClellan) racket hearings: they were on all three U.S. wire-service lists and were No. 3 on ABC’s and Mutual’s network lists in Radio-Television Annual 1958 (those network lists say they are “not necessarily in order of importance”). Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports, each chosen from a cited source, not as fourth through sixth news rankings.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. Editor & Publisher (December 28, 1957) reported that every wire service’s top-ten list for 1957 put the Soviet Sputnik launchings first and the Little Rock school-integration crisis second; from third place on, the lists of the Associated Press, United Press and International News Service disagreed, and none published a single agreed ranking. For No. 3 we chose the Senate labor-management (McClellan) racket hearings: they were on all three U.S. wire-service lists and were No. 3 on ABC’s and Mutual’s network lists in Radio-Television Annual 1958 (those network lists say they are “not necessarily in order of importance”). Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports, each chosen from a cited source, not as fourth through sixth news rankings. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "Editor & Publisher, December 28, 1957: “Sputniks Cop No. 1 Position In ‘Top Ten’” (archive.org)",
@@ -1939,13 +2096,29 @@
             "videoTitle": "Braves defeat Yankees to win 1957 World Series",
             "channel": "MLB",
             "embeddable": true
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "Interferon discovered",
+            "date": "1957",
+            "caption": "Alick Isaacs and Jean Lindenmann at the National Institute for Medical Research in London described interferon, a protein that cells release to resist viral infection (Proceedings of the Royal Society B, September 1957). It opened a new field of antiviral and immune research, and interferons later became medicines.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1957: interferon, the protein cells release against viruses, described by Isaacs and Lindenmann in 1957.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: Interferon",
+                "url": "https://en.wikipedia.org/wiki/Interferon"
+              }
+            ]
           }
         ]
       },
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1957, not by an official ranking. Theatre comes last: two Broadway musicals that opened in 1957. The Music Man won the Tony Award for Best Musical at the 12th Tony Awards on April 13, 1958, so its award falls in the following year; West Side Story was nominated. The Bandstand and Edsel clips are fan uploads of 1957 broadcasts and ads; the fashion clips are 1957 newsreels; the Theatre clips are original-cast recordings, so they are audio only.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1957, not by an official ranking. Theatre comes last: three Broadway musicals that opened in 1957. The Music Man won the Tony Award for Best Musical at the 12th Tony Awards on April 13, 1958, so its award falls in the following year; West Side Story was nominated. The Bandstand and Edsel clips are fan uploads of 1957 broadcasts and ads; the fashion clips are 1957 newsreels; the Theatre clips are original-cast recordings, so they are audio only.",
         "sources": [
           {
             "label": "Wikipedia: American Bandstand",
@@ -2028,7 +2201,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "Two Broadway musicals that opened in 1957: West Side Story (Winter Garden Theatre, September 26, 1957) and The Music Man (Majestic Theatre, December 19, 1957). The Music Man won the Tony Award for Best Musical at the 12th Tony Awards on April 13, 1958; West Side Story was among the nominees.",
+            "groupNote": "Three Broadway musicals that opened in 1957 (the third is Jamaica, with Lena Horne, at the Imperial Theatre on October 31, 1957): West Side Story (Winter Garden Theatre, September 26, 1957) and The Music Man (Majestic Theatre, December 19, 1957). The Music Man won the Tony Award for Best Musical at the 12th Tony Awards on April 13, 1958; West Side Story was among the nominees.",
             "groupSources": [
               {
                 "label": "Wikipedia: 12th Tony Awards",
@@ -2041,6 +2214,10 @@
               {
                 "label": "Wikipedia: West Side Story",
                 "url": "https://en.wikipedia.org/wiki/West_Side_Story"
+              },
+              {
+                "label": "Wikipedia: Jamaica (musical)",
+                "url": "https://en.wikipedia.org/wiki/Jamaica_(musical)"
               }
             ],
             "category": "Theatre",
@@ -2063,6 +2240,18 @@
             "youtubeId": "x-oyVRuPRlY",
             "videoTitle": "West Side Story (Original Broadway Cast) : Act I: Tonight (Quintet and Chorus)",
             "channel": "West Side Story Ensemble - Topic",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "Jamaica",
+            "date": "Opened Broadway October 31, 1957",
+            "caption": "Lena Horne and the ensemble sing “Push de Button” on the Original Broadway Cast Recording of the Harold Arlen–E.Y. Harburg musical. An automatically generated “Topic” upload (Lena Horne - Topic, Masterworks Broadway). Audio only.",
+            "youtubeId": "5v5Ut3TdrgY",
+            "videoTitle": "Push de Button",
+            "channel": "Lena Horne - Topic",
             "embeddable": true
           }
         ]
@@ -2518,20 +2707,39 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 1962–63 season (September 1962 to April 1963). Candid Camera and The Red Skelton Show tied for second with a 31.1 rating. All three clips are from 1962.",
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 1962 and became famous later, listed in no ranking order. No show appears under more than one year. The list adds Bonanza, the Cartwright Western (premiered September 12, 1959), which was tied for fourth in Nielsen’s ratings for the 1962–63 season (29.8), as its fourth show. It was also listed under 1964 and 1969 in the earlier version and now appears only here. Candid Camera is not included, and The Red Skelton Show is listed only under 1943 (radio). The Beverly Hillbillies clip is from the show’s fourth episode (October 17, 1962) and comes from a channel named for the show, whose official status could not be confirmed. The Jetsons clip is official (Warner Bros. Classics); the card plays the first 150 seconds. The Carson clip is a fan upload of an excerpt of his first show.",
         "sources": [
           {
-            "label": "Wikipedia: 1962–63 United States network television schedule (Nielsen ratings)",
-            "url": "https://en.wikipedia.org/wiki/1962%E2%80%9363_United_States_network_television_schedule"
+            "label": "Wikipedia: 1962 in American television",
+            "url": "https://en.wikipedia.org/wiki/1962_in_American_television"
+          },
+          {
+            "label": "Wikipedia: The Beverly Hillbillies",
+            "url": "https://en.wikipedia.org/wiki/The_Beverly_Hillbillies"
+          },
+          {
+            "label": "Wikipedia: The Jetsons",
+            "url": "https://en.wikipedia.org/wiki/The_Jetsons"
+          },
+          {
+            "label": "Wikipedia: The Tonight Show Starring Johnny Carson",
+            "url": "https://en.wikipedia.org/wiki/The_Tonight_Show_Starring_Johnny_Carson"
+          },
+          {
+            "label": "Wikipedia: Bonanza",
+            "url": "https://en.wikipedia.org/wiki/Bonanza"
+          },
+          {
+            "label": "Wikipedia: Top-rated United States television programs of 1962–63",
+            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1962%E2%80%9363"
           }
         ],
         "items": [
           {
-            "rank": 1,
             "title": "The Beverly Hillbillies",
-            "date": "CBS · Nielsen rating 36.0",
+            "date": "CBS · premiered September 26, 1962",
             "caption": "The Clampetts meet the telephone in season 1, episode 4, “The Clampetts Meet Mrs. Drysdale,” which aired October 17, 1962. Posted by a channel named for the show; its official status could not be confirmed.",
             "youtubeId": "3tN5rBXFDEg",
             "videoTitle": "THE CLAMPETTS DISCOVER THE TELEPHONE !! - Scene Clip",
@@ -2539,23 +2747,32 @@
             "embeddable": true
           },
           {
-            "rank": 2,
-            "title": "Candid Camera",
-            "date": "CBS · Nielsen rating 31.1 (tied)",
-            "caption": "Allen Funt’s hidden-camera show. “Keep Quiet!”, a 1962 phone-booth stunt, from the show’s official classics channel.",
-            "youtubeId": "3omgrHolpFw",
-            "videoTitle": "Candid Camera Classic: Keep Quiet!",
-            "channel": "Candid Camera Classics",
+            "title": "The Jetsons",
+            "date": "ABC · premiered September 23, 1962",
+            "caption": "The first prime-time animated family sitcom after The Flintstones, set in a push-button future. The opening of the pilot, “Rosey the Robot,” which first aired September 23, 1962, posted by Warner Bros. Classics; the card plays the first 150 seconds.",
+            "youtubeId": "x2Y2Qv31HDs",
+            "videoTitle": "The Jetsons | \"Rosey The Robot\" Pilot Episode Opening | Warner Classics",
+            "channel": "Warner Bros. Classics",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "title": "The Tonight Show Starring Johnny Carson",
+            "date": "NBC · first show October 1, 1962",
+            "caption": "Johnny Carson’s first night as host, the start of 30 years of late-night television. A two-minute excerpt of the first show, posted by a fan (Eddie Barros).",
+            "youtubeId": "bsFSEDkShgA",
+            "videoTitle": "The Very First Tonight Show Starring Johnny Carson (10/01/1962)",
+            "channel": "Eddie Barros",
             "embeddable": true
           },
           {
-            "rank": 3,
-            "title": "The Red Skelton Show",
-            "date": "CBS · Nielsen rating 31.1 (tied)",
-            "caption": "A CBS promo for Red Skelton’s fall 1962 season, restored by the stock-footage house SabuCat; no official clip from the show was available to embed.",
-            "youtubeId": "nbOyPX1D51A",
-            "videoTitle": "Red Skelton Show Promo for Fall 1962 on CBS",
-            "channel": "SabuCat",
+            "title": "Bonanza",
+            "date": "NBC · premiered September 12, 1959 · tied for No. 4, Nielsen 1962–63 season (rating 29.8)",
+            "caption": "The Cartwright family Western, which premiered on NBC on September 12, 1959, was tied for fourth in Nielsen’s ratings for the 1962–63 season. The clip is from season 2, episode “The Spitfire” (aired January 14, 1961), from the show’s official channel, the closest official embeddable clip available; no clip from the 1962–63 season was used.",
+            "youtubeId": "KWCyVdqdZaM",
+            "videoTitle": "The Hoads Arrive On The Ponderosa | Bonanza | The Spitfire",
+            "channel": "Bonanza",
             "embeddable": true
           }
         ]
@@ -2563,7 +2780,7 @@
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1962, not by an official ranking. Theatre comes last: two 1962 stage hits, the Tony Award winner for Best Musical and the year’s biggest new musical comedy.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1962, not by an official ranking. Theatre comes last: three 1962 stage hits, the Tony Award winner for Best Musical, the year’s biggest new musical comedy and Richard Rodgers’s No Strings (opened March 15, 1962).",
         "sources": [
           {
             "label": "Wikipedia: Twist (dance)",
@@ -2646,7 +2863,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "Two 1962 stage hits: the winner of the 1962 Tony Award for Best Musical, presented at the 16th Tony Awards on April 29, 1962 (it also won the 1962 Pulitzer Prize for Drama), and A Funny Thing Happened on the Way to the Forum, which opened May 8, 1962 and won the 1963 Tony for Best Musical. A Man for All Seasons won the 1962 Tony for Best Play.",
+            "groupNote": "Three 1962 stage hits, the third being No Strings (opened March 15, 1962): the winner of the 1962 Tony Award for Best Musical, presented at the 16th Tony Awards on April 29, 1962 (it also won the 1962 Pulitzer Prize for Drama), and A Funny Thing Happened on the Way to the Forum, which opened May 8, 1962 and won the 1963 Tony for Best Musical. A Man for All Seasons won the 1962 Tony for Best Play.",
             "groupSources": [
               {
                 "label": "Wikipedia: 16th Tony Awards",
@@ -2659,6 +2876,10 @@
               {
                 "label": "Wikipedia: A Funny Thing Happened on the Way to the Forum",
                 "url": "https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum"
+              },
+              {
+                "label": "Wikipedia: No Strings",
+                "url": "https://en.wikipedia.org/wiki/No_Strings"
               }
             ],
             "category": "Theatre",
@@ -2682,13 +2903,25 @@
             "videoTitle": "Comedy Tonight",
             "channel": "Zero Mostel - Topic",
             "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "No Strings",
+            "date": "Opened Broadway March 15, 1962",
+            "caption": "Diahann Carroll sings “The Sweetest Sounds” from Richard Rodgers’s musical on The Ed Sullivan Show, November 4, 1962, posted by the show’s official channel. This is video with audio, not an audio-only recording.",
+            "youtubeId": "IRPZYQ1XpUU",
+            "videoTitle": "Diahann Carroll \"No Strings & The Sweetest Sounds\" on The Ed Sullivan Show",
+            "channel": "The Ed Sullivan Show",
+            "embeddable": true
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 1962",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of the year's ten biggest stories, as reported in Editor & Publisher, Dec 15, 1962 (the AP editors' poll had the same top two). Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of the year's ten biggest stories, as reported in Editor & Publisher, Dec 15, 1962 (the AP editors' poll had the same top two). Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "UPI poll, Editor & Publisher, Dec 15, 1962",
@@ -2779,6 +3012,26 @@
             "channel": "The Ed Sullivan Show",
             "embeddable": true,
             "rank": 6
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "First successful reattachment of a severed limb",
+            "date": "May 23, 1962",
+            "caption": "At Massachusetts General Hospital in Boston, a team of 12 specialists led by chief surgical resident Ronald Malt reattached the completely severed right arm of 12-year-old Everett Knowles. Until then, only partly severed limbs had been saved. It marked the start of replantation surgery.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1962: the first successful replantation of a completely severed limb, at Massachusetts General Hospital on May 23, 1962.",
+            "groupSources": [
+              {
+                "label": "The New York Times: Ronald A. Malt obituary (2002)",
+                "url": "https://www.nytimes.com/2002/10/17/us/ronald-a-malt-70-is-dead-innovator-in-reattaching-limb.html"
+              },
+              {
+                "label": "Wikipedia: Ronald Malt",
+                "url": "https://en.wikipedia.org/wiki/Ronald_Malt"
+              }
+            ]
           }
         ]
       },
@@ -3235,30 +3488,35 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 1964–65 season (September 1964 to April 1965). Bewitched uses a clip from its first episode, which aired September 17, 1964. No official, embeddable 1964–65 clip was available for Bonanza or Gomer Pyle, U.S.M.C.; those cards use the closest official clips, and each caption names the season.",
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 1964 and became famous later, listed in no ranking order. No show appears under more than one year. The Bewitched clip is official (from its first episode). The Addams Family clip is the series premiere (September 18, 1964) from Amazon MGM Studios; the card plays the first 150 seconds. The Gilligan’s Island opening is a fan upload; The Munsters clip is its official channel’s theme song. Bonanza, which was listed here in the earlier version, now appears only under 1962. Gomer Pyle, U.S.M.C. is not included.",
         "sources": [
           {
-            "label": "Wikipedia: 1964–65 United States network television schedule (Nielsen ratings)",
-            "url": "https://en.wikipedia.org/wiki/1964%E2%80%9365_United_States_network_television_schedule"
+            "label": "Wikipedia: 1964 in American television",
+            "url": "https://en.wikipedia.org/wiki/1964_in_American_television"
+          },
+          {
+            "label": "Wikipedia: Bewitched",
+            "url": "https://en.wikipedia.org/wiki/Bewitched"
+          },
+          {
+            "label": "Wikipedia: The Addams Family (1964 TV series)",
+            "url": "https://en.wikipedia.org/wiki/The_Addams_Family_(1964_TV_series)"
+          },
+          {
+            "label": "Wikipedia: Gilligan’s Island",
+            "url": "https://en.wikipedia.org/wiki/Gilligan%27s_Island"
+          },
+          {
+            "label": "Wikipedia: The Munsters",
+            "url": "https://en.wikipedia.org/wiki/The_Munsters"
           }
         ],
         "items": [
           {
-            "rank": 1,
-            "title": "Bonanza",
-            "date": "NBC · Nielsen rating 36.3",
-            "caption": "Clip from season 2, episode “The Courtship,” which aired January 7, 1961, the closest official, embeddable clip available. No official clip from the 1964–65 season (season 6) was available to embed.",
-            "youtubeId": "Xp-AFyUfsRQ",
-            "videoTitle": "Hoss Is Getting Married! | Bonanza | The Courtship",
-            "channel": "Bonanza",
-            "embeddable": true
-          },
-          {
-            "rank": 2,
             "title": "Bewitched",
-            "date": "ABC · Nielsen rating 31.0",
+            "date": "ABC · premiered September 17, 1964",
             "caption": "Official clip from the first episode, “I, Darrin, Take This Witch, Samantha,” which aired September 17, 1964: Samantha tells Darrin she is a witch.",
             "youtubeId": "M2Dddz5UyPI",
             "videoTitle": "Darrin Is Shocked To Learn That SamanthaIs A Witch | Bewitched",
@@ -3266,13 +3524,32 @@
             "embeddable": true
           },
           {
-            "rank": 3,
-            "title": "Gomer Pyle, U.S.M.C.",
-            "date": "CBS · Nielsen rating 30.7",
-            "caption": "MeTV’s official highlight reel of Jim Nabors as Gomer, drawn from across the 1964–69 run rather than one 1964–65 episode. No official single-episode clip from the first season was available to embed.",
-            "youtubeId": "65B8Uh1Q3Bo",
-            "videoTitle": "MeTV Presents the Best of Jim Nabors as Gomer Pyle!",
-            "channel": "MeTV",
+            "title": "The Addams Family",
+            "date": "ABC · premiered September 18, 1964",
+            "caption": "The macabre sitcom family. The full series premiere, “The Addams Family Goes to School,” which aired September 18, 1964, posted by Amazon MGM Studios; the card plays the first 150 seconds.",
+            "youtubeId": "HQlB4jSy-3Q",
+            "videoTitle": "The Addams Family Goes To School (Full Episode) | MGM",
+            "channel": "Amazon MGM Studios",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "title": "Gilligan’s Island",
+            "date": "CBS · premiered September 26, 1964",
+            "caption": "The seven castaways and their three-hour tour. The season one opening and theme song, posted by a fan channel (theresa53100).",
+            "youtubeId": "TEq5wtFr9e8",
+            "videoTitle": "Gilligan's Island Season One Opening",
+            "channel": "theresa53100",
+            "embeddable": true
+          },
+          {
+            "title": "The Munsters",
+            "date": "CBS · premiered September 24, 1964",
+            "caption": "A family of friendly monsters, a rival to The Addams Family. The theme song, posted by the show’s official channel.",
+            "youtubeId": "JdrbLvFJkB4",
+            "videoTitle": "The Munsters TV Theme Song | The Munsters",
+            "channel": "The Munsters",
             "embeddable": true
           }
         ]
@@ -3280,7 +3557,7 @@
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1964, not by an official ranking. Theatre comes last: two 1964 stage hits, the Tony Award winner for Best Musical and the year’s other blockbuster musical.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1964, not by an official ranking. Theatre comes last: three 1964 stage hits, the Tony Award winner for Best Musical, the year’s other blockbuster musical and Fiddler on the Roof (opened September 22, 1964).",
         "sources": [
           {
             "label": "Wikipedia: Beatlemania",
@@ -3365,7 +3642,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "Two 1964 stage hits: the winner of the 1964 Tony Award for Best Musical, presented at the 18th Tony Awards on May 24, 1964, and Funny Girl, a Best Musical nominee that made Barbra Streisand a star. Luther won the 1964 Tony for Best Play.",
+            "groupNote": "Three 1964 stage hits, the third being Fiddler on the Roof (opened September 22, 1964): the winner of the 1964 Tony Award for Best Musical, presented at the 18th Tony Awards on May 24, 1964, and Funny Girl, a Best Musical nominee that made Barbra Streisand a star. Luther won the 1964 Tony for Best Play.",
             "groupSources": [
               {
                 "label": "Wikipedia: 18th Tony Awards",
@@ -3378,6 +3655,10 @@
               {
                 "label": "Wikipedia: Funny Girl (musical)",
                 "url": "https://en.wikipedia.org/wiki/Funny_Girl_(musical)"
+              },
+              {
+                "label": "Wikipedia: Fiddler on the Roof",
+                "url": "https://en.wikipedia.org/wiki/Fiddler_on_the_Roof"
               }
             ],
             "category": "Theatre",
@@ -3401,13 +3682,27 @@
             "videoTitle": "Don't Rain On My Parade",
             "channel": "Barbra Streisand",
             "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "Fiddler on the Roof",
+            "date": "Opened Broadway September 22, 1964",
+            "caption": "Zero Mostel and the company in the “Prologue: Tradition” from the Original Broadway Cast Recording (recorded 1964). An automatically generated “Topic” upload (Zero Mostel - Topic, Masterworks Broadway). Audio only; the card plays the first 150 seconds.",
+            "youtubeId": "va0UBPt7Z1E",
+            "videoTitle": "Prologue: Tradition",
+            "channel": "Zero Mostel - Topic",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 1964",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of the year's ten biggest stories, as reported in Editor & Publisher, Dec 19, 1964. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of the year's ten biggest stories, as reported in Editor & Publisher, Dec 19, 1964. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "UPI poll, Editor & Publisher, Dec 19, 1964",
@@ -3494,6 +3789,22 @@
             "channel": "AP Archive",
             "embeddable": true,
             "rank": 6
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "Surgeon General’s report on smoking and health",
+            "date": "January 11, 1964",
+            "caption": "The US Surgeon General’s advisory committee published its landmark report on the health effects of smoking, finding that smoking causes lung cancer and chronic bronchitis. It was one of 1964’s top news stories and led to the Cigarette Labeling and Advertising Act of 1965, which put warning labels on cigarette packs.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1964: the Surgeon General’s landmark report on smoking and health, published January 11, 1964.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: Smoking and Health (1964 report)",
+                "url": "https://en.wikipedia.org/wiki/Smoking_and_Health"
+              }
+            ]
           }
         ]
       },
@@ -3950,44 +4261,72 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 1969–70 season (September 1969 to April 1970). Laugh-In uses a clip from that season (season 3). No official, embeddable clip from the 1969–70 season was available for Gunsmoke or Bonanza; those cards use the closest official clip, and each caption names the season and air date.",
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 1969 and became famous later, listed in no ranking order. No show appears under more than one year. Gunsmoke and Bonanza, which were listed here in the earlier version, now appear only under 1957 (as an extra card) and 1962. Rowan & Martin’s Laugh-In, which premiered in 1968, is not included. Monty Python’s Flying Circus is a BBC show that began in Britain on October 5, 1969. The Brady Bunch clip is official; the Sesame Street clip is the first episode, posted by a channel named Jim Henson Archive whose official status could not be confirmed (the card plays the first 150 seconds); the Scooby-Doo opening is a fan upload; the Python sketch is from the official Monty Python channel, which does not state the source of the footage.",
         "sources": [
           {
-            "label": "Wikipedia: 1969–70 United States network television schedule (Nielsen ratings)",
-            "url": "https://en.wikipedia.org/wiki/1969%E2%80%9370_United_States_network_television_schedule"
+            "label": "Wikipedia: 1969 in American television",
+            "url": "https://en.wikipedia.org/wiki/1969_in_American_television"
+          },
+          {
+            "label": "Wikipedia: Sesame Street",
+            "url": "https://en.wikipedia.org/wiki/Sesame_Street"
+          },
+          {
+            "label": "Wikipedia: The Brady Bunch",
+            "url": "https://en.wikipedia.org/wiki/The_Brady_Bunch"
+          },
+          {
+            "label": "Wikipedia: Scooby-Doo, Where Are You!",
+            "url": "https://en.wikipedia.org/wiki/Scooby-Doo,_Where_Are_You!"
+          },
+          {
+            "label": "Wikipedia: Monty Python’s Flying Circus",
+            "url": "https://en.wikipedia.org/wiki/Monty_Python%27s_Flying_Circus"
+          },
+          {
+            "label": "Wikipedia: Dead Parrot sketch",
+            "url": "https://en.wikipedia.org/wiki/Dead_Parrot_sketch"
           }
         ],
         "items": [
           {
-            "rank": 1,
-            "title": "Rowan & Martin's Laugh-In",
-            "date": "NBC · Nielsen rating 26.3",
-            "caption": "Official intro from Season 3, Episode 5, which aired October 13, 1969, with Goldie Hawn and cameos.",
-            "youtubeId": "3v_yDm0tvfY",
-            "videoTitle": "Laugh-In Show Intro | Season 3 Episode 5 | Rowan & Martin's Laugh-In",
-            "channel": "Rowan & Martin's Laugh-In",
+            "title": "Sesame Street",
+            "date": "NET · premiered November 10, 1969",
+            "caption": "The educational children’s series that changed kids’ TV. The first episode, as posted by a channel named Jim Henson Archive; the card plays the first 150 seconds.",
+            "youtubeId": "FMzYjYgPjuU",
+            "videoTitle": "Sesame Street First Episode - Sesame Street Season one",
+            "channel": "Jim Henson Archive",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
+          },
+          {
+            "title": "The Brady Bunch",
+            "date": "ABC · premiered September 26, 1969",
+            "caption": "The blended-family sitcom. The opening scene of the pilot, posted by the show’s official channel.",
+            "youtubeId": "NFlACFnD2Nk",
+            "videoTitle": "Meet the Bradys in the Opening Scene of The Brady Bunch Pilot!",
+            "channel": "The Brady Bunch",
             "embeddable": true
           },
           {
-            "rank": 2,
-            "title": "Gunsmoke",
-            "date": "CBS · Nielsen rating 25.9",
-            "caption": "Clip from season 7, episode “Lacey,” which aired January 13, 1962, the closest official, embeddable clip available. No official clip from the 1969–70 season (season 15) was available to embed.",
-            "youtubeId": "thfycAMDGX0",
-            "videoTitle": "Lacey Confronts Her Cheating Lover",
-            "channel": "Gunsmoke",
+            "title": "Scooby-Doo, Where Are You!",
+            "date": "CBS · premiered September 13, 1969",
+            "caption": "The Hanna-Barbera mystery cartoon that launched the Scooby-Doo franchise. The original 1969 opening, posted by a fan channel (Gattikus).",
+            "youtubeId": "776rvGHfzuM",
+            "videoTitle": "Scooby Doo (original 1969 intro)",
+            "channel": "Gattikus",
             "embeddable": true
           },
           {
-            "rank": 3,
-            "title": "Bonanza",
-            "date": "NBC · Nielsen rating 24.8",
-            "caption": "Clip from season 2, episode “The Spitfire,” which aired January 14, 1961, the closest official, embeddable clip available. No official clip from the 1969–70 season (season 11) was available to embed.",
-            "youtubeId": "KWCyVdqdZaM",
-            "videoTitle": "The Hoads Arrive On The Ponderosa | Bonanza | The Spitfire",
-            "channel": "Bonanza",
+            "title": "Monty Python’s Flying Circus",
+            "date": "BBC · premiered October 5, 1969 (UK)",
+            "caption": "The British sketch show that reshaped comedy. The Dead Parrot sketch, from the first series’ eighth episode (first aired December 7, 1969), posted by the official Monty Python channel.",
+            "youtubeId": "TaFDzTzKAT0",
+            "videoTitle": "Dead Parrot | Monty Python (Official Sketch)",
+            "channel": "Monty Python",
             "embeddable": true
           }
         ]
@@ -3995,7 +4334,7 @@
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1969, not by an official ranking. Theatre comes last: two 1969 stage hits, one the Tony Award winner for Best Musical and one the year’s most popular musical.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1969, not by an official ranking. Theatre comes last: three 1969 stage hits, the Tony Award winner for Best Musical, the year’s most popular musical, and Promises, Promises (a Best Musical nominee that opened on Broadway in December 1968 and in London in 1969).",
         "sources": [
           {
             "label": "Wikipedia: 1960s in fashion",
@@ -4100,7 +4439,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "Exactly two 1969 stage hits, both award-winning or very popular: the winner of the 1969 Tony Award for Best Musical, presented at the 23rd Tony Awards on April 20, 1969, and Hair, a 1969 Tony nominee that was the year’s most visible musical. Promises, Promises and Zorba were the other Best Musical nominees. The Great White Hope won the 1969 Tony for Best Play.",
+            "groupNote": "Three 1969 stage hits, all award-winning or very popular: the winner of the 1969 Tony Award for Best Musical, presented at the 23rd Tony Awards on April 20, 1969, and Hair, a 1969 Tony nominee that was the year’s most visible musical. Promises, Promises and Zorba were the other Best Musical nominees. The Great White Hope won the 1969 Tony for Best Play.",
             "groupSources": [
               {
                 "label": "Wikipedia: 23rd Tony Awards",
@@ -4113,6 +4452,10 @@
               {
                 "label": "Wikipedia: Hair (musical)",
                 "url": "https://en.wikipedia.org/wiki/Hair_(musical)"
+              },
+              {
+                "label": "Wikipedia: Promises, Promises (musical)",
+                "url": "https://en.wikipedia.org/wiki/Promises,_Promises_(musical)"
               }
             ],
             "category": "Theatre",
@@ -4136,13 +4479,25 @@
             "videoTitle": "Cast Of Hair \"Aquarius & Let The Sunshine In\" on The Ed Sullivan Show",
             "channel": "The Ed Sullivan Show",
             "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "Promises, Promises",
+            "date": "1969 Tony nominee for Best Musical · opened Broadway December 1, 1968 · West End 1969",
+            "caption": "Jerry Orbach and Jill O’Hara sing “I’ll Never Fall in Love Again” (Burt Bacharach and Hal David) on the Original Broadway Cast recording, posted by The45Prof. It opened on Broadway in December 1968 and in London’s West End in 1969, and was a 1969 Tony nominee. Audio only.",
+            "youtubeId": "szqRdYAAJMI",
+            "videoTitle": "1968 “Promises, Promises” Original Cast: I’ll Never Fall In Love Again (Jill O’Hara & Jerry Orbach)",
+            "channel": "The45Prof",
+            "embeddable": true
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 1969",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of North American newspaper editors, published Dec 31, 1969. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of North American newspaper editors, published Dec 31, 1969. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "UPI poll, Radford News Journal, Dec 31, 1969, p. 1",
@@ -4239,6 +4594,22 @@
             "channel": "MLB",
             "embeddable": true,
             "rank": 6
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "First US licence for a rubella vaccine",
+            "date": "June 1969",
+            "caption": "In June 1969 the US National Institutes of Health issued the first licence for commercial production of a rubella (German measles) vaccine, to Merck. Rubella in pregnancy can cause serious birth defects (congenital rubella syndrome), and vaccination was the way to prevent it.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1969: the first rubella vaccine licence, issued to Merck in June 1969.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: Rubella vaccine",
+                "url": "https://en.wikipedia.org/wiki/Rubella_vaccine"
+              }
+            ]
           }
         ]
       },
@@ -4695,24 +5066,66 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 1979–80 season (September 1979 to April 1980). Three’s Company uses a clip from season 4, first aired November 13, 1979. The 60 Minutes clip is its 1979 Khomeini interview. That’s Incredible! premiered March 3, 1980, and no official clip was available to embed, so its card uses a fan-uploaded copy of its opening.",
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 1979 and became famous later, listed in no ranking order. No show appears under more than one year. The list adds 60 Minutes (CBS, debuted September 24, 1968), No. 1 in Nielsen’s ratings for the 1979–80 season (28.4), as its fourth show. It was also listed under 1992 in the earlier version and now appears only here. Three’s Company and That’s Incredible! are not included. The first three cards are fan uploads (the 60 Minutes clip is from 60 Minutes’ own archive channel): the Dukes of Hazzard clip is a scene from episode 5 (aired February 23, 1979), the Facts of Life clip is labeled by the uploader as the season 1 pilot, and the Knots Landing clip is the opening of the pilot.",
         "sources": [
           {
-            "label": "Wikipedia: 1979–80 United States network television schedule (Nielsen ratings)",
-            "url": "https://en.wikipedia.org/wiki/1979%E2%80%9380_United_States_network_television_schedule"
+            "label": "Wikipedia: 1979 in American television",
+            "url": "https://en.wikipedia.org/wiki/1979_in_American_television"
           },
           {
-            "label": "Wikipedia: List of Three’s Company episodes",
-            "url": "https://en.wikipedia.org/wiki/List_of_Three%27s_Company_episodes"
+            "label": "Wikipedia: The Dukes of Hazzard",
+            "url": "https://en.wikipedia.org/wiki/The_Dukes_of_Hazzard"
+          },
+          {
+            "label": "Wikipedia: The Facts of Life (TV series)",
+            "url": "https://en.wikipedia.org/wiki/The_Facts_of_Life_(TV_series)"
+          },
+          {
+            "label": "Wikipedia: Knots Landing",
+            "url": "https://en.wikipedia.org/wiki/Knots_Landing"
+          },
+          {
+            "label": "Wikipedia: 60 Minutes",
+            "url": "https://en.wikipedia.org/wiki/60_Minutes"
+          },
+          {
+            "label": "Wikipedia: Top-rated United States television programs of 1979–80",
+            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1979%E2%80%9380"
           }
         ],
         "items": [
           {
-            "rank": 1,
+            "title": "The Dukes of Hazzard",
+            "date": "CBS · premiered January 26, 1979",
+            "caption": "Bo and Luke Duke and the General Lee. A scene from “High Octane” (season 1, episode 5, aired February 23, 1979), posted by a fan channel (Binary Retro Clips).",
+            "youtubeId": "lj8tRgZE_c0",
+            "videoTitle": "The Dukes of Hazzard 1979 | Scenes from \"High Octane\" | Roxanne is stashed & Jesse drives Tillie",
+            "channel": "Binary Retro Clips",
+            "embeddable": true
+          },
+          {
+            "title": "The Facts of Life",
+            "date": "NBC · premiered August 24, 1979",
+            "caption": "Mrs. Garrett and the girls of Eastland, the Diff’rent Strokes spin-off. A clip that the uploader (KrzNena, a fan channel) labels the season 1 pilot.",
+            "youtubeId": "IlrEJWXa8Dc",
+            "videoTitle": "The Facts of Life - Season 1 Pilot",
+            "channel": "KrzNena",
+            "embeddable": true
+          },
+          {
+            "title": "Knots Landing",
+            "date": "CBS · premiered December 27, 1979",
+            "caption": "The Dallas spin-off that ran until 1993. The opening sequence of the pilot, which aired December 27, 1979, posted by a fan channel (K.J. Norman).",
+            "youtubeId": "mrEtSUhCDtA",
+            "videoTitle": "KNOTS LANDING: Season 1 (1979-80) Pilot Opening Sequence",
+            "channel": "K.J. Norman",
+            "embeddable": true
+          },
+          {
             "title": "60 Minutes",
-            "date": "CBS · Nielsen rating 28.4",
+            "date": "CBS · premiered September 24, 1968 · No. 1, Nielsen 1979–80 season (rating 28.4)",
             "caption": "Mike Wallace interviews Iran’s Ayatollah Khomeini about two weeks into the hostage crisis (November 1979). From 60 Minutes’ own archive channel; the card plays the first 150 seconds.",
             "youtubeId": "dwyWI_jKQaw",
             "videoTitle": "Iran’s Ayatollah Khomeini (1979) | 60 Minutes Archive",
@@ -4720,33 +5133,13 @@
             "embeddable": true,
             "start": 0,
             "end": 150
-          },
-          {
-            "rank": 2,
-            "title": "Three’s Company",
-            "date": "ABC · Nielsen rating 26.3",
-            "caption": "Official clip from season 4, episode 9, “Chrissy’s Hospitality,” which aired November 13, 1979: Mr. Furley overhears Jack and Chrissy putting up a shower curtain.",
-            "youtubeId": "c9WfZYMmRus",
-            "videoTitle": "Three's Company Clip: Furley Overhears Jack and Chrissy",
-            "channel": "DLT Entertainment LTD",
-            "embeddable": true
-          },
-          {
-            "rank": 3,
-            "title": "That’s Incredible!",
-            "date": "ABC · Nielsen rating 25.8",
-            "caption": "The show’s opening sequence, from an unofficial fan upload; the exact episode date is unknown. That’s Incredible! premiered March 3, 1980, in the 1979–80 season, and no official clip was available to embed.",
-            "youtubeId": "zFXtb9jBaBM",
-            "videoTitle": "That's Incredible!",
-            "channel": "JustinInAtlanta",
-            "embeddable": true
           }
         ]
       },
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1979, not by an official ranking. Theatre comes last: the Tony Award winner for Best Musical of 1979 and the year’s other big new Broadway musical, a hit that opened that fall.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1979, not by an official ranking. Theatre comes last: the Tony Award winner for Best Musical of 1979 the year’s other big new Broadway musical, a hit that opened that fall, and They’re Playing Our Song (opened February 11, 1979).",
         "sources": [
           {
             "label": "Wikipedia: Disco",
@@ -4835,7 +5228,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "Two 1979 Broadway hits: Sweeney Todd, which won the 1979 Tony Award for Best Musical at the 33rd Tony Awards on June 3, 1979 (8 Tonys; opened March 1, 1979), and Evita, which opened on Broadway in September 1979 and won seven Tonys in 1980, including Best Musical. The Elephant Man won the 1979 Tony for Best Play.",
+            "groupNote": "Three 1979 Broadway hits (the third is They’re Playing Our Song, which opened February 11, 1979): Sweeney Todd, which won the 1979 Tony Award for Best Musical at the 33rd Tony Awards on June 3, 1979 (8 Tonys; opened March 1, 1979), and Evita, which opened on Broadway in September 1979 and won seven Tonys in 1980, including Best Musical. The Elephant Man won the 1979 Tony for Best Play.",
             "groupSources": [
               {
                 "label": "Wikipedia: 33rd Tony Awards",
@@ -4852,6 +5245,10 @@
               {
                 "label": "Wikipedia: 34th Tony Awards",
                 "url": "https://en.wikipedia.org/wiki/34th_Tony_Awards"
+              },
+              {
+                "label": "Wikipedia: They’re Playing Our Song",
+                "url": "https://en.wikipedia.org/wiki/They%27re_Playing_Our_Song"
               }
             ],
             "category": "Theatre",
@@ -4875,13 +5272,25 @@
             "videoTitle": "On The Balcony Of The Casa Rosada / Don't Cry For Me Argentina (Original Cast Recording/1979)",
             "channel": "Bob Gunton - Topic",
             "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "They’re Playing Our Song",
+            "date": "Opened Broadway February 11, 1979",
+            "caption": "Robert Klein and Lucie Arnaz sing “They’re Playing My Song” on the Original Broadway Cast recording of the Marvin Hamlisch–Carole Bayer Sager musical, posted by The45Prof. Audio only.",
+            "youtubeId": "e0Sb1o3b9Ew",
+            "videoTitle": "1979 “They’re Playing Our Song” Original Cast: They’re Playing My Song (Robert Klein & Lucie Arnaz)",
+            "channel": "The45Prof",
+            "embeddable": true
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 1979",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of the year's biggest stories (Iran, Three Mile Island, Energy), as reported in Editor & Publisher, Dec 29, 1979. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the UPI editors' poll of the year's biggest stories (Iran, Three Mile Island, Energy), as reported in Editor & Publisher, Dec 29, 1979. Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth UPI news rankings. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "UPI poll, Editor & Publisher, Dec 29, 1979",
@@ -4978,6 +5387,22 @@
             "channel": "March Madness",
             "embeddable": true,
             "rank": 6
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "Smallpox declared eradicated",
+            "date": "December 9, 1979",
+            "caption": "An international commission of smallpox clinicians and scientists certified the global eradication of smallpox on December 9, 1979; the World Health Assembly endorsed it on May 8, 1980. It remains the only human disease ever eradicated.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1979: global eradication of smallpox, certified December 9, 1979.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: Eradication of infectious diseases",
+                "url": "https://en.wikipedia.org/wiki/Eradication_of_infectious_diseases"
+              }
+            ]
           }
         ]
       },
@@ -5443,52 +5868,63 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 1985–86 season (September 1985 to April 1986). Each clip comes from that season. The Cosby Show clip is a full season 2 episode posted by a fan channel, not by the show’s owners; the card plays it from the start.",
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 1985 and became famous later, listed in no ranking order. No show appears under more than one year. The Cosby Show (it premiered in 1984), Family Ties and Murder, She Wrote are dropped. The MacGyver clip is an official Paramount+ compilation of the first two seasons (the card plays the first 150 seconds); the Moonlighting clip is a 1985 local Chicago TV promo for its pilot, posted by the Museum of Classic Chicago Television; the Golden Girls clip is a fan upload of a scene from the pilot.",
         "sources": [
           {
-            "label": "Wikipedia: Top-rated United States television programs of 1985–86",
-            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1985%E2%80%9386"
+            "label": "Wikipedia: 1985 in American television",
+            "url": "https://en.wikipedia.org/wiki/1985_in_American_television"
+          },
+          {
+            "label": "Wikipedia: The Golden Girls",
+            "url": "https://en.wikipedia.org/wiki/The_Golden_Girls"
+          },
+          {
+            "label": "Wikipedia: Moonlighting (TV series)",
+            "url": "https://en.wikipedia.org/wiki/Moonlighting_(TV_series)"
+          },
+          {
+            "label": "Wikipedia: MacGyver (1985 TV series)",
+            "url": "https://en.wikipedia.org/wiki/MacGyver_(1985_TV_series)"
           }
         ],
         "items": [
           {
-            "rank": 1,
-            "title": "The Cosby Show",
-            "date": "NBC · Nielsen rating 33.7",
-            "caption": "Season 2, episode 4, “The Juicer” (1985), from an unofficial fan channel.",
-            "youtubeId": "nT_H68BH3Fc",
-            "videoTitle": "Season 2 Episode 04-The Juicer",
-            "channel": "cosbyshow",
+            "title": "The Golden Girls",
+            "date": "NBC · premiered September 14, 1985",
+            "caption": "Four women sharing a Miami house, one of TV’s most rewatched sitcoms. A scene from the pilot, “Dorothy & Rose Talk about Aging,” posted by a fan channel (A FUSCO - Classic TV).",
+            "youtubeId": "ymjnK43UM7w",
+            "videoTitle": "The Golden Girls - \"Dorothy & Rose Talk about Aging\" - 1985 - Pilot Episode",
+            "channel": "A FUSCO - Classic TV",
             "embeddable": true
           },
           {
-            "rank": 2,
-            "title": "Family Ties",
-            "date": "NBC · Nielsen rating 30.0",
-            "caption": "Official clip from season 4 (1985–86): the Keatons meet Mallory’s new boyfriend, Nick. From the show’s official channel.",
-            "youtubeId": "ydRnKbTfDsw",
-            "videoTitle": "Family Ties - Season 4 - The Keatons meet Nick",
-            "channel": "Family Ties",
+            "title": "Moonlighting",
+            "date": "ABC · premiered March 3, 1985",
+            "caption": "Cybill Shepherd and Bruce Willis in the detective comedy that made Willis a star. A 32-second promo for the pilot that aired on local Chicago TV on February 24, 1985, posted by the Museum of Classic Chicago Television.",
+            "youtubeId": "CqR4KsWZKl4",
+            "videoTitle": "Moonlighting - \"Pilot\" (Promo, 1985)",
+            "channel": "The Museum of Classic Chicago Television (www.FuzzyMemories.TV)",
             "embeddable": true
           },
           {
-            "rank": 3,
-            "title": "Murder, She Wrote",
-            "date": "CBS · Nielsen rating 25.3",
-            "caption": "Official clip from season 2 (1985–86), “Sing a Song of Murder,” in which Angela Lansbury also plays Jessica’s cousin Emma McGill. From the show’s official channel.",
-            "youtubeId": "VJfoX336uM0",
-            "videoTitle": "Emma McGill Catches The Suspect | Murder, She Wrote",
-            "channel": "Murder, She Wrote",
-            "embeddable": true
+            "title": "MacGyver",
+            "date": "ABC · premiered September 29, 1985",
+            "caption": "Richard Dean Anderson’s gadget-improvising secret agent. An official Paramount+ compilation, “Best Contraptions from the First Two Seasons” (1985–87); the card plays the first 150 seconds.",
+            "youtubeId": "CCb4ex0Y3vI",
+            "videoTitle": "MacGyver | Best Contraptions from the First Two Seasons | Paramount+",
+            "channel": "Paramount Plus",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
           }
         ]
       },
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1985, not by an official ranking. Theatre picks are the 1985 Tony winner for Best Musical and the biggest new musical of late 1985.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1985, not by an official ranking. Theatre picks are the 1985 Tony winner for Best Musical the biggest new musical of late 1985, and Les Misérables, which opened in London on October 8, 1985.",
         "sources": [
           {
             "label": "Wikipedia: Teddy Ruxpin",
@@ -5565,7 +6001,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "The 1985 Best Musical Tony winner, and the musical that opened in December 1985 and won the next year.",
+            "groupNote": "The 1985 Best Musical Tony winner, the musical that opened in December 1985 and won the next year, and Les Misérables, which opened at the Barbican Centre in London on October 8, 1985.",
             "groupSources": [
               {
                 "label": "Wikipedia: 39th Tony Awards",
@@ -5578,6 +6014,10 @@
               {
                 "label": "Wikipedia: The Mystery of Edwin Drood (musical)",
                 "url": "https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_(musical)"
+              },
+              {
+                "label": "Wikipedia: Les Misérables (musical)",
+                "url": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(musical)"
               }
             ],
             "category": "Theatre",
@@ -5601,13 +6041,25 @@
             "videoTitle": "Off To The Races (Chairman, Durdles, Deputy, With Ensemble)",
             "channel": "George Rose - Topic",
             "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "Les Misérables",
+            "date": "Opened London (Barbican Centre) October 8, 1985",
+            "caption": "“One Day More” from the Original 1985 London Cast Recording, an automatically generated “Topic” upload (Release - Topic, First Night Records / Warner Music Group). Les Misérables opened at the Barbican Centre in London; it is London’s entry here, not a Broadway opening. Audio only.",
+            "youtubeId": "AH1gqeAq3jU",
+            "videoTitle": "One Day More",
+            "channel": "Release - Topic",
+            "embeddable": true
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 1985",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top three “most significant stories” in UPI’s 1985 year-end poll of editors at its subscriber newspapers, radio and TV stations (December 13, 1985). Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top three “most significant stories” in UPI’s 1985 year-end poll of editors at its subscriber newspapers, radio and TV stations (December 13, 1985). Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "UPI Archives: Here are the top news stories for 1985 (December 13, 1985)",
@@ -5706,6 +6158,26 @@
             "embeddable": true,
             "start": 0,
             "end": 150
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "First HIV blood test licensed",
+            "date": "March 2, 1985",
+            "caption": "The US government licensed the first blood test for antibodies to the AIDS virus, made by Abbott Laboratories, on March 2, 1985. It was designed to screen donated blood, which made transfusions much safer, though it was not a diagnosis of AIDS.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1985: the first licensed HIV antibody test, for screening donated blood, announced March 2, 1985.",
+            "groupSources": [
+              {
+                "label": "UPI, March 2, 1985: “AIDS blood test licensed, government announces”",
+                "url": "https://www.upi.com/Archives/1985/03/02/AIDS-blood-test-licensed-government-announces/4047478587600/"
+              },
+              {
+                "label": "The New York Times, March 3, 1985",
+                "url": "https://www.nytimes.com/1985/03/03/us/aids-blood-test-to-be-available-in-2-to-6-weeks.html"
+              }
+            ]
           }
         ]
       },
@@ -6174,46 +6646,55 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 1992–93 season (September 1992 to April 1993). Each clip comes from that season or that year. The Home Improvement clip is on a channel named after the show that does not appear to be official, so treat it as a fan upload.",
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 1992 and became famous later, listed in no ranking order. No show appears under more than one year. 60 Minutes, which was listed here in the earlier version, now appears only under 1979. Roseanne and Home Improvement are not included. The Real World clip is official (MTV Vault; the card plays the first 150 seconds). The Batman: The Animated Series clip is the remastered opening titles from the 2018 Blu-ray box set, not the 1992 broadcast print. The Melrose Place opening is a fan upload.",
         "sources": [
           {
-            "label": "Wikipedia: Top-rated United States television programs of 1992–93",
-            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_1992%E2%80%9393"
+            "label": "Wikipedia: 1992 in American television",
+            "url": "https://en.wikipedia.org/wiki/1992_in_American_television"
+          },
+          {
+            "label": "Wikipedia: The Real World (TV series)",
+            "url": "https://en.wikipedia.org/wiki/The_Real_World_(TV_series)"
+          },
+          {
+            "label": "Wikipedia: Batman: The Animated Series",
+            "url": "https://en.wikipedia.org/wiki/Batman:_The_Animated_Series"
+          },
+          {
+            "label": "Wikipedia: Melrose Place",
+            "url": "https://en.wikipedia.org/wiki/Melrose_Place"
           }
         ],
         "items": [
           {
-            "rank": 1,
-            "title": "60 Minutes",
-            "date": "CBS · Nielsen rating 21.9",
-            "caption": "Steve Kroft’s 1992 interview with Woody Allen. From 60 Minutes’ own channel; the card plays the first 150 seconds.",
-            "youtubeId": "KPs5TAO8Hj4",
-            "videoTitle": "Woody Allen defends himself on 60 Minutes in '92",
-            "channel": "60 Minutes",
+            "title": "The Real World",
+            "date": "MTV · premiered May 21, 1992",
+            "caption": "The show that launched reality TV as we know it: seven strangers in a New York loft. The first act of the first episode, posted by MTV Vault; the card plays the first 150 seconds.",
+            "youtubeId": "RTS0A9V5OvI",
+            "videoTitle": "First 10 Minutes of the First Ever 'Real World' Episode | MTV",
+            "channel": "MTV Vault",
             "embeddable": true,
             "start": 0,
             "end": 150
           },
           {
-            "rank": 2,
-            "title": "Roseanne",
-            "date": "ABC · Nielsen rating 20.7",
-            "caption": "A 42-second official clip from season 5, episode 2, “Terms of Estrangement, Part 2” (1992), from the show’s official channel.",
-            "youtubeId": "Pu9F2k3BRv4",
-            "videoTitle": "Roseanne Season 5, Episode 2 - Terms of Estrangement Part 2",
-            "channel": "Roseanne",
+            "title": "Batman: The Animated Series",
+            "date": "Fox Kids · premiered September 5, 1992",
+            "caption": "The animated Batman widely praised for its noir look and writing. The remastered opening titles from the 2018 Blu-ray set, posted by Warner Bros. Entertainment; not the 1992 broadcast print.",
+            "youtubeId": "rrmUk2YUm14",
+            "videoTitle": "Batman: The Animated Series | Remastered Opening Titles | Warner Bros. Entertainment",
+            "channel": "Warner Bros. Entertainment",
             "embeddable": true
           },
           {
-            "rank": 3,
-            "title": "Home Improvement",
-            "date": "ABC · Nielsen rating 19.4",
-            "caption": "A clip from season 2, episode 2, “Rites and Wrongs of Passage” (1992), from what appears to be a fan channel.",
-            "youtubeId": "0pZuxVg_iwM",
-            "videoTitle": "Home Improvement Season 2 Episode 2 Rites And Wrongs Of Passage cool man",
-            "channel": "Home Improvement",
+            "title": "Melrose Place",
+            "date": "Fox · premiered July 8, 1992",
+            "caption": "The Los Angeles apartment-complex soap that became a prime-time sensation. The season 1 opening, posted by a fan channel (Child of the 80s).",
+            "youtubeId": "cohDdd1FsDg",
+            "videoTitle": "Melrose Place - Intro Opening Theme (Season 1) (1080p HD)",
+            "channel": "Child of the 80s",
             "embeddable": true
           }
         ]
@@ -6221,7 +6702,7 @@
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1992, not by an official ranking. Theatre picks are the 1992 Tony winner for Best Musical and the season’s most-nominated musical.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 1992, not by an official ranking. Theatre picks are the 1992 Tony winner for Best Musical the season’s most-nominated musical, and Falsettos (opened April 29, 1992).",
         "sources": [
           {
             "label": "Wikipedia: Wayne’s World (film)",
@@ -6296,7 +6777,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "The 1992 Best Musical Tony winner, and the season’s most-nominated musical.",
+            "groupNote": "The 1992 Best Musical Tony winner, the season’s most-nominated musical, and Falsettos, which opened at the John Golden Theatre on April 29, 1992.",
             "groupSources": [
               {
                 "label": "Wikipedia: 46th Tony Awards",
@@ -6309,6 +6790,10 @@
               {
                 "label": "Wikipedia: Jelly’s Last Jam",
                 "url": "https://en.wikipedia.org/wiki/Jelly%27s_Last_Jam"
+              },
+              {
+                "label": "Wikipedia: Falsettos",
+                "url": "https://en.wikipedia.org/wiki/Falsettos"
               }
             ],
             "category": "Theatre",
@@ -6332,13 +6817,25 @@
             "videoTitle": "Jelly's Last Jam | 1992 Tony Awards",
             "channel": "Matt Hagmeier Curtis",
             "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "Falsettos",
+            "date": "Opened Broadway April 29, 1992",
+            "caption": "The original cast (Michael Rupert, Stephen Bogardus, Barbara Walsh, Carolee Carmello, Chip Zien and Heather MacRae) perform a medley at Broadway on Broadway in 1992, posted by a fan channel (Terry Smith). This is video with audio, not an audio-only recording.",
+            "youtubeId": "CNHcLbG-8HY",
+            "videoTitle": "Original Cast of Broadway’s Falsettos at Broadway on Broadway 1992",
+            "channel": "Terry Smith",
+            "embeddable": true
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 1992",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top three stories in the Associated Press’s 56th annual survey of U.S. newspaper editors and broadcast news directors (as published December 28, 1992). (No UPI year-end list for 1992 was found.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top three stories in the Associated Press’s 56th annual survey of U.S. newspaper editors and broadcast news directors (as published December 28, 1992). (No UPI year-end list for 1992 was found.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth poll rankings. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "Associated Press, “1992: Clinton victory, L.A. riots, hurricane lead list of year’s top news stories” (Deseret News, December 28, 1992)",
@@ -6435,6 +6932,22 @@
             "videoTitle": "The Best of the Dream Team at the Barcelona 92 Olympics | Throwback Thursday",
             "channel": "Olympic Games",
             "embeddable": true
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "First pregnancies from ICSI",
+            "date": "July 1992",
+            "caption": "Gianpiero Palermo, Paul Devroey and Andre Van Steirteghem at the Vrije Universiteit Brussel reported the first pregnancies from intracytoplasmic sperm injection (ICSI) in The Lancet in July 1992: a single sperm is injected directly into an egg. It made it possible for many men with severe male-factor infertility to father children.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 1992: iCSI, injecting a single sperm into an egg, first reported to produce pregnancies in The Lancet in July 1992.",
+            "groupSources": [
+              {
+                "label": "Wikipedia: Intracytoplasmic sperm injection",
+                "url": "https://en.wikipedia.org/wiki/Intracytoplasmic_sperm_injection"
+              }
+            ]
           }
         ]
       },
@@ -6897,50 +7410,53 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 2002–03 season (September 2002 to May 2003), ranked by average household rating, per Wikipedia’s list of top-rated programs. Joe Millionaire was a limited run (it began in January 2003); by total viewers, E! Online reported CSI first (26.2 million), Joe Millionaire second (22.9 million) and Friends fourth (21.8 million), behind American Idol’s Wednesday edition. No official 2002–03 clip was available to embed for CSI or Joe Millionaire: the CSI card is a fan-uploaded scene from season 3 (episode 22, “Play With Fire”), and the Joe Millionaire card is a fan upload of Fox’s January 27, 2003 “final four” recap. The Friends card is a season 9 compilation from the show’s official channel, posted in 2023.",
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 2002 and became famous later, listed in no ranking order. No show appears under more than one year. CSI, Friends and Joe Millionaire are dropped. Every card is a fan or archive upload: the American Idol clip is Kelly Clarkson’s full audition, and the Wire and Shield clips are 2002 network promos posted by the Analog Memories archive channel (22 and 30 seconds).",
         "sources": [
           {
-            "label": "Wikipedia: Top-rated United States television programs of 2002–03 (Nielsen ratings)",
-            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_2002%E2%80%9303"
+            "label": "Wikipedia: 2002 in American television",
+            "url": "https://en.wikipedia.org/wiki/2002_in_American_television"
           },
           {
-            "label": "E! Online: “TV Season Wraps; ‘CSI’ Rules” (viewers), May 2003",
-            "url": "https://web.archive.org/web/20030524172729/http://www.eonline.com/News/Items/0,1,11855,00.html"
+            "label": "Wikipedia: American Idol",
+            "url": "https://en.wikipedia.org/wiki/American_Idol"
+          },
+          {
+            "label": "Wikipedia: The Wire",
+            "url": "https://en.wikipedia.org/wiki/The_Wire"
+          },
+          {
+            "label": "Wikipedia: The Shield",
+            "url": "https://en.wikipedia.org/wiki/The_Shield"
           }
         ],
         "items": [
           {
-            "rank": 1,
-            "title": "CSI: Crime Scene Investigation",
-            "date": "CBS · Nielsen rating 16.3",
-            "caption": "A scene from season 3, episode 22, “Play With Fire” (aired May 8, 2003), in which Greg Sanders’ lab explodes. A fan upload (2018) of the CBS broadcast; no official clip was available.",
-            "youtubeId": "62NHyTICwQk",
-            "videoTitle": "CSI S3E22 Play With Fire - Greg Sanders (Eric Szmanda)'s lab explodes (UNCONSCIOUS)",
-            "channel": "COMPLETESERIES",
+            "title": "American Idol",
+            "date": "Fox · premiered June 11, 2002",
+            "caption": "The singing contest that made Kelly Clarkson its first winner and became a TV institution. Clarkson’s full audition, posted by a fan channel (SteffIde).",
+            "youtubeId": "LryBgKAOACQ",
+            "videoTitle": "Kelly Clarkson full audition",
+            "channel": "SteffIde",
             "embeddable": true
           },
           {
-            "rank": 2,
-            "title": "Friends",
-            "date": "NBC · Nielsen rating 13.9",
-            "caption": "Funny moments from season 9, which aired in 2002–03, from the show’s official channel; the card plays the first 150 seconds of a nine-minute compilation.",
-            "youtubeId": "uBQYSP599Gw",
-            "videoTitle": "Funny Moments from Season 9 | Friends",
-            "channel": "Friends",
-            "embeddable": true,
-            "start": 0,
-            "end": 150
+            "title": "The Wire",
+            "date": "HBO · premiered June 2, 2002",
+            "caption": "David Simon’s Baltimore crime drama, often named among the greatest TV series. A 22-second 2002 HBO promo, posted by an archive channel (Analog Memories).",
+            "youtubeId": "GbK-GkA6G7o",
+            "videoTitle": "The Wire | HBO | Promo | 2002",
+            "channel": "Analog Memories",
+            "embeddable": true
           },
           {
-            "rank": 3,
-            "title": "Joe Millionaire",
-            "date": "Fox · Nielsen rating 13.3",
-            "caption": "Fox’s January 27, 2003 “final four” recap of the dating show, which premiered January 6, 2003. A fan upload of the broadcast, posted in 2021; no official clip was available.",
-            "youtubeId": "ZfazwEwZbTo",
-            "videoTitle": "2003 Joe Millionaire: Final Four Recap - Aired January 27, 2003",
-            "channel": "90s and 2000s Commercials",
+            "title": "The Shield",
+            "date": "FX · premiered March 12, 2002",
+            "caption": "Michael Chiklis as a corrupt LAPD detective, the show that put FX on the map. A 30-second 2002 FX promo, posted by an archive channel (Analog Memories).",
+            "youtubeId": "vDye-j_zX-Y",
+            "videoTitle": "The Shield | FX | Promo | 2002",
+            "channel": "Analog Memories",
             "embeddable": true
           }
         ]
@@ -6948,7 +7464,7 @@
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 2002, not by an official ranking. Theatre comes last: the Tony Award winner for Best Musical of 2002 and the year’s other big new Broadway musical, a hit that opened that August and won the following year’s Tonys. The Fad and Fashion clips are 2002 broadcasts or ads, mostly fan uploads; the Theatre clips are cast-album recordings, so they are audio only.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 2002, not by an official ranking. Theatre comes last: the Tony Award winner for Best Musical of 2002 the year’s other big new Broadway musical, a hit that opened that August and won the following year’s Tonys, and Movin’ Out (opened October 24, 2002). The Fad and Fashion clips are 2002 broadcasts or ads, mostly fan uploads; the Theatre clips are cast-album recordings, so they are audio only.",
         "sources": [
           {
             "label": "Wikipedia: American Idol (season 1)",
@@ -7031,7 +7547,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "Two 2002 Broadway hits: Thoroughly Modern Millie, which won the 2002 Tony Award for Best Musical at the 56th Tony Awards on June 2, 2002 (6 Tonys; Topdog/Underdog won Best Play), and Hairspray, which opened on Broadway on August 15, 2002 and won eight Tonys in 2003, including Best Musical.",
+            "groupNote": "Three 2002 Broadway hits (the third is Movin’ Out, which opened October 24, 2002): Thoroughly Modern Millie, which won the 2002 Tony Award for Best Musical at the 56th Tony Awards on June 2, 2002 (6 Tonys; Topdog/Underdog won Best Play), and Hairspray, which opened on Broadway on August 15, 2002 and won eight Tonys in 2003, including Best Musical.",
             "groupSources": [
               {
                 "label": "Wikipedia: 56th Tony Awards",
@@ -7044,6 +7560,10 @@
               {
                 "label": "Wikipedia: Hairspray (musical)",
                 "url": "https://en.wikipedia.org/wiki/Hairspray_(musical)"
+              },
+              {
+                "label": "Wikipedia: Movin’ Out (musical)",
+                "url": "https://en.wikipedia.org/wiki/Movin%27_Out_(musical)"
               }
             ],
             "category": "Theatre",
@@ -7067,13 +7587,27 @@
             "videoTitle": "Good Morning Baltimore",
             "channel": "Marissa Jaert Winokur - Topic",
             "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "Movin’ Out",
+            "date": "Opened Broadway October 24, 2002",
+            "caption": "A full performance of Twyla Tharp’s Billy Joel dance musical dated October 13, 2002, before its October 24 opening, posted by a fan channel (pianoluvr2006); the card plays the first 150 seconds. A fan recording of a whole show, so the quality and its availability may vary.",
+            "youtubeId": "s_hjHDcX0qY",
+            "videoTitle": "Billy Joels Movin’ Out The Musical Featuring Michael Cavanaugh NY,NY 10 13 02",
+            "channel": "pianoluvr2006",
+            "embeddable": true,
+            "start": 0,
+            "end": 150
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 2002",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press’ annual survey of its American newspaper and broadcast members as published Dec. 29, 2002: the ultimatums to Iraq, the Washington-area sniper shootings and the Catholic Church sex-abuse scandal. (Other years use the UPI editors’ poll; AP’s poll is the one we found for 2002.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth AP rankings. Most news clips were posted online years later (AP Archive in 2015, ABC News in 2009, CNN in 2013); the Roomba and Xbox Live clips are 2002 promos reposted by fans or media sites.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press’ annual survey of its American newspaper and broadcast members as published Dec. 29, 2002: the ultimatums to Iraq, the Washington-area sniper shootings and the Catholic Church sex-abuse scandal. (Other years use the UPI editors’ poll; AP’s poll is the one we found for 2002.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports—each chosen from a cited source, not as fourth through sixth AP rankings. Most news clips were posted online years later (AP Archive in 2015, ABC News in 2009, CNN in 2013); the Roomba and Xbox Live clips are 2002 promos reposted by fans or media sites. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "AP survey of its members: “Showdown with Iraq tops AP’s big stories for ’02,” Deseret News/AP, Dec. 29, 2002",
@@ -7162,6 +7696,22 @@
             "channel": "NFL",
             "embeddable": true,
             "rank": 6
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "Mouse genome sequenced",
+            "date": "December 5, 2002",
+            "caption": "The Mouse Genome Sequencing Consortium published a high-quality draft sequence of the mouse genome in Nature on December 5, 2002. Comparing it with the human genome became a key tool for finding genes involved in human disease, and the mouse is the standard animal model in biomedical research.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 2002: the draft mouse genome sequence, published in Nature on December 5, 2002.",
+            "groupSources": [
+              {
+                "label": "Nature, December 5, 2002: Initial sequencing and comparative analysis of the mouse genome",
+                "url": "https://www.nature.com/articles/nature01262"
+              }
+            ]
           }
         ]
       },
@@ -7629,54 +8179,61 @@
         ]
       },
       "tv": {
-        "ranked": true,
-        "heading": "Top 3 TV Shows",
-        "note": "Nielsen ratings for the 2012–13 season, per Wikipedia’s list of top-rated programs. No. 2, Sunday Night Football, is NBC’s live NFL broadcast rather than a scripted show; it is included because Nielsen ranks it among the season’s top programs. The NCIS card is a 60-second promo for season 10 (2012–13), posted by the promo channel televisionpromos. The Sunday Night Football card is NBC’s 2012 show open, a fan upload. The Big Bang Theory card is a season 6 compilation from the show’s official channel.",
+        "ranked": false,
+        "heading": "Iconic TV Shows",
+        "note": "Shows that premiered or broke out in 2012 and became famous later, listed in no ranking order. No show appears under more than one year. NCIS, Sunday Night Football and The Big Bang Theory are dropped. The Girls and Veep clips are the official HBO UK season 1 trailers (posted in 2015); the Scandal clip is a trailer posted by a fan channel in April 2012.",
         "sources": [
           {
-            "label": "Wikipedia: Top-rated United States television programs of 2012–13",
-            "url": "https://en.wikipedia.org/wiki/Top-rated_United_States_television_programs_of_2012%E2%80%9313"
+            "label": "Wikipedia: 2012 in American television",
+            "url": "https://en.wikipedia.org/wiki/2012_in_American_television"
+          },
+          {
+            "label": "Wikipedia: Girls (TV series)",
+            "url": "https://en.wikipedia.org/wiki/Girls_(TV_series)"
+          },
+          {
+            "label": "Wikipedia: Scandal (American TV series)",
+            "url": "https://en.wikipedia.org/wiki/Scandal_(American_TV_series)"
+          },
+          {
+            "label": "Wikipedia: Veep",
+            "url": "https://en.wikipedia.org/wiki/Veep"
           }
         ],
         "items": [
           {
-            "rank": 1,
-            "title": "NCIS",
-            "date": "CBS · Nielsen rating 13.5",
-            "caption": "A 60-second CBS promo for season 10 of NCIS (2012–13), posted by the promo channel televisionpromos; no official episode clip was available to embed.",
-            "youtubeId": "7xtG4dlu4lM",
-            "videoTitle": "NCIS Season 10 Promo (HD)",
-            "channel": "televisionpromos",
+            "title": "Girls",
+            "date": "HBO · premiered April 15, 2012",
+            "caption": "Lena Dunham’s comedy about young women in New York. The official HBO UK season 1 trailer.",
+            "youtubeId": "ohYYLlLZN14",
+            "videoTitle": "Girls - Season 1: Trailer - Official HBO UK",
+            "channel": "HBO UK",
             "embeddable": true
           },
           {
-            "rank": 2,
-            "title": "Sunday Night Football",
-            "date": "NBC · Nielsen rating 12.4",
-            "caption": "NBC’s 2012 Sunday Night Football show open, with Faith Hill singing the theme. A fan upload of the 2012 broadcast; it is a live sports broadcast, not a scripted show.",
-            "youtubeId": "Ppy0_x5smVg",
-            "videoTitle": "(2012) - NBC Sunday Night Football Show Open",
-            "channel": "Cow Missing",
+            "title": "Scandal",
+            "date": "ABC · premiered April 5, 2012",
+            "caption": "Shonda Rhimes’s Washington drama with Kerry Washington as fixer Olivia Pope. A trailer posted by a fan channel (ScandalUploader) in April 2012.",
+            "youtubeId": "PhOR6DIS_Ho",
+            "videoTitle": "Scandal (ABC) - Trailer",
+            "channel": "ScandalUploader",
             "embeddable": true
           },
           {
-            "rank": 3,
-            "title": "The Big Bang Theory",
-            "date": "CBS · Nielsen rating 11.6",
-            "caption": "Funny moments from season 6, which aired in 2012–13, from the show’s official channel; the card plays the first 150 seconds.",
-            "youtubeId": "Hcgd9g_2iH0",
-            "videoTitle": "Funny Moments from Season 6 | The Big Bang Theory",
-            "channel": "The Big Bang Theory",
-            "embeddable": true,
-            "start": 0,
-            "end": 150
+            "title": "Veep",
+            "date": "HBO · premiered April 22, 2012",
+            "caption": "Julia Louis-Dreyfus as Vice President Selina Meyer. The official HBO UK season 1 trailer.",
+            "youtubeId": "I2HoCG_iyhU",
+            "videoTitle": "Veep - Season 1: Trailer - Official HBO UK",
+            "channel": "HBO UK",
+            "embeddable": true
           }
         ]
       },
       "headlines": {
         "heading": "Headlines of 2012",
         "ranked": true,
-        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press’ annual poll of U.S. editors and news directors. AP re-ran the poll December 17–19, 2012, after the Newtown shootings: mass shootings edged the U.S. election for No. 1, and Superstorm Sandy was third. (In the first round, which closed December 13, the election was first and Sandy second.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports, each chosen from a cited source, not as fourth through sixth poll rankings.",
+        "note": "Items are numbered 1–6 so the list is easy to scan. The first three are the top stories in the Associated Press’ annual poll of U.S. editors and news directors. AP re-ran the poll December 17–19, 2012, after the Newtown shootings: mass shootings edged the U.S. election for No. 1, and Superstorm Sandy was third. (In the first round, which closed December 13, the election was first and Sandy second.) Items 4–6 are two technology milestones, labeled Invention 1 and Invention 2, and one sports story, labeled Sports, each chosen from a cited source, not as fourth through sixth poll rankings. A Health & Medicine section follows the six numbered items: one landmark health or medicine breakthrough of the year, with its source.",
         "sources": [
           {
             "label": "AP via CBS News, December 21, 2012: “Mass shootings edge U.S. election as AP’s top 2012 news story”",
@@ -7771,13 +8328,33 @@
             "embeddable": true,
             "start": 0,
             "end": 150
+          },
+          {
+            "group": "medicine",
+            "groupHeading": "Health & Medicine",
+            "category": "Medicine",
+            "title": "CRISPR-Cas9 shown to be programmable",
+            "date": "June 28, 2012",
+            "caption": "Martin Jinek, Krzysztof Chylinski, Ines Fonfara, Michael Hauer, Jennifer Doudna and Emmanuelle Charpentier showed that the Cas9 enzyme can be directed by RNA to cut chosen DNA sequences, in Science (published online June 28, 2012). It became the basis of CRISPR gene editing; Doudna and Charpentier won the 2020 Nobel Prize in Chemistry.",
+            "noMedia": true,
+            "groupNote": "One of the great health and medicine breakthroughs of 2012: the Science paper showing Cas9 can be programmed to cut chosen DNA, published online June 28, 2012.",
+            "groupSources": [
+              {
+                "label": "Science, June 28, 2012: A programmable dual-RNA–guided DNA endonuclease in adaptive bacterial immunity",
+                "url": "https://www.science.org/doi/10.1126/science.1225829"
+              },
+              {
+                "label": "Wikipedia: CRISPR gene editing",
+                "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+              }
+            ]
           }
         ]
       },
       "fashion": {
         "ranked": true,
         "heading": "Fads, Fashion, Theatre",
-        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 2012, not by an official ranking. Theatre comes last: Once, which won the Tony Award for Best Musical at the 66th Tony Awards on June 10, 2012, and Newsies, which opened on Broadway on March 29, 2012 and was nominated. The fad clips are the official Gangnam Style video and Invisible Children’s Kony 2012 film (first 150 seconds); the fashion clips are 2012 style videos from The Guardian and Marie Claire; the Theatre clips are cast recordings, so they are audio only.",
+        "note": "Fads and fashion are ranked as two separate lists, each by our assessment of cultural influence in 2012, not by an official ranking. Theatre comes last: Once, which won the Tony Award for Best Musical at the 66th Tony Awards on June 10, 2012, Newsies, which opened on Broadway on March 29, 2012 and was nominated, and Nice Work If You Can Get It, which opened on April 24, 2012. The fad clips are the official Gangnam Style video and Invisible Children’s Kony 2012 film (first 150 seconds); the fashion clips are 2012 style videos from The Guardian and Marie Claire; the Theatre clips are cast recordings, so they are audio only.",
         "sources": [
           {
             "label": "Wikipedia: Gangnam Style",
@@ -7862,7 +8439,7 @@
           {
             "group": "theatre",
             "groupHeading": "Theatre",
-            "groupNote": "Two 2012 Broadway musicals: Once, which opened on Broadway on March 18, 2012 and won the Tony Award for Best Musical at the 66th Tony Awards on June 10, 2012 (8 Tonys), and Newsies, which opened on Broadway on March 29, 2012 and was nominated for Best Musical. Clybourne Park won the 2012 Tony for Best Play.",
+            "groupNote": "Three 2012 Broadway musicals: Once, which opened on Broadway on March 18, 2012 and won the Tony Award for Best Musical at the 66th Tony Awards on June 10, 2012 (8 Tonys), and Newsies, which opened on Broadway on March 29, 2012 and was nominated for Best Musical. Clybourne Park won the 2012 Tony for Best Play.",
             "groupSources": [
               {
                 "label": "Wikipedia: 66th Tony Awards",
@@ -7875,6 +8452,10 @@
               {
                 "label": "Wikipedia: Newsies (musical)",
                 "url": "https://en.wikipedia.org/wiki/Newsies_(musical)"
+              },
+              {
+                "label": "Wikipedia: Nice Work If You Can Get It (musical)",
+                "url": "https://en.wikipedia.org/wiki/Nice_Work_If_You_Can_Get_It_(musical)"
               }
             ],
             "category": "Theatre",
@@ -7897,6 +8478,18 @@
             "youtubeId": "lzMx88JUe7s",
             "videoTitle": "Seize The Day",
             "channel": "Ben Fankhauser - Topic",
+            "embeddable": true
+          },
+          {
+            "group": "theatre",
+            "category": "Theatre",
+            "rank": 3,
+            "title": "Nice Work If You Can Get It",
+            "date": "Opened Broadway April 24, 2012",
+            "caption": "Broadway.com’s opening-night video with Matthew Broderick, Kelli O’Hara and the cast, posted in April 2012. This is video with audio, not an audio-only recording.",
+            "youtubeId": "eoqOoKTEQjE",
+            "videoTitle": "Opening Night: \"Nice Work If You Can Get It\" starring Matthew Broderick and Kelli O’Hara",
+            "channel": "Broadwaycom",
             "embeddable": true
           }
         ]
