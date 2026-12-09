@@ -1,6 +1,6 @@
 {
   "chart": "Billboard Year-End Hot 100 singles",
-  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years; for 1957, Billboard's year-end top 50 singles, ranked by retail sales); for 1933 and 1943, before Billboard year-end charts, Wikipedia's 'Top popular recordings' lists compiled from Joel Whitburn's Pop Memories (24 recordings for 1933; 25 for 1943, scored from Billboard's weekly Best Selling Retail Records chart). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP year-end poll in the Britannica Book of the Year for 1943, AP survey of news executives for 1992, AP members' survey for 2002, the wire-service top-ten lists reported in Editor & Publisher for 1957 (only the top two agreed) and AP's poll of editors and news directors for 2012), (for 1967 no year-end poll could be found, so its three news items are our selection of the year’s most prominent stories, each cited), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels, followed by one health or medicine breakthrough per year in a Health & Medicine section (dated, with a source, no clip). 1933 also adds King Kong to the movies list as an iconic film outside the rentals ranking. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1943, 1957, 1962, 1964 and 1967, domestic gross for 1979 and 2002; for 1985, 1992, 2002 and 2012, from Box Office Mojo). TV: three or four iconic shows per year, chosen from shows that premiered or broke out that year and later became famous, with no show appearing in more than one year (not ranked; 1957 also has an extra card for Gunsmoke, the top-rated show of the 1957–58 season, outside the iconic list; for 1933 and 1943, radio stands in for TV, with Crossley ratings for 1933 and C.E. Hooper ratings for the 1943–44 season shown on the cards). Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: three award-winning or very popular stage hits per year (Broadway, plus the West End for Nymph Errant in 1933 and Les Misérables in 1985, and one off-Broadway hit, You’re a Good Man, Charlie Brown, in 1967). Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1943 17.3, 1957 28.1, 1962 30.2, 1964 31.0, 1967 33.4, 1969 36.7, 1979 72.6, 1985 107.6, 1992 140.3, 2002 179.9, 2012 229.594; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933 and 1943, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States, Series D 722). \"Not found\" where no reliable figure exists. Every YouTube ID is verified with YouTube oEmbed and playableInEmbed; audio levels were checked on every clip through v19 and, since v20, on the 1933 clips only; the 1967 clips were checked for embedding only.",
+  "sourceNote": "Time capsule per year. Songs: Wikipedia's Billboard Year-End Hot 100 singles pages (top 25 for 2002 and other years; for 1957, Billboard's year-end top 50 singles, ranked by retail sales); for 1933 and 1943, before Billboard year-end charts, Wikipedia's 'Top popular recordings' lists compiled from Joel Whitburn's Pop Memories (24 recordings for 1933; 25 for 1943, scored from Billboard's weekly Best Selling Retail Records chart). Headlines: UPI editors' poll top 3 (AP managing editors' poll for 1933, AP year-end poll in the Britannica Book of the Year for 1943, AP survey of news executives for 1992, AP members' survey for 2002, the wire-service top-ten lists reported in Editor & Publisher for 1957 (only the top two agreed) and AP's poll of editors and news directors for 2012), (for 1967 no year-end poll could be found, so its three news items are our selection of the year’s most prominent stories, each cited), plus two cited technology milestones and one cited sports story, numbered 1–6 with category labels, followed by one health or medicine breakthrough per year in a Health & Medicine section (dated, with a source, no clip). 1933 also adds King Kong to the movies list as an iconic film outside the rentals ranking. Movies: Wikipedia 'YEAR in film' (top 5; domestic rentals for 1933, 1943, 1957, 1962, 1964 and 1967, domestic gross for 1979 and 2002; for 1985, 1992, 2002 and 2012, from Box Office Mojo). TV: three or four iconic shows per year, chosen from shows that premiered or broke out that year and later became famous, with no show appearing in more than one year (not ranked; 1957 also has an extra card for Gunsmoke, the top-rated show of the 1957–58 season, outside the iconic list; for 1933 and 1943, radio stands in for TV, with Crossley ratings for 1933 and C.E. Hooper ratings for the 1943–44 season shown on the cards). Fads and fashion: ranked separately by our assessment of cultural influence, not by an official list. Theatre: three award-winning or very popular stage hits per year (Broadway, plus the West End for Nymph Errant in 1933 and Les Misérables in 1985, and one off-Broadway hit, You’re a Good Man, Charlie Brown, in 1967). Prices: sourced U.S. figures for that year adjusted to October 2026 dollars with BLS CPI-U (annual averages: 1933 13.0, 1943 17.3, 1957 28.1, 1962 30.2, 1964 31.0, 1967 33.4, 1969 36.7, 1979 72.6, 1985 107.6, 1992 140.3, 2002 179.9, 2012 229.594; October 2026 337.511). Average annual wage is the Social Security Administration’s National Average Wage Index (the index begins in 1951; for 1933 and 1943, Commerce/BEA average annual earnings of full-time employees, from Historical Statistics of the United States, Series D 722). \"Not found\" where no reliable figure exists. Every YouTube ID is verified with YouTube oEmbed and playableInEmbed; audio levels were checked on every clip through v19 and, since v20, on the 1933 clips only; the 1967 clips were checked for embedding only. Albums: 1969 adds a “Critics’ top albums of 1969” group under the Billboard songs on the Music tab, the top 10 of Acclaimed Music’s aggregate of critics’ lists, each card playing one track from the album.",
   "minYear": 1959,
   "maxYear": 2025,
   "years": {
@@ -5572,6 +5572,119 @@
             "todaySourceUrl": "https://www.ssa.gov/oact/cola/AWI.html",
             "price1969": 5893.76,
             "display1969": "$5,894"
+          }
+        ]
+      },
+      "albums": {
+        "heading": "Critics’ top albums of 1969",
+        "ranked": true,
+        "note": "The top 10 albums of 1969 in Acclaimed Music’s aggregate of critics’ lists (Acclaimed Music, “The Top Albums from 1969”). Acclaimed Music combines many published critics’ and best-of lists into one ranking, so this is a critics’ consensus, not a sales chart. Each card plays one track from the album; the card says which track and who posted the clip.",
+        "sources": [
+          {
+            "label": "Acclaimed Music: The Top Albums from 1969",
+            "url": "https://www.acclaimedmusic.net/061024/1969a.htm"
+          }
+        ],
+        "items": [
+          {
+            "rank": 1,
+            "title": "Abbey Road",
+            "artist": "The Beatles",
+            "caption": "Clip: “Come Together,” the opening track of Abbey Road. Official music video on The Beatles’ channel.",
+            "youtubeId": "45cYwDMibGo",
+            "videoTitle": "The Beatles - Come Together",
+            "channel": "The Beatles",
+            "embeddable": true
+          },
+          {
+            "rank": 2,
+            "title": "Let It Bleed",
+            "artist": "The Rolling Stones",
+            "caption": "Clip: “Gimme Shelter,” the opening track of Let It Bleed. Audio upload on The Rolling Stones’ channel (the description files it under the compilation Hot Rocks 1964–1971).",
+            "youtubeId": "BINqh-LMQX0",
+            "videoTitle": "Gimme Shelter",
+            "channel": "The Rolling Stones",
+            "embeddable": true
+          },
+          {
+            "rank": 3,
+            "title": "The Band",
+            "artist": "The Band",
+            "caption": "Clip: “The Night They Drove Old Dixie Down,” from The Band. Audio upload on The Band’s channel (the description files it under the compilation To Kingdom Come).",
+            "youtubeId": "2o_wI53oAC4",
+            "videoTitle": "The Night They Drove Old Dixie Down",
+            "channel": "The Band",
+            "embeddable": true
+          },
+          {
+            "rank": 4,
+            "title": "Trout Mask Replica",
+            "artist": "Captain Beefheart and His Magic Band",
+            "caption": "Clip: “Frownland,” the opening track of Trout Mask Replica. A fan upload (Revanlation); no official artist or label upload of a Trout Mask Replica track was found.",
+            "youtubeId": "r9lpLm7jwQY",
+            "videoTitle": "Captain Beefheart - Frownland",
+            "channel": "Revanlation",
+            "embeddable": true
+          },
+          {
+            "rank": 5,
+            "title": "Led Zeppelin II",
+            "artist": "Led Zeppelin",
+            "caption": "Clip: “Whole Lotta Love,” from Led Zeppelin II. Official audio on Led Zeppelin’s channel.",
+            "youtubeId": "HibBnC6SVk8",
+            "videoTitle": "Led Zeppelin - Whole Lotta Love (Official Audio)",
+            "channel": "Led Zeppelin",
+            "embeddable": true
+          },
+          {
+            "rank": 6,
+            "title": "Dusty in Memphis",
+            "artist": "Dusty Springfield",
+            "caption": "Clip: “Son of a Preacher Man,” from Dusty in Memphis. Official audio on the RHINO label channel.",
+            "youtubeId": "oAZLgsDRUv4",
+            "videoTitle": "Dusty Springfield - Son of a Preacher Man (Official Audio)",
+            "channel": "RHINO",
+            "embeddable": true
+          },
+          {
+            "rank": 7,
+            "title": "Tommy",
+            "artist": "The Who",
+            "caption": "Clip: “Pinball Wizard,” from Tommy. Official lyric video on The Who’s channel.",
+            "youtubeId": "hHc7bR6y06M",
+            "videoTitle": "The Who - Pinball Wizard (Lyric Video)",
+            "channel": "TheWho",
+            "embeddable": true
+          },
+          {
+            "rank": 8,
+            "title": "Led Zeppelin",
+            "artist": "Led Zeppelin",
+            "caption": "Clip: “Good Times Bad Times,” the opening track of Led Zeppelin. Official audio on Led Zeppelin’s channel.",
+            "youtubeId": "TA9Rec1qAFQ",
+            "videoTitle": "Led Zeppelin - Good Times Bad Times (Official Audio)",
+            "channel": "Led Zeppelin",
+            "embeddable": true
+          },
+          {
+            "rank": 9,
+            "title": "The Gilded Palace of Sin",
+            "artist": "The Flying Burrito Brothers",
+            "caption": "Clip: “Sin City,” from The Gilded Palace of Sin. Audio upload on YouTube’s auto-generated artist “Topic” channel for the band.",
+            "youtubeId": "UcU04NGMQb8",
+            "videoTitle": "Sin City",
+            "channel": "The Flying Burrito Brothers - Topic",
+            "embeddable": true
+          },
+          {
+            "rank": 10,
+            "title": "In the Court of the Crimson King",
+            "artist": "King Crimson",
+            "caption": "Clip: “21st Century Schizoid Man,” the opening track of In the Court of the Crimson King. Audio upload on King Crimson’s channel.",
+            "youtubeId": "7OvW8Z7kiws",
+            "videoTitle": "King Crimson - 21st Century Schizoid Man (Including \"Mirrors\")",
+            "channel": "King Crimson",
+            "embeddable": true
           }
         ]
       }

@@ -1228,7 +1228,7 @@
         <div class="meta">
           ${badge}
           <h3 class="title">${escapeHtml(item.title)}</h3>
-          ${isSong ? `<p class="artist">${escapeHtml(item.sub || "")}</p>` : `<p class="date">${escapeHtml(item.sub || "")}</p>${item.caption ? `<p class="caption">${escapeHtml(item.caption)}</p>` : ""}`}
+          ${isSong ? `<p class="artist">${escapeHtml(item.sub || "")}</p>` : `<p class="date">${escapeHtml(item.sub || "")}</p>`}${item.caption ? `<p class="caption">${escapeHtml(item.caption)}</p>` : ""}
           ${item.youtubeId ? `${ytLink(item.youtubeId, item.start)}${clipTag(item)}` : ""}
           ${creditHtml(item)}
         </div>
@@ -1370,7 +1370,15 @@
       if (!sec) { state.tab = "songs"; renderTabs(); sec = sectionFor(entry, "songs"); }
       head.innerHTML = sectionHeading(sec, "h2", state.tab === "songs" ? queueButtons((entry.songs || []).length || 25) : "");
       const notes = [{ note: sec.note, sources: sec.sources }, ...groupNoteParts(sec)];
+      let albumsHtml = "";
+      if (state.tab === "songs" && entry.albums && (entry.albums.items || []).length) {
+        const alb = entry.albums;
+        albumsHtml = `<div class="subhead"><h3>${escapeHtml(alb.heading || "Critics’ top albums")}</h3></div>`
+          + alb.items.map((item, i) => cardHtml({ ...item, sub: item.artist }, albumKey(i), { ranked: true, isSong: true })).join("");
+        notes.push({ label: alb.heading, note: alb.note, sources: alb.sources });
+      }
       list.innerHTML = cardsFor(sec, state.tab, { isSong: state.tab === "songs", featuredCount: state.tab === "songs" ? 5 : 0 })
+        + albumsHtml
         + notesBlock(notes);
     }
 
@@ -1382,6 +1390,10 @@
 
     function songKey(index) {
       return `${state.year}-songs-${index}`;
+    }
+
+    function albumKey(index) {
+      return `${state.year}-albums-${index}`;
     }
 
     function preloadYtApi() {
@@ -1804,7 +1816,13 @@
           return;
         }
         const idx = songItems().findIndex((_, i) => songKey(i) === key);
-        if (idx >= 0) startQueue("single", idx);
+        if (idx >= 0) { startQueue("single", idx); return; }
+        // Album cards in the "Critics’ top albums" group play in the card, like the other tabs' cards.
+        if (/-albums-\d+$/.test(key)) {
+          if (state.queue) stopQueue();
+          state.playingKey = key;
+          renderList();
+        }
         return;
       }
       const btn = e.target.closest("[data-play]");
