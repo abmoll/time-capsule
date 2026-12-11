@@ -173,7 +173,6 @@
     }
     .nav-btn:focus-visible,
     .year-select:focus-visible,
-    .chip:focus-visible,
     .play-btn:focus-visible,
     .yt-link:focus-visible {
       outline: 2px solid var(--gold);
@@ -215,36 +214,6 @@
       color: var(--dim);
       font-size: 11px;
       letter-spacing: 0.04em;
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      margin: 14px 0 22px;
-    }
-
-    .chip {
-      border: 1px solid var(--line);
-      background: transparent;
-      color: var(--muted);
-      border-radius: 999px;
-      padding: 7px 14px;
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: 0.2s ease;
-    }
-    .chip[aria-pressed="true"] {
-      color: #1a1408;
-      background: var(--gold);
-      border-color: var(--gold);
-    }
-    .chip:hover:not([aria-pressed="true"]) {
-      color: var(--ink);
-      border-color: rgba(227, 179, 79, 0.4);
     }
 
     .list {
@@ -404,7 +373,7 @@
     .tabs {
       display: flex;
       gap: 6px;
-      margin: 0 0 14px;
+      margin: 22px 0 14px;
       padding: 5px;
       overflow-x: auto;
       scrollbar-width: none;
@@ -885,6 +854,8 @@
 
 
     @media (max-width: 720px) {
+      /* Year buttons were removed; on narrow screens label only the first and last slider ticks so they don't run together. */
+      .ticks span:not(:first-child):not(:last-child) { display: none; }
       .wrap { width: min(100% - 28px, 980px); padding-top: 18px; }
       .year-display { font-size: clamp(92px, 26vw, 132px); }
       .slider-wrap { padding: 0 18px; }
@@ -963,7 +934,6 @@
       </div>
     </section>
 
-    <div class="chips" id="chips" role="tablist" aria-label="Years"></div>
     <nav class="tabs" id="tabs" role="tablist" aria-label="Sections"></nav>
     <div class="section-head" id="sectionHead"></div>
     <div class="list" id="list" aria-live="polite"></div>
@@ -1039,9 +1009,6 @@
       $("sliderTicks").innerHTML = years.map((y) => `<span>${y}</span>`).join("");
       $("prevBtn").disabled = idx <= 0;
       $("nextBtn").disabled = idx < 0 || idx >= years.length - 1;
-      $("chips").innerHTML = years.map((y) =>
-        `<button type="button" class="chip" role="tab" aria-pressed="${y === state.year}" data-year="${y}">${y}</button>`
-      ).join("");
     }
 
     function ytLink(id, start) {
@@ -1799,10 +1766,6 @@
     $("nextBtn").addEventListener("click", () => stepYear(1));
     $("yearSelect").addEventListener("change", (e) => setYear(e.target.value));
     $("yearSlider").addEventListener("input", (e) => setYear(state.years[Number(e.target.value)]));
-    $("chips").addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-year]");
-      if (btn) setYear(btn.dataset.year);
-    });
     $("list").addEventListener("click", (e) => {
       // Don't steal the "Watch on YouTube" (or photo-credit) links.
       if (e.target.closest("a")) return;
