@@ -220,9 +220,11 @@
     /* v33: year labels by width. Desktop (1024px and up): every year is labeled, on a slider that may run wider than the
        content column (up to 1080px) so even 30 labels keep clear gaps. Tablets (721-1023px) and phones (720px and down):
        only the first and last years are labeled; the big year display and the dropdown show the current year. */
+    /* v38: 34 labels now, 37 soon: a slightly smaller tick font and a track that uses more of the viewport keep a
+       clear gap between every pair of year labels from 1024px up. */
     @media (min-width: 1024px) {
-      .slider-wrap { width: min(1080px, calc(100vw - 48px)); margin: 16px 0 0 50%; transform: translateX(-50%); }
-      .ticks { font-size: 10.5px; }
+      .slider-wrap { width: min(1080px, calc(100vw - 24px)); padding: 0 8px; margin: 16px 0 0 50%; transform: translateX(-50%); }
+      .ticks { font-size: 9.5px; }
     }
     @media (min-width: 721px) and (max-width: 1023px) {
       .ticks span:not(:first-child):not(:last-child) { display: none; }
