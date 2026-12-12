@@ -192,7 +192,7 @@
     }
 
     .slider-wrap {
-      width: min(800px, 100%); /* v31: wider so 22 year labels fit without running together */
+      width: min(960px, 100%); /* v33: widened further on desktop below */
       margin: 16px auto 0;
       padding: 0 16px;
       position: relative;
@@ -213,7 +213,19 @@
       padding: 0 1px;
       color: var(--dim);
       font-size: 11px;
-      letter-spacing: 0.04em;
+      letter-spacing: 0; /* v32: no extra tracking, so more year labels fit */
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* v33: year labels by width. Desktop (1024px and up): every year is labeled, on a slider that may run wider than the
+       content column (up to 1080px) so even 30 labels keep clear gaps. Tablets (721-1023px) and phones (720px and down):
+       only the first and last years are labeled; the big year display and the dropdown show the current year. */
+    @media (min-width: 1024px) {
+      .slider-wrap { width: min(1080px, calc(100vw - 48px)); margin: 16px 0 0 50%; transform: translateX(-50%); }
+      .ticks { font-size: 10.5px; }
+    }
+    @media (min-width: 721px) and (max-width: 1023px) {
+      .ticks span:not(:first-child):not(:last-child) { display: none; }
     }
 
     .list {
