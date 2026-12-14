@@ -14573,6 +14573,13 @@
             "title": "The Exorcist",
             "date": "$88.5M in rentals",
             "caption": "William Friedkin’s horror landmark, from William Peter Blatty’s novel. Official trailer from Warner Bros.",
+            "titleCard": {
+              "title": "The Exorcist",
+              "line": "Directed by William Friedkin",
+              "background": "#000000",
+              "color": "#ffffff",
+              "band": "#64547a"
+            },
             "youtubeId": "BU2eYAO31Cc",
             "videoTitle": "The Exorcist | 4K Ultra HD Official Trailer | Warner Bros. Entertainment",
             "channel": "Warner Bros. Entertainment",
