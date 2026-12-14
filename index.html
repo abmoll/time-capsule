@@ -295,6 +295,51 @@
       object-fit: cover;
     }
 
+    .title-card {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      background: #000;
+      color: #fff;
+      container-type: size;
+    }
+    .title-card-copy {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8% 6% 2.5%;
+      text-align: center;
+      min-height: 0;
+    }
+    .title-card-name {
+      margin: 0;
+      max-width: 100%;
+      font-family: "Big Shoulders", "Arial Narrow", sans-serif;
+      font-weight: 800;
+      font-size: clamp(20px, 16cqi, 48px);
+      letter-spacing: 0.045em;
+      line-height: 0.88;
+      text-transform: uppercase;
+    }
+    .title-card-line {
+      margin: 0;
+      max-width: 100%;
+      font-size: clamp(9px, 3.6cqi, 13px);
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      line-height: 1.25;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+    }
+    .title-card-band {
+      flex: 0 0 12%;
+      min-height: 8px;
+      background: #64547a;
+    }
+
     .song.can-play { cursor: pointer; }
 
     .play-btn {
@@ -1037,7 +1082,32 @@
       </a>`;
     }
 
-    // item: { title, youtubeId?, start?, end?, embeddable?, videoTitle?, image? }
+    // item: { title, youtubeId?, start?, end?, embeddable?, videoTitle?, image?, titleCard? }
+    function safeColor(value, fallback) {
+      return /^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/.test(String(value || "")) ? value : fallback;
+    }
+
+    function titleCardFace(item) {
+      const spec = item.titleCard && typeof item.titleCard === "object" ? item.titleCard : {};
+      const title = spec.title || item.title || "";
+      const line = spec.line || "";
+      const bg = safeColor(spec.background, "#000000");
+      const ink = safeColor(spec.color, "#ffffff");
+      const band = safeColor(spec.band, "#64547a");
+      return `<div class="title-card" style="background:${escapeHtml(bg)};color:${escapeHtml(ink)}" aria-hidden="true">
+        <div class="title-card-copy">
+          <p class="title-card-name">${escapeHtml(title)}</p>
+          ${line ? `<p class="title-card-line">${escapeHtml(line)}</p>` : ""}
+        </div>
+        <div class="title-card-band" style="background:${escapeHtml(band)}"></div>
+      </div>`;
+    }
+
+    function stillHtml(item, alt) {
+      if (item.titleCard) return titleCardFace(item);
+      return `<img class="thumb" src="${thumbUrl(item.youtubeId)}" alt="${alt}" width="480" height="360" loading="lazy">`;
+    }
+
     function mediaHtml(item, key) {
       if (item.noMedia) return "";
       if (item.noClip) {
@@ -1055,8 +1125,8 @@
       const alt = escapeHtml(`${item.title} thumbnail`);
       if (item.embeddable === false) {
         return `<div class="media">
-          <img class="thumb" src="${thumbUrl(id)}" alt="${alt}" width="480" height="360" loading="lazy">
-          <div class="blocked" style="background-image:linear-gradient(180deg, rgba(10,9,12,.4), rgba(10,9,12,.78)), url('${thumbUrl(id)}')">
+          ${stillHtml(item, alt)}
+          <div class="blocked" style="background-image:linear-gradient(180deg, rgba(10,9,12,.4), rgba(10,9,12,.78)), url('${item.titleCard ? "" : thumbUrl(id)}')">
             <p>Embedding is turned off for this video.</p>
             ${ytLink(id, item.start)}
           </div>
@@ -1065,7 +1135,7 @@
       if (state.playingKey === key) {
         if (state.queue) {
           return `<div class="media">
-            <img class="thumb" src="${thumbUrl(id)}" alt="${alt}" width="480" height="360">
+            ${stillHtml(item, alt)}
             <span class="now-badge">Now playing</span>
             <button class="play-btn is-stop" type="button" data-play="${escapeHtml(key)}" aria-label="Stop ${escapeHtml(item.title)}">
               <span class="play-icon">
@@ -1084,7 +1154,7 @@
         </div>`;
       }
       return `<div class="media">
-        <img class="thumb" src="${thumbUrl(id)}" alt="${alt}" width="480" height="360" loading="lazy">
+        ${stillHtml(item, alt)}
         <button class="play-btn" type="button" data-play="${escapeHtml(key)}" aria-label="Play ${escapeHtml(item.title)}">
           <span class="play-icon">
             <svg width="18" height="20" viewBox="0 0 18 20" aria-hidden="true"><path fill="currentColor" d="M18 10 0 20V0l18 10Z"/></svg>
